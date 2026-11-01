@@ -1,0 +1,3 @@
+src/*.bas -text diff
+src/*.cls -text diff
+src/*.txt -text diff

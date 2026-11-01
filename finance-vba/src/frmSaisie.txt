@@ -1,0 +1,265 @@
+Option Explicit
+
+' Code du formulaire frmSaisie.
+' À coller dans un UserForm vide nommé frmSaisie (voir README, étape 3).
+' Tous les contrôles sont créés par le code : rien à dessiner.
+
+Private WithEvents cboType As MSForms.ComboBox
+Private WithEvents cboCategorie As MSForms.ComboBox
+Private WithEvents btnEnregistrer As MSForms.CommandButton
+Private WithEvents btnAnnuler As MSForms.CommandButton
+
+Private txtDate As MSForms.TextBox
+Private txtLibelle As MSForms.TextBox
+Private txtMontant As MSForms.TextBox
+Private cboSousCategorie As MSForms.ComboBox
+Private cboCompte As MSForms.ComboBox
+Private cboCompteDest As MSForms.ComboBox
+Private cboPaiement As MSForms.ComboBox
+Private txtNote As MSForms.TextBox
+Private chkEnSerie As MSForms.CheckBox
+Private lblStatut As MSForms.Label
+
+Private mNbEnregistrees As Long
+
+Private Const MARGE As Single = 12
+Private Const LARG_LABEL As Single = 120
+Private Const LARG_CHAMP As Single = 230
+Private Const HAUT_CHAMP As Single = 18
+Private Const PAS As Single = 26
+
+' Nombre d'opérations enregistrées pendant l'ouverture du formulaire.
+Public Property Get NbEnregistrees() As Long
+    NbEnregistrees = mNbEnregistrees
+End Property
+
+' ---------------------------------------------------------------
+' Construction
+' ---------------------------------------------------------------
+Private Sub UserForm_Initialize()
+    Dim y As Single
+
+    Me.Caption = APP_NOM & " : nouvelle opération"
+    Me.Font.Name = "Segoe UI"
+    Me.Font.Size = 9
+    Me.Width = MARGE * 2 + LARG_LABEL + LARG_CHAMP + 8
+
+    y = MARGE
+    Set cboType = AjouterListe("cboType", "Type", y): y = y + PAS
+    Set txtDate = AjouterTexte("txtDate", "Date (jj/mm/aaaa)", y): y = y + PAS
+    Set txtLibelle = AjouterTexte("txtLibelle", "Libellé", y): y = y + PAS
+    Set txtMontant = AjouterTexte("txtMontant", "Montant (€)", y): y = y + PAS
+    Set cboCategorie = AjouterListe("cboCategorie", "Catégorie", y): y = y + PAS
+    Set cboSousCategorie = AjouterListe("cboSousCategorie", "Sous-catégorie", y): y = y + PAS
+    Set cboCompte = AjouterListe("cboCompte", "Compte", y): y = y + PAS
+    Set cboCompteDest = AjouterListe("cboCompteDest", "Vers le compte", y): y = y + PAS
+    Set cboPaiement = AjouterListe("cboPaiement", "Paiement", y): y = y + PAS
+    Set txtNote = AjouterTexte("txtNote", "Note", y): y = y + PAS + 4
+
+    Set chkEnSerie = Me.Controls.Add("Forms.CheckBox.1", "chkEnSerie")
+    With chkEnSerie
+        .Caption = "Saisir une autre opération après l'enregistrement"
+        .Left = MARGE + LARG_LABEL
+        .Top = y
+        .Width = LARG_CHAMP
+        .Height = HAUT_CHAMP
+    End With
+    y = y + PAS
+
+    Set lblStatut = Me.Controls.Add("Forms.Label.1", "lblStatut")
+    With lblStatut
+        .Left = MARGE
+        .Top = y
+        .Width = LARG_LABEL + LARG_CHAMP
+        .Height = 28
+        .WordWrap = True
+        .Caption = ""
+    End With
+    y = y + 32
+
+    Set btnAnnuler = Me.Controls.Add("Forms.CommandButton.1", "btnAnnuler")
+    With btnAnnuler
+        .Caption = "Fermer"
+        .Width = 80
+        .Height = 26
+        .Left = MARGE + LARG_LABEL + LARG_CHAMP - .Width
+        .Top = y
+        .Cancel = True
+    End With
+    Set btnEnregistrer = Me.Controls.Add("Forms.CommandButton.1", "btnEnregistrer")
+    With btnEnregistrer
+        .Caption = "Enregistrer"
+        .Width = 100
+        .Height = 26
+        .Left = btnAnnuler.Left - .Width - 8
+        .Top = y
+        .Default = True
+    End With
+    y = y + 26 + MARGE
+
+    Me.Height = y + (Me.Height - Me.InsideHeight)
+
+    ' Valeurs
+    txtLibelle.MaxLength = 255
+    txtNote.MaxLength = 255
+    txtMontant.TextAlign = fmTextAlignRight
+    txtDate.Text = Format$(Date, "dd/mm/yyyy")
+
+    RemplirListe cboCompte, ValeursDistinctes(TBL_COMPTES, "Compte", "Actif", "Oui")
+    RemplirListe cboCompteDest, ValeursDistinctes(TBL_COMPTES, "Compte", "Actif", "Oui")
+    RemplirListe cboPaiement, ValeursDistinctes(TBL_PAIEMENTS, "Moyen de paiement")
+    Selectionner cboCompte, Texte(LireParam("DernierCompte", ""))
+    If cboCompte.ListIndex < 0 And cboCompte.ListCount > 0 Then cboCompte.ListIndex = 0
+
+    cboType.List = Array(TYPE_DEPENSE, TYPE_REVENU, TYPE_VIREMENT)
+    cboType.ListIndex = 0          ' déclenche cboType_Change
+End Sub
+
+Private Function AjouterLabel(ByVal nomChamp As String, ByVal texte As String, ByVal y As Single) As MSForms.Label
+    Dim l As MSForms.Label
+    Set l = Me.Controls.Add("Forms.Label.1", "lbl" & nomChamp)
+    l.Caption = texte
+    l.Left = MARGE
+    l.Top = y + 3
+    l.Width = LARG_LABEL - 6
+    l.Height = HAUT_CHAMP
+    Set AjouterLabel = l
+End Function
+
+Private Function AjouterTexte(ByVal nom As String, ByVal libelle As String, ByVal y As Single) As MSForms.TextBox
+    Dim t As MSForms.TextBox
+    AjouterLabel nom, libelle, y
+    Set t = Me.Controls.Add("Forms.TextBox.1", nom)
+    t.Left = MARGE + LARG_LABEL
+    t.Top = y
+    t.Width = LARG_CHAMP
+    t.Height = HAUT_CHAMP
+    Set AjouterTexte = t
+End Function
+
+Private Function AjouterListe(ByVal nom As String, ByVal libelle As String, ByVal y As Single) As MSForms.ComboBox
+    Dim c As MSForms.ComboBox
+    AjouterLabel nom, libelle, y
+    Set c = Me.Controls.Add("Forms.ComboBox.1", nom)
+    c.Left = MARGE + LARG_LABEL
+    c.Top = y
+    c.Width = LARG_CHAMP
+    c.Height = HAUT_CHAMP
+    c.Style = fmStyleDropDownList
+    c.MatchEntry = fmMatchEntryFirstLetter
+    c.ListRows = 12
+    Set AjouterListe = c
+End Function
+
+' ---------------------------------------------------------------
+' Listes dépendantes
+' ---------------------------------------------------------------
+Private Sub cboType_Change()
+    Dim estVirement As Boolean
+    estVirement = (Texte(cboType.Value) = TYPE_VIREMENT)
+
+    RemplirListe cboCategorie, ValeursDistinctes(TBL_CATEGORIES, "Catégorie", _
+        "Type", Texte(cboType.Value), "Active", "Oui")
+    If cboCategorie.ListCount = 1 Then cboCategorie.ListIndex = 0
+
+    cboCompteDest.Enabled = estVirement
+    Me.Controls("lblcboCompteDest").Enabled = estVirement
+    If Not estVirement Then cboCompteDest.ListIndex = -1
+    Me.Controls("lblcboCompte").Caption = IIf(estVirement, "Depuis le compte", "Compte")
+    Me.Controls("lbltxtLibelle").Caption = IIf(estVirement, "Libellé (facultatif)", "Libellé")
+    If estVirement Then Selectionner cboPaiement, "Virement"
+End Sub
+
+Private Sub cboCategorie_Change()
+    RemplirListe cboSousCategorie, ValeursDistinctes(TBL_CATEGORIES, "Sous-catégorie", _
+        "Type", Texte(cboType.Value), "Catégorie", Texte(cboCategorie.Value), "Active", "Oui")
+    If cboSousCategorie.ListCount = 1 Then cboSousCategorie.ListIndex = 0
+End Sub
+
+' ---------------------------------------------------------------
+' Boutons
+' ---------------------------------------------------------------
+Private Sub btnEnregistrer_Click()
+    Dim t As clsTransaction, d As Date, m As Double
+    Dim erreurs As String, ids As String
+
+    On Error GoTo Erreur
+
+    Set t = New clsTransaction
+    If ParseDate(txtDate.Text, d) Then
+        t.DateOperation = d
+    Else
+        erreurs = erreurs & "• Date illisible : utilise jj/mm/aaaa (ex. 05/11/2026)." & vbCrLf
+    End If
+    If ParseMontant(txtMontant.Text, m) Then
+        t.Montant = m
+    Else
+        erreurs = erreurs & "• Montant illisible : chiffres uniquement (ex. 12,50)." & vbCrLf
+    End If
+
+    t.TypeOperation = Texte(cboType.Value)
+    t.Libelle = Trim$(txtLibelle.Text)
+    t.Categorie = Texte(cboCategorie.Value)
+    t.SousCategorie = Texte(cboSousCategorie.Value)
+    t.Compte = Texte(cboCompte.Value)
+    t.CompteDestination = Texte(cboCompteDest.Value)
+    t.Paiement = Texte(cboPaiement.Value)
+    t.Note = Trim$(txtNote.Text)
+
+    If Len(erreurs) = 0 Then erreurs = t.Valider()
+    If Len(erreurs) > 0 Then
+        MsgBox "Opération non enregistrée :" & vbCrLf & vbCrLf & erreurs, vbExclamation, APP_NOM
+        Exit Sub
+    End If
+
+    ids = EnregistrerTransaction(t)
+    mNbEnregistrees = mNbEnregistrees + 1
+
+    If chkEnSerie.Value Then
+        lblStatut.ForeColor = RGB(0, 120, 60)
+        lblStatut.Caption = "Enregistré : " & t.TypeOperation & " de " & Format$(t.Montant, "#,##0.00") & _
+                            " € (ID " & ids & "). " & mNbEnregistrees & " opération(s) saisie(s)."
+        txtLibelle.Text = ""
+        txtMontant.Text = ""
+        txtNote.Text = ""
+        txtLibelle.SetFocus
+    Else
+        Me.Hide
+    End If
+    Exit Sub
+
+Erreur:
+    GererErreur "frmSaisie.Enregistrer", Err.Number, Err.Description
+End Sub
+
+Private Sub btnAnnuler_Click()
+    Me.Hide
+End Sub
+
+Private Sub UserForm_QueryClose(Cancel As Integer, CloseMode As Integer)
+    If CloseMode = vbFormControlMenu Then
+        Cancel = True
+        Me.Hide
+    End If
+End Sub
+
+' ---------------------------------------------------------------
+' Aides
+' ---------------------------------------------------------------
+Private Sub RemplirListe(ByVal c As MSForms.ComboBox, ByVal valeurs As Variant)
+    c.Clear
+    If IsArray(valeurs) Then
+        If UBound(valeurs) >= LBound(valeurs) Then c.List = valeurs
+    End If
+End Sub
+
+Private Sub Selectionner(ByVal c As MSForms.ComboBox, ByVal valeur As String)
+    Dim i As Long
+    If Len(valeur) = 0 Then Exit Sub
+    For i = 0 To c.ListCount - 1
+        If StrComp(c.List(i), valeur, vbTextCompare) = 0 Then
+            c.ListIndex = i
+            Exit Sub
+        End If
+    Next i
+End Sub
