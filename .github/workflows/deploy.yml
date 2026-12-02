@@ -27,7 +27,6 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             lectio/package-lock.json
-            revisio/package-lock.json
       - run: npm ci
       - run: npm test
       - run: node --test "parley/tests/*.test.js"
@@ -45,14 +44,6 @@ jobs:
       - run: npm run build
         working-directory: lectio
       - run: cp -r lectio/dist dist/lectio
-      # Revisio : QCM et flashcards, application Vite séparée, publiée sous /revisio/
-      - run: npm ci
-        working-directory: revisio
-      - run: npm test
-        working-directory: revisio
-      - run: npm run build
-        working-directory: revisio
-      - run: cp -r revisio/dist dist/revisio
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

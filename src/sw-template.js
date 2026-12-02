@@ -40,7 +40,7 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.startsWith(new URL('./parley/', self.location).pathname)) return;
   // Lectio (./lectio/) : même règle, il a son propre service worker.
   if (url.pathname.startsWith(new URL('./lectio/', self.location).pathname)) return;
-  // Revisio (./revisio/) : même règle, il a son propre service worker.
+  // Revisio a déménagé : ./revisio/ ne contient qu'une redirection et un service worker de nettoyage.
   if (url.pathname.startsWith(new URL('./revisio/', self.location).pathname)) return;
 
   if (req.mode === 'navigate') {
