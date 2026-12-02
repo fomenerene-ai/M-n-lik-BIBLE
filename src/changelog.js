@@ -3,6 +3,13 @@
 
 export const CHANGELOG = [
   {
+    version: '1.4.1',
+    date: '2026-12-02',
+    items: [
+      'Correctif : l’application Revisio (/revisio/) s’ouvre de nouveau normalement sur un appareil où Ménélik Bible est installée.',
+    ],
+  },
+  {
     version: '1.4.0',
     date: '2026-10-24',
     items: [
