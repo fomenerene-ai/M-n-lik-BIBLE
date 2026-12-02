@@ -14,6 +14,11 @@ Le dossier `parley/` contient Parley, un entraîneur d'anglais oral (PWA statiqu
 
 Le dossier `lectio/` contient Lectio, un lecteur vocal de documents et classeur personnel (React, TypeScript, Vite). Voir `lectio/CLAUDE.md`.
 
+## Autre application du dépôt : Revisio
+
+Le dossier `revisio/` contient Revisio : classeur, lecteur PDF avec surlignage, QCM et flashcards générés par Claude,
+révision espacée, mode examen et statistiques (React, TypeScript, Vite). Publié sous `/revisio/`. Voir `revisio/README.md`.
+
 ## Installer sur la tablette
 
 1. Ouvrir l’adresse du site dans **Chrome** (connexion nécessaire la première fois).
