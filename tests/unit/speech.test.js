@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest';
 import { splitSentences, chapterSegments } from '../../src/core/speech.js';
-import { speakableText } from '../../src/screens/stories.js';
 
 describe('lecture vocale', () => {
   it('découpe en phrases', () => {
@@ -24,10 +23,5 @@ describe('lecture vocale', () => {
     ]);
     const withNums = chapterSegments('Genèse', 1, verses, true);
     expect(withNums[2]).toEqual({ text: 'Verset 2. La terre.', n: 2 });
-  });
-
-  it('retire les références des histoires', () => {
-    expect(speakableText('Il part [[Genèse 12:1-4]]. Puis il prie ([[Genèse 12:8]]).')).toBe('Il part. Puis il prie.');
-    expect(speakableText('Voir [[Jean 3:16|ce verset]].')).toBe('Voir ce verset.');
   });
 });

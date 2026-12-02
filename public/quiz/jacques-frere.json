@@ -1,0 +1,102 @@
+{
+ "id": "jacques-frere",
+ "nom": "Jacques, frère du Seigneur",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 478,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel lien Jacques avait-il avec Jésus ?",
+   "choix": [
+    "Son frère",
+    "Son cousin",
+    "Son disciple de Galilée",
+    "Son oncle"
+   ],
+   "ref": "Galates 1:19",
+   "explication": "Je ne vis aucun autre des apôtres, si ce n’est Jacques, le frère du Seigneur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle épître porte le nom de Jacques ?",
+   "choix": [
+    "L’épître de Jacques",
+    "L’épître aux Hébreux",
+    "Jude",
+    "1 Jean"
+   ],
+   "ref": "Jacques 1:1",
+   "explication": "Jacques, serviteur de Dieu et du Seigneur Jésus-Christ."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel rôle Jacques joua-t-il au concile de Jérusalem ?",
+   "choix": [
+    "Il proposa la décision finale",
+    "Il présidait le sanhédrin",
+    "Il s’opposa à Paul",
+    "Il resta silencieux"
+   ],
+   "ref": "Actes 15:13-19",
+   "explication": "C’est pourquoi je suis d’avis qu’on ne crée pas des difficultés aux païens."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que dit l’épître de Jacques sur la foi ?",
+   "choix": [
+    "La foi sans les œuvres est morte",
+    "La foi suffit sans les œuvres",
+    "La foi vient de la loi",
+    "La foi est un secret"
+   ],
+   "ref": "Jacques 2:26",
+   "explication": "Comme le corps sans âme est mort, de même la foi sans les œuvres est morte."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Selon Jean, que pensaient les frères de Jésus pendant son ministère ?",
+   "choix": [
+    "Ils ne croyaient pas en lui",
+    "Ils étaient ses premiers disciples",
+    "Ils le protégeaient",
+    "Ils ignoraient qui il était"
+   ],
+   "ref": "Jean 7:5",
+   "explication": "Car ses frères non plus ne croyaient pas en lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Le Christ ressuscité apparut à Jacques selon quelle lettre ?",
+   "choix": [
+    "1 Corinthiens",
+    "Romains",
+    "Galates",
+    "Hébreux"
+   ],
+   "ref": "1 Corinthiens 15:7",
+   "explication": "Ensuite, il est apparu à Jacques, puis à tous les apôtres."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Paul cite Jacques parmi les colonnes de l’Église de Jérusalem.",
+   "reponse": true,
+   "ref": "Galates 2:9",
+   "explication": "Jacques, Céphas et Jean, qui sont regardés comme des colonnes."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jacques, frère du Seigneur, est le même que Jacques fils de Zébédée.",
+   "reponse": false,
+   "ref": "Actes 12:2",
+   "explication": "Jacques, frère de Jean, fut tué par Hérode bien avant le concile de Jérusalem."
+  }
+ ]
+}

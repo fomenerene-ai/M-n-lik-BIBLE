@@ -1,0 +1,102 @@
+{
+ "id": "etienne",
+ "nom": "Étienne",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 470,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pour quelle tâche Étienne fut-il choisi ?",
+   "choix": [
+    "Le service des tables",
+    "Diriger l’Église",
+    "Écrire un Évangile",
+    "Garder le temple"
+   ],
+   "ref": "Actes 6:2-5",
+   "explication": "Il n’est pas convenable que nous laissions la parole de Dieu pour servir aux tables."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment Étienne mourut-il ?",
+   "choix": [
+    "Lapidé",
+    "Crucifié",
+    "Décapité",
+    "Noyé"
+   ],
+   "ref": "Actes 7:59",
+   "explication": "Ils lapidaient Étienne, qui priait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que vit Étienne avant de mourir ?",
+   "choix": [
+    "Les cieux ouverts et Jésus à la droite de Dieu",
+    "Un char de feu",
+    "Un ange avec une épée",
+    "Moïse et Élie"
+   ],
+   "ref": "Actes 7:56",
+   "explication": "Je vois les cieux ouverts, et le Fils de l’homme debout à la droite de Dieu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Aux pieds de quel jeune homme déposa-t-on les vêtements ?",
+   "choix": [
+    "Saul",
+    "Barnabas",
+    "Jean-Marc",
+    "Timothée"
+   ],
+   "ref": "Actes 7:58",
+   "explication": "Les témoins déposèrent leurs vêtements aux pieds d’un jeune homme nommé Saul."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’hommes furent choisis avec Étienne pour le service ?",
+   "choix": [
+    "Sept en tout",
+    "Douze",
+    "Trois",
+    "Soixante-dix"
+   ],
+   "ref": "Actes 6:3",
+   "explication": "Choisissez parmi vous sept hommes, de qui l’on rende un bon témoignage."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle fut la dernière prière d’Étienne ?",
+   "choix": [
+    "Seigneur, ne leur impute pas ce péché !",
+    "Venge mon sang",
+    "Sauve-moi",
+    "Pourquoi m’as-tu abandonné ?"
+   ],
+   "ref": "Actes 7:60",
+   "explication": "Il s’écria d’une voix forte : Seigneur, ne leur impute pas ce péché !"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Étienne était plein de foi et d’Esprit Saint.",
+   "reponse": true,
+   "ref": "Actes 6:5",
+   "explication": "Ils élurent Étienne, homme plein de foi et d’Esprit Saint."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Son visage parut comme celui d’un ange devant le sanhédrin.",
+   "reponse": true,
+   "ref": "Actes 6:15",
+   "explication": "Ils virent son visage comme celui d’un ange."
+  }
+ ]
+}

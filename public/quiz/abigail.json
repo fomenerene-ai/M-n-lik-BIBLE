@@ -1,0 +1,102 @@
+{
+ "id": "abigail",
+ "nom": "Abigaïl",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 173,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était le premier mari d’Abigaïl ?",
+   "choix": [
+    "Nabal",
+    "Urie",
+    "Saül",
+    "Joab"
+   ],
+   "ref": "1 Samuel 25:3",
+   "explication": "Le nom de cet homme était Nabal, et sa femme s’appelait Abigaïl."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment la Bible décrit-elle Abigaïl ?",
+   "choix": [
+    "Intelligente et belle",
+    "Rusée et cruelle",
+    "Timide",
+    "Âgée et malade"
+   ],
+   "ref": "1 Samuel 25:3",
+   "explication": "C’était une femme de bon sens et belle de figure."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’apporta Abigaïl à David pour l’apaiser ?",
+   "choix": [
+    "Des vivres en abondance",
+    "Une épée",
+    "De l’or",
+    "Un troupeau entier"
+   ],
+   "ref": "1 Samuel 25:18",
+   "explication": "Deux cents pains, deux outres de vin, cinq moutons préparés, des grains rôtis, des raisins secs et des figues."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que signifie le nom de Nabal ?",
+   "choix": [
+    "Insensé",
+    "Riche",
+    "Généreux",
+    "Berger"
+   ],
+   "ref": "1 Samuel 25:25",
+   "explication": "Il est ce que son nom signifie : il s’appelle Nabal et il y a chez lui de la folie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de jours après la rencontre Nabal mourut-il ?",
+   "choix": [
+    "Environ dix jours",
+    "Le jour même",
+    "Un an",
+    "Quarante jours"
+   ],
+   "ref": "1 Samuel 25:38",
+   "explication": "Environ dix jours après, l’Éternel frappa Nabal, et il mourut."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Dans quelle région Nabal avait-il ses troupeaux ?",
+   "choix": [
+    "Carmel",
+    "Galaad",
+    "Basan",
+    "Galilée"
+   ],
+   "ref": "1 Samuel 25:2",
+   "explication": "Il y avait à Maon un homme fort riche, qui avait ses biens à Carmel."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Abigaïl empêcha David de se venger par lui-même.",
+   "reponse": true,
+   "ref": "1 Samuel 25:33",
+   "explication": "Béni soit ton bon sens, et bénie sois-tu de m’avoir empêché de répandre le sang."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Abigaïl devint la femme de David.",
+   "reponse": true,
+   "ref": "1 Samuel 25:42",
+   "explication": "Elle suivit les messagers de David et devint sa femme."
+  }
+ ]
+}

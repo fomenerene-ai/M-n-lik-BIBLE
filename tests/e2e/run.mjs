@@ -155,13 +155,15 @@ try {
   await page.getByRole('button', { name: 'Commencer' }).waitFor({ timeout: 60000 });
   check(true, 'Préparation : deux versions téléchargées et enregistrées');
   await page.getByRole('button', { name: 'Commencer' }).click();
-  check((await page.locator('.tile').count()) === 6, 'Accueil : 6 tuiles');
+  check((await page.locator('.explore-item').count()) === 6 && (await page.locator('.tabbar .tab').count()) === 5, 'Accueil : 6 rubriques et barre de navigation à 5 onglets');
   await shot(page, '01-accueil');
   await page.evaluate(() => navigator.serviceWorker.ready);
   bollsAllowed = false;
   external.length = 0;
 
-  check(await page.locator('.home-verse').isVisible(), 'Accueil : verset du jour affiché');
+  await page.locator('.daily').waitFor();
+  check(await page.locator('.daily .daily-text').isVisible(), 'Accueil : verset du jour affiché');
+  check((await page.locator('.status-card').count()) === 4, 'Accueil : tableau de bord (lecture, plan, mémorisation, quiz)');
   check((await page.locator('.tile-mini').count()) === 2, 'Accueil : accès Mise à jour et Réglages');
 
   /* 1 bis. Écran Mise à jour */
@@ -176,7 +178,7 @@ try {
   await page.goto(BASE + '#/');
 
   /* 2. Recherche */
-  await page.locator('.tile', { hasText: 'Recherche' }).click();
+  await page.locator('.tab[data-tab="search"]').click();
   const input = page.locator('.ref-input');
   await input.fill('jean 3:16-21');
   const t0 = Date.now();
@@ -201,7 +203,7 @@ try {
 
   /* 3. Parcours Testament → version → livres → chapitres → lecture */
   await page.goto(BASE + '#/');
-  await page.locator('.tile', { hasText: 'Ancien Testament' }).click();
+  await page.locator('.explore-item', { hasText: 'Ancien Testament' }).click();
   check((await page.locator('.version-btn').count()) === 2, 'Choix de version présenté en premier');
   await shot(page, '03-version');
   await page.locator('.version-btn', { hasText: 'Louis Segond' }).click();
@@ -229,7 +231,7 @@ try {
   await page.locator('.version-choice').waitFor();
   check(true, 'Retour : choix de version');
   await page.goBack();
-  await page.locator('.tiles').waitFor();
+  await page.locator('.explore').waitFor();
   check(true, 'Retour : accueil');
 
   /* 4. Versification : verset absent */
@@ -264,7 +266,9 @@ try {
   await page.locator('.verse[data-n="5"] .note-btn').waitFor();
   await page.locator('.verse[data-n="1"]').click();
   await page.getByRole('button', { name: 'Favori' }).click();
+  await page.locator('#toast', { hasText: 'Ajouté aux favoris' }).waitFor();
   await page.getByRole('button', { name: 'Marque-page du chapitre' }).click();
+  await page.locator('.btn-icon.bm.on').waitFor();
 
   // Version indépendante : visibles en BDS après rechargement complet
   await page.goto(BASE + '#/l/BDS/43/3');
@@ -290,7 +294,7 @@ try {
   // Audit d'accessibilité automatisé (axe-core), si AXE=chemin/vers/axe.min.js
   if (process.env.AXE) {
     const axeSrc = fs.readFileSync(process.env.AXE, 'utf8');
-    const routes = ['#/', '#/recherche/Jean%203%3A16-21', '#/t/AT', '#/t/NT/FRLSG', '#/l/FRLSG/43', '#/l/FRLSG/43/3', '#/favoris', '#/projection', '#/histoires', '#/histoires/joseph', '#/reglages', '#/mise-a-jour'];
+    const routes = ['#/', '#/recherche/Jean%203%3A16-21', '#/t/AT', '#/t/NT/FRLSG', '#/l/FRLSG/43', '#/l/FRLSG/43/3', '#/favoris', '#/projection', '#/quiz', '#/quiz/joseph', '#/plans', '#/plans/bible-1-an', '#/memoriser', '#/reglages', '#/mise-a-jour'];
     for (const theme of ['Parchemin', 'Sombre']) {
       await page.goto(BASE + '#/reglages');
       await page.getByRole('button', { name: theme }).click();
@@ -334,7 +338,7 @@ try {
     await page.locator('.verse[data-n="16"].hl-jaune').waitFor();
     await shot(page, '12-lecture-sombre');
     await page.goto(BASE + '#/');
-    await page.locator('.tile').first().waitFor();
+    await page.locator('.explore-item').first().waitFor();
     await shot(page, '13-accueil-sombre');
     await page.goto(BASE + '#/reglages');
     await page.getByRole('button', { name: 'Parchemin' }).click();
@@ -434,25 +438,81 @@ try {
   await page.locator('.live').waitFor({ state: 'detached' });
   check(true, 'Échap quitte la projection');
 
-  /* 8. Histoires */
-  await page.goto(BASE + '#/histoires');
-  await page.locator('.story-item').first().waitFor();
-  check((await page.locator('.story-item').count()) >= 15, 'Histoires : liste chargée');
-  // L'app trie par clé (« cle ») : on compare à l'index trié de la même façon
-  const alpha = await page.locator('.story-item strong').allInnerTexts();
-  const index = await page.evaluate(() => fetch('./histoires/index.json').then((r) => r.json()));
-  const sorted = [...index].sort((a, b) => a.cle.localeCompare(b.cle, 'fr')).map((x) => x.nom);
-  await page.getByRole('button', { name: 'Chronologique' }).click();
-  await page.locator('.group-title', { hasText: 'Les origines' }).waitFor();
-  const firstChrono = await page.locator('.story-item strong').first().innerText();
-  check(alpha.join() === sorted.join() && firstChrono === 'Adam', `Classements alphabétique (${alpha[0]}…) et chronologique (${firstChrono}…)`);
-  await shot(page, '09-histoires');
-  await page.locator('a.story-item[href="#/histoires/joseph"]').click();
-  await page.locator('.story-name').waitFor();
-  await shot(page, '10-fiche');
-  await page.locator('.ref-link', { hasText: 'Genèse 37:2-4' }).first().click();
-  await page.locator('.chapter-title', { hasText: 'Genèse 37' }).waitFor();
-  check((await page.locator('.verse.focus').count()) === 3, 'Référence d’histoire : ouvre le bon passage');
+  /* 8. Quiz */
+  await page.locator('.tab[data-tab="quiz"]').click();
+  await page.locator('.quiz-item').first().waitFor();
+  check((await page.locator('.quiz-item').count()) === 92, 'Quiz : 92 personnages');
+  check((await page.locator('.group-title').first().innerText()) === 'Les origines', 'Quiz : classés par période, des origines aux apôtres');
+  await page.locator('.quiz input[type="search"]').fill('moise');
+  check((await page.locator('.quiz-grid li:not([hidden])').count()) === 1, 'Quiz : recherche d’un personnage sans accent');
+  await shot(page, '09-quiz');
+  await page.locator('.quiz-item', { hasText: 'Moïse' }).click();
+  await page.locator('.quiz-question').waitFor();
+  const nQ = await page.evaluate(() => fetch('./quiz/moise.json').then((r) => r.json()).then((z) => z.questions.length));
+  let answered = 0;
+  for (;;) {
+    await page.locator('.quiz-option').first().click();
+    check((await page.locator('.quiz-option.right').count()) === 1, `Quiz : bonne réponse signalée (question ${answered + 1})`);
+    answered++;
+    if (answered === 1) {
+      await shot(page, '10-quiz-question');
+      await page.locator('.quiz-feedback button', { hasText: 'Lire' }).click();
+      await page.locator('.sheet .quiz-passage p').first().waitFor();
+      check(true, 'Quiz : passage de la correction affiché sans quitter la partie');
+      await page.getByRole('button', { name: 'Fermer' }).click();
+    }
+    const next = page.locator('.quiz-feedback .btn.primary');
+    const label = await next.innerText();
+    await next.click();
+    if (label.includes('résultat')) break;
+  }
+  check(answered === nQ && (await page.locator('.quiz-score').innerText()).includes(`/ ${nQ}`), `Quiz par personnage : ${nQ} questions puis score`);
+  await page.goto(BASE + '#/quiz/melange/2');
+  await page.locator('.quiz-question').waitFor();
+  check((await page.locator('.quiz-progress').innerText()).includes('sur 10') && (await page.locator('.quiz-person').count()) === 1, 'Quiz mélangé : 10 questions, personnage indiqué');
+  await page.getByRole('button', { name: 'Faux' }).or(page.locator('.quiz-option').first()).first().click();
+  check((await page.locator('.quiz-verdict').count()) === 1, 'Quiz mélangé : correction affichée');
+
+  /* 8 ter. Plans de lecture */
+  await page.goto(BASE + '#/plans');
+  check((await page.locator('.plan-card').count()) === 4, 'Plans : quatre parcours proposés');
+  await page.locator('.plan-card', { hasText: 'Nouveau Testament' }).click();
+  await page.getByRole('button', { name: 'Commencer aujourd’hui' }).click();
+  await page.locator('.plan-today').waitFor();
+  check((await page.locator('.plan-today .card-title').innerText()).includes('Jour 1 · Matthieu 1-3'), 'Plans : lecture du jour 1 (Matthieu 1-3)');
+  await page.getByRole('button', { name: 'Marquer comme lu' }).click();
+  await page.locator('.plan-today .card-title', { hasText: 'Jour 2' }).waitFor();
+  check((await page.locator('.plan-head').innerText()).includes('1 / 90'), 'Plans : progression enregistrée (1 / 90)');
+  await shot(page, '14-plan');
+  await page.goto(BASE + '#/');
+  check((await page.locator('.status-card', { hasText: 'jour 2' }).count()) === 1, 'Accueil : plan du jour affiché');
+
+  /* 8 quater. Mémorisation et verset en image */
+  await page.goto(BASE + '#/l/FRLSG/43/3');
+  await page.locator('.verse[data-n="16"] .verse-hit').click();
+  await page.locator('.action-bar button', { hasText: 'Mémoriser' }).click();
+  await page.locator('#toast', { hasText: 'mémoriser' }).waitFor();
+  await page.locator('.verse[data-n="16"] .verse-hit').click();
+  await page.locator('.action-bar button', { hasText: 'Image' }).click();
+  await page.locator('.card-preview[src^="blob:"]').waitFor();
+  const imgW = await page.locator('.card-preview').evaluate((i) => new Promise((r) => (i.complete ? r(i.naturalWidth) : (i.onload = () => r(i.naturalWidth)))));
+  check(imgW === 1080, 'Verset en image : carte de 1080 px générée');
+  await shot(page, '15-image');
+  const [dlImg] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Enregistrer' }).click()]);
+  check(dlImg.suggestedFilename() === 'verset-jean-3-16.png', `Verset en image : enregistrement (${dlImg.suggestedFilename()})`);
+  await page.getByRole('button', { name: 'Fermer' }).click();
+  check((await page.locator('.tab[data-tab="bible"]').getAttribute('href')) === '#/l/FRLSG/43/3', 'Onglet Bible : rouvre le dernier chapitre lu');
+  await page.goto(BASE + '#/memoriser');
+  check((await page.locator('.memo-count strong').innerText()) === '1', 'Mémoriser : 1 verset à réviser');
+  await page.getByRole('link', { name: 'Commencer la révision' }).click();
+  await page.locator('.memo-hint').waitFor();
+  check((await page.locator('.memo-hint').innerText()).startsWith('C D a t a'), 'Mémoriser : aide par initiales');
+  await page.getByRole('button', { name: 'Afficher le verset' }).click();
+  check((await page.locator('.memo-text').innerText()).includes('Car Dieu a tant aimé'), 'Mémoriser : verset révélé');
+  await page.getByRole('button', { name: 'Je le savais' }).click();
+  await page.locator('.quiz-score', { hasText: '/ 1' }).waitFor();
+  await page.goto(BASE + '#/memoriser');
+  check((await page.locator('.memo-count strong').innerText()) === '0' && (await page.locator('.memo-item').innerText()).includes('le '), 'Mémoriser : prochaine révision programmée');
 
   /* 8 bis. Lecture vocale */
   await page.goto(BASE + '#/l/FRLSG/65/1'); // Jude : un seul chapitre de 12 versets, puis Apocalypse 1
@@ -475,13 +535,6 @@ try {
     (await page.locator('.tts-bar:not([hidden])').count()) === 0 && (await page.locator('.verse.speaking').count()) === 0,
     'Lecture vocale : pause, puis arrêt',
   );
-  await page.goto(BASE + '#/histoires/abraham');
-  await page.locator('.story-name').waitFor();
-  await page.evaluate(() => (window.__spoken.length = 0));
-  await page.getByRole('button', { name: 'Écouter le récit' }).click();
-  await page.locator('.story-p.speaking').waitFor();
-  const storySpoken = await page.evaluate(() => window.__spoken.join(' '));
-  check(storySpoken.startsWith('Abraham.') && !storySpoken.includes('[['), 'Lecture vocale : récit lu sans les références');
   await page.goto(BASE + '#/');
   check((await page.locator('.tts-bar:not([hidden])').count()) === 0, 'Lecture vocale : arrêtée en quittant l’écran');
   await page.goto(BASE + '#/reglages');
@@ -496,9 +549,9 @@ try {
   await page2.goto(BASE + '#/recherche/Jean%203%3A16');
   await page2.locator('.passage', { hasText: 'Car Dieu' }).waitFor();
   check(true, 'Hors ligne : recherche fonctionnelle');
-  await page2.goto(BASE + '#/histoires/abraham');
-  await page2.locator('.story-name').waitFor();
-  check(true, 'Hors ligne : histoires lisibles');
+  await page2.goto(BASE + '#/quiz/abraham');
+  await page2.locator('.quiz-question').waitFor();
+  check(true, 'Hors ligne : quiz disponibles');
   await page2.goto(BASE + '#/projection');
   await page2.locator('.preview .slide').waitFor();
   check(true, 'Hors ligne : projection prête');

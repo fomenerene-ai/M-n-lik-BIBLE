@@ -1,0 +1,102 @@
+{
+ "id": "judas-iscariot",
+ "nom": "Judas Iscariot",
+ "groupe": "Évangiles",
+ "ordre": 440,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pour combien Judas livra-t-il Jésus ?",
+   "choix": [
+    "Trente pièces d’argent",
+    "Vingt sicles",
+    "Cent deniers",
+    "Une bourse d’or"
+   ],
+   "ref": "Matthieu 26:15",
+   "explication": "Ils lui payèrent trente pièces d’argent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Par quel geste Judas désigna-t-il Jésus ?",
+   "choix": [
+    "Un baiser",
+    "Un geste de la main",
+    "En criant son nom",
+    "En le frappant"
+   ],
+   "ref": "Matthieu 26:48-49",
+   "explication": "Celui que je baiserai, c’est lui ; saisissez-le."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle responsabilité avait Judas parmi les disciples ?",
+   "choix": [
+    "Il tenait la bourse",
+    "Il préparait les repas",
+    "Il baptisait",
+    "Il écrivait"
+   ],
+   "ref": "Jean 12:6",
+   "explication": "Il était voleur, et, tenant la bourse, il prenait ce qu’on y mettait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Dans quel jardin Judas conduisit-il la troupe ?",
+   "choix": [
+    "Gethsémané",
+    "Éden",
+    "Le jardin du tombeau",
+    "Béthanie"
+   ],
+   "ref": "Matthieu 26:36",
+   "explication": "Jésus alla avec eux dans un lieu appelé Gethsémané."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que fit-on avec l’argent rendu par Judas ?",
+   "choix": [
+    "On acheta le champ du potier",
+    "On le donna aux pauvres",
+    "On le mit dans le trésor",
+    "On le rendit à sa famille"
+   ],
+   "ref": "Matthieu 27:7",
+   "explication": "Ils achetèrent avec cet argent le champ du potier, pour la sépulture des étrangers."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui remplaça Judas parmi les douze ?",
+   "choix": [
+    "Matthias",
+    "Paul",
+    "Barnabas",
+    "Joseph Barsabbas"
+   ],
+   "ref": "Actes 1:26",
+   "explication": "Le sort tomba sur Matthias, qui fut associé aux onze apôtres."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jésus annonça qu’un des douze le livrerait.",
+   "reponse": true,
+   "ref": "Matthieu 26:21",
+   "explication": "Je vous le dis en vérité, l’un de vous me livrera."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Judas rapporta les trente pièces d’argent aux sacrificateurs.",
+   "reponse": true,
+   "ref": "Matthieu 27:3",
+   "explication": "Il se repentit et rapporta les trente pièces d’argent."
+  }
+ ]
+}

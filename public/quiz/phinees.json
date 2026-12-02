@@ -1,0 +1,102 @@
+{
+ "id": "phinees",
+ "nom": "Phinées",
+ "groupe": "Exode et conquête",
+ "ordre": 84,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De qui Phinées était-il le petit-fils ?",
+   "choix": [
+    "Aaron",
+    "Moïse",
+    "Josué",
+    "Koré"
+   ],
+   "ref": "Nombres 25:7",
+   "explication": "Phinées, fils d’Éléazar, fils du sacrificateur Aaron."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où se passa l’acte de zèle de Phinées ?",
+   "choix": [
+    "À Baal-Peor, en Moab",
+    "À Jéricho",
+    "Au Sinaï",
+    "À Silo"
+   ],
+   "ref": "Nombres 25:3-8",
+   "explication": "Israël s’attacha à Baal-Peor ; Phinées arrêta le fléau."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle alliance Dieu donna-t-il à Phinées ?",
+   "choix": [
+    "Une alliance de paix et un sacerdoce perpétuel",
+    "La royauté",
+    "Une terre à part",
+    "L’immortalité"
+   ],
+   "ref": "Nombres 25:12-13",
+   "explication": "Je lui accorde mon alliance de paix ; ce sera pour lui un sacerdoce perpétuel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’arrêta l’acte de Phinées ?",
+   "choix": [
+    "Le fléau qui frappait Israël",
+    "La guerre contre Madian",
+    "La famine",
+    "La révolte de Koré"
+   ],
+   "ref": "Nombres 25:8",
+   "explication": "Et la plaie s’arrêta parmi les enfants d’Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de personnes moururent du fléau à Peor ?",
+   "choix": [
+    "Vingt-quatre mille",
+    "Trois mille",
+    "Quatorze mille sept cents",
+    "Mille"
+   ],
+   "ref": "Nombres 25:9",
+   "explication": "Il y en eut vingt-quatre mille qui moururent de la plaie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel objet Phinées emporta-t-il dans la guerre contre Madian ?",
+   "choix": [
+    "Les ustensiles du sanctuaire et les trompettes",
+    "L’arche de l’alliance",
+    "Le bâton d’Aaron",
+    "Le serpent d’airain"
+   ],
+   "ref": "Nombres 31:6",
+   "explication": "Phinées avait en main les ustensiles du sanctuaire et les trompettes retentissantes."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Un psaume rappelle que l’acte de Phinées lui fut imputé à justice.",
+   "reponse": true,
+   "ref": "Psaumes 106:30-31",
+   "explication": "Phinées se leva pour intervenir, et la plaie s’arrêta ; cela lui fut imputé à justice."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Phinées était un sacrificateur.",
+   "reponse": true,
+   "ref": "Nombres 25:7",
+   "explication": "Il était de la lignée sacerdotale d’Aaron."
+  }
+ ]
+}

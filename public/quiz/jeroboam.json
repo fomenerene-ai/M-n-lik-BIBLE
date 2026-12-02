@@ -1,0 +1,102 @@
+{
+ "id": "jeroboam",
+ "nom": "Jéroboam",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 191,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Sur quelles tribus Jéroboam régna-t-il ?",
+   "choix": [
+    "Les dix tribus du Nord",
+    "Juda et Benjamin",
+    "Toutes les tribus",
+    "Lévi seule"
+   ],
+   "ref": "1 Rois 11:31",
+   "explication": "Je te donne dix tribus."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que fabriqua Jéroboam pour le culte ?",
+   "choix": [
+    "Deux veaux d’or",
+    "Un serpent d’airain",
+    "Une arche",
+    "Une statue de Baal"
+   ],
+   "ref": "1 Rois 12:28",
+   "explication": "Le roi fit deux veaux d’or."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Jéroboam plaça-t-il ses veaux d’or ?",
+   "choix": [
+    "À Béthel et à Dan",
+    "À Jérusalem et Samarie",
+    "À Silo et Gabaon",
+    "À Sichem et Hébron"
+   ],
+   "ref": "1 Rois 12:29",
+   "explication": "Il plaça l’un à Béthel, et il mit l’autre à Dan."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel prophète annonça à Jéroboam qu’il régnerait ?",
+   "choix": [
+    "Achija",
+    "Élie",
+    "Nathan",
+    "Jonas"
+   ],
+   "ref": "1 Rois 11:29-31",
+   "explication": "Achija déchira son manteau neuf en douze morceaux."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qu’arriva-t-il à la main de Jéroboam à Béthel ?",
+   "choix": [
+    "Elle se dessécha",
+    "Elle devint lépreuse",
+    "Elle prit feu",
+    "Elle fut coupée"
+   ],
+   "ref": "1 Rois 13:4",
+   "explication": "La main qu’il avait étendue contre l’homme de Dieu devint sèche."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Jéroboam s’était-il réfugié pour fuir Salomon ?",
+   "choix": [
+    "En Égypte",
+    "À Damas",
+    "En Moab",
+    "À Tyr"
+   ],
+   "ref": "1 Rois 11:40",
+   "explication": "Jéroboam se leva et s’enfuit en Égypte auprès de Schischak."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jéroboam voulait empêcher le peuple d’aller adorer à Jérusalem.",
+   "reponse": true,
+   "ref": "1 Rois 12:27",
+   "explication": "Si ce peuple monte à Jérusalem, son cœur retournera vers Roboam."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jéroboam était de la tribu de Juda.",
+   "reponse": false,
+   "ref": "1 Rois 11:26",
+   "explication": "Jéroboam était Éphraïmite."
+  }
+ ]
+}

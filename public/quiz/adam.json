@@ -1,0 +1,102 @@
+{
+ "id": "adam",
+ "nom": "Adam",
+ "groupe": "Les origines",
+ "ordre": 10,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quoi Dieu forma-t-il l’homme ?",
+   "choix": [
+    "De la poussière de la terre",
+    "D’une côte",
+    "De l’argile du fleuve",
+    "D’un souffle de vent"
+   ],
+   "ref": "Genèse 2:7",
+   "explication": "L’Éternel forma l’homme de la poussière de la terre et souffla dans ses narines un souffle de vie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quel jardin Dieu plaça-t-il Adam ?",
+   "choix": [
+    "Le jardin d’Éden",
+    "Le jardin de Gethsémané",
+    "Le jardin du roi",
+    "Le jardin de Saron"
+   ],
+   "ref": "Genèse 2:8",
+   "explication": "Dieu planta un jardin en Éden, du côté de l’orient, et y mit l’homme."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quel arbre Adam ne devait-il pas manger ?",
+   "choix": [
+    "L’arbre de la connaissance du bien et du mal",
+    "L’arbre de vie",
+    "Le figuier",
+    "L’olivier"
+   ],
+   "ref": "Genèse 2:17",
+   "explication": "Dieu l’avait averti : le jour où il en mangerait, il mourrait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’est-ce qu’Adam fit en premier avec les animaux ?",
+   "choix": [
+    "Il leur donna des noms",
+    "Il les compta",
+    "Il les offrit en sacrifice",
+    "Il les fit entrer dans l’arche"
+   ],
+   "ref": "Genèse 2:19-20",
+   "explication": "Dieu fit venir les animaux vers l’homme pour voir comment il les appellerait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment s’appelle le troisième fils d’Adam, né après la mort d’Abel ?",
+   "choix": [
+    "Seth",
+    "Hénoc",
+    "Noé",
+    "Lémec"
+   ],
+   "ref": "Genèse 4:25",
+   "explication": "Ève lui donna le nom de Seth, car Dieu lui avait donné un autre fils à la place d’Abel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "À quel âge Adam mourut-il ?",
+   "choix": [
+    "930 ans",
+    "969 ans",
+    "800 ans",
+    "120 ans"
+   ],
+   "ref": "Genèse 5:5",
+   "explication": "Tous les jours qu’Adam vécut furent de neuf cent trente ans."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Adam et Ève se cachèrent de Dieu après avoir mangé du fruit défendu.",
+   "reponse": true,
+   "ref": "Genèse 3:8",
+   "explication": "Ils se cachèrent parmi les arbres du jardin en entendant la voix de l’Éternel."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Dieu fit à Adam et à sa femme des habits de feuilles de vigne.",
+   "reponse": false,
+   "ref": "Genèse 3:21",
+   "explication": "Ils s’étaient fait des ceintures de feuilles de figuier ; Dieu leur fit des habits de peau."
+  }
+ ]
+}

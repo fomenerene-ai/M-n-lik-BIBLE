@@ -1,0 +1,102 @@
+{
+ "id": "absalom",
+ "nom": "Absalom",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 175,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était le père d’Absalom ?",
+   "choix": [
+    "David",
+    "Saül",
+    "Salomon",
+    "Joab"
+   ],
+   "ref": "2 Samuel 3:3",
+   "explication": "Le troisième fils de David, Absalom, fils de Maaca."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qu’est-ce qui retint Absalom dans un arbre ?",
+   "choix": [
+    "Sa chevelure",
+    "Son manteau",
+    "Une corde",
+    "Ses armes"
+   ],
+   "ref": "2 Samuel 18:9",
+   "explication": "Sa tête fut prise au térébinthe, et il demeura suspendu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Contre qui Absalom se révolta-t-il ?",
+   "choix": [
+    "Son père David",
+    "Saül",
+    "Salomon",
+    "Joab"
+   ],
+   "ref": "2 Samuel 15:10",
+   "explication": "Absalom envoya des espions : Absalom règne à Hébron !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui tua Absalom malgré l’ordre du roi ?",
+   "choix": [
+    "Joab",
+    "Abner",
+    "Ittaï",
+    "Benaja"
+   ],
+   "ref": "2 Samuel 18:14",
+   "explication": "Joab prit trois javelots et les enfonça dans le cœur d’Absalom."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel frère Absalom fit-il tuer pour venger sa sœur Tamar ?",
+   "choix": [
+    "Amnon",
+    "Adonija",
+    "Salomon",
+    "Chileab"
+   ],
+   "ref": "2 Samuel 13:28-29",
+   "explication": "Les serviteurs d’Absalom traitèrent Amnon comme Absalom l’avait ordonné."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel conseiller de David passa du côté d’Absalom ?",
+   "choix": [
+    "Achitophel",
+    "Huschaï",
+    "Nathan",
+    "Tsadok"
+   ],
+   "ref": "2 Samuel 15:12",
+   "explication": "Absalom envoya chercher Achitophel, conseiller de David."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "David pleura : Mon fils Absalom ! Que ne suis-je mort à ta place !",
+   "reponse": true,
+   "ref": "2 Samuel 18:33",
+   "explication": "Le roi fut saisi d’émotion et pleura."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Absalom gagnait le cœur du peuple à la porte de la ville.",
+   "reponse": true,
+   "ref": "2 Samuel 15:6",
+   "explication": "Absalom séduisait le cœur des gens d’Israël."
+  }
+ ]
+}

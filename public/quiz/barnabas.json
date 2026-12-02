@@ -1,0 +1,102 @@
+{
+ "id": "barnabas",
+ "nom": "Barnabas",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 476,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que signifie le surnom Barnabas ?",
+   "choix": [
+    "Fils d’exhortation",
+    "Fils du tonnerre",
+    "Pierre",
+    "Ami de Dieu"
+   ],
+   "ref": "Actes 4:36",
+   "explication": "Barnabas, ce qui signifie fils d’exhortation."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui Barnabas présenta-t-il aux apôtres à Jérusalem ?",
+   "choix": [
+    "Saul",
+    "Pierre",
+    "Philippe",
+    "Corneille"
+   ],
+   "ref": "Actes 9:27",
+   "explication": "Barnabas, l’ayant pris avec lui, le conduisit vers les apôtres."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quelle île Barnabas était-il originaire ?",
+   "choix": [
+    "Chypre",
+    "Malte",
+    "Crète",
+    "Rhodes"
+   ],
+   "ref": "Actes 4:36",
+   "explication": "Joseph, surnommé Barnabas, Lévite, originaire de Chypre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’avait fait Barnabas d’un champ qu’il possédait ?",
+   "choix": [
+    "Il le vendit et apporta l’argent aux apôtres",
+    "Il le donna à son cousin",
+    "Il y bâtit une église",
+    "Il le garda"
+   ],
+   "ref": "Actes 4:37",
+   "explication": "Il vendit un champ qu’il possédait, apporta l’argent, et le déposa aux pieds des apôtres."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pourquoi Paul et Barnabas se séparèrent-ils ?",
+   "choix": [
+    "À cause de Jean-Marc",
+    "À cause de Pierre",
+    "Pour une question de doctrine",
+    "Par ordre du conseil"
+   ],
+   "ref": "Actes 15:37-39",
+   "explication": "Barnabas voulait emmener aussi Jean, surnommé Marc ; le désaccord fut tel qu’ils se séparèrent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pour qui les habitants de Lystre prirent-ils Barnabas ?",
+   "choix": [
+    "Jupiter",
+    "Mercure",
+    "Apollon",
+    "Hercule"
+   ],
+   "ref": "Actes 14:12",
+   "explication": "Ils appelaient Barnabas Jupiter, et Paul Mercure."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "C’est à Antioche que les disciples furent appelés chrétiens, au temps de Barnabas et Saul.",
+   "reponse": true,
+   "ref": "Actes 11:26",
+   "explication": "Ce fut à Antioche que, pour la première fois, les disciples furent appelés chrétiens."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Barnabas est décrit comme un homme de bien, plein d’Esprit Saint et de foi.",
+   "reponse": true,
+   "ref": "Actes 11:24",
+   "explication": "C’était un homme de bien, plein d’Esprit Saint et de foi."
+  }
+ ]
+}

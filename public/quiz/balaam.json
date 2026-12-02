@@ -1,0 +1,102 @@
+{
+ "id": "balaam",
+ "nom": "Balaam",
+ "groupe": "Exode et conquête",
+ "ordre": 83,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel animal parla à Balaam ?",
+   "choix": [
+    "Son ânesse",
+    "Son chameau",
+    "Un serpent",
+    "Un corbeau"
+   ],
+   "ref": "Nombres 22:28",
+   "explication": "L’Éternel ouvrit la bouche de l’ânesse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel roi demanda à Balaam de maudire Israël ?",
+   "choix": [
+    "Balak, roi de Moab",
+    "Pharaon",
+    "Sihon",
+    "Og"
+   ],
+   "ref": "Nombres 22:4-6",
+   "explication": "Balak, fils de Tsippor, roi de Moab, envoya chercher Balaam."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui barrait le chemin de l’ânesse de Balaam ?",
+   "choix": [
+    "L’ange de l’Éternel",
+    "Un lion",
+    "Des soldats moabites",
+    "Un torrent"
+   ],
+   "ref": "Nombres 22:23",
+   "explication": "L’ânesse vit l’ange de l’Éternel qui se tenait dans le chemin, son épée nue à la main."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que prononça finalement Balaam sur Israël ?",
+   "choix": [
+    "Des bénédictions",
+    "Des malédictions",
+    "Un jugement",
+    "Rien du tout"
+   ],
+   "ref": "Nombres 24:10",
+   "explication": "Tu les bénis, voilà déjà la troisième fois !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle prophétie Balaam prononça-t-il sur l’avenir ?",
+   "choix": [
+    "Un astre sort de Jacob",
+    "Un enfant nous est né",
+    "Une vierge enfantera",
+    "Le lion de Juda vaincra"
+   ],
+   "ref": "Nombres 24:17",
+   "explication": "Un astre sort de Jacob, un sceptre s’élève d’Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment Balaam mourut-il ?",
+   "choix": [
+    "Tué par Israël parmi les Madianites",
+    "Mordu par un serpent",
+    "De vieillesse",
+    "Frappé par l’ange"
+   ],
+   "ref": "Nombres 31:8",
+   "explication": "Ils tuèrent aussi par l’épée Balaam, fils de Beor."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Balaam frappa son ânesse à trois reprises.",
+   "reponse": true,
+   "ref": "Nombres 22:28",
+   "explication": "Que t’ai-je fait, pour que tu m’aies frappée déjà trois fois ?"
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Balaam conseilla de faire tomber Israël dans le péché à Peor.",
+   "reponse": true,
+   "ref": "Nombres 31:16",
+   "explication": "Ce sont elles qui, sur la parole de Balaam, ont entraîné les enfants d’Israël à l’infidélité."
+  }
+ ]
+}

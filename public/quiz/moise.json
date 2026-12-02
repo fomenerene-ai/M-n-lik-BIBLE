@@ -1,0 +1,102 @@
+{
+ "id": "moise",
+ "nom": "Moïse",
+ "groupe": "Exode et conquête",
+ "ordre": 70,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Où la mère de Moïse le cacha-t-elle bébé ?",
+   "choix": [
+    "Dans un panier de jonc sur le Nil",
+    "Dans une grotte",
+    "Dans le temple",
+    "Chez les Madianites"
+   ],
+   "ref": "Exode 2:3",
+   "explication": "Elle prit une caisse de jonc, y mit l’enfant et la déposa parmi les roseaux, sur le bord du fleuve."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Sous quelle forme Dieu apparut-il à Moïse sur le mont Horeb ?",
+   "choix": [
+    "Un buisson ardent",
+    "Une colonne de nuée",
+    "Une colombe",
+    "Un ange armé"
+   ],
+   "ref": "Exode 3:2",
+   "explication": "Le buisson était tout en feu, et le buisson ne se consumait point."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Sur quelle montagne Moïse reçut-il les dix commandements ?",
+   "choix": [
+    "Le mont Sinaï",
+    "Le mont Nebo",
+    "Le mont Carmel",
+    "Le mont Sion"
+   ],
+   "ref": "Exode 19:20",
+   "explication": "L’Éternel descendit sur la montagne de Sinaï et appela Moïse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui adopta Moïse ?",
+   "choix": [
+    "La fille de Pharaon",
+    "Jéthro",
+    "Miriam",
+    "La femme de Potiphar"
+   ],
+   "ref": "Exode 2:10",
+   "explication": "Il fut pour elle comme un fils, et elle lui donna le nom de Moïse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel nom Dieu révéla-t-il à Moïse ?",
+   "choix": [
+    "Je suis celui qui suis",
+    "L’Éternel des armées",
+    "Le Dieu fort",
+    "Emmanuel"
+   ],
+   "ref": "Exode 3:14",
+   "explication": "Dieu dit à Moïse : Je suis celui qui suis."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pourquoi Moïse n’entra-t-il pas en Canaan ?",
+   "choix": [
+    "Il frappa le rocher au lieu de lui parler",
+    "Il fabriqua le veau d’or",
+    "Il tua un Égyptien",
+    "Il refusa d’aller vers Pharaon"
+   ],
+   "ref": "Nombres 20:11-12",
+   "explication": "Parce que vous n’avez pas cru en moi, vous ne ferez point entrer cette assemblée dans le pays."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Moïse mourut sur le mont Nebo, après avoir vu le pays promis.",
+   "reponse": true,
+   "ref": "Deutéronome 34:1-5",
+   "explication": "L’Éternel lui fit voir tout le pays, puis Moïse mourut là."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Moïse avait quatre-vingts ans quand il parla à Pharaon.",
+   "reponse": true,
+   "ref": "Exode 7:7",
+   "explication": "Moïse était âgé de quatre-vingts ans, et Aaron de quatre-vingt-trois ans."
+  }
+ ]
+}

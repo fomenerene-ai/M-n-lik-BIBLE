@@ -1,0 +1,102 @@
+{
+ "id": "zorobabel",
+ "nom": "Zorobabel",
+ "groupe": "Exil et retour",
+ "ordre": 345,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que Zorobabel entreprit-il à Jérusalem ?",
+   "choix": [
+    "Rebâtir le temple",
+    "Rebâtir les murailles",
+    "Construire un palais",
+    "Fonder une synagogue"
+   ],
+   "ref": "Esdras 3:8",
+   "explication": "Zorobabel et Josué se mirent à l’œuvre pour la maison de Dieu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quels prophètes encouragèrent Zorobabel ?",
+   "choix": [
+    "Aggée et Zacharie",
+    "Élie et Élisée",
+    "Ésaïe et Jérémie",
+    "Daniel et Ézéchiel"
+   ],
+   "ref": "Esdras 5:1-2",
+   "explication": "Les prophètes Aggée et Zacharie prophétisèrent ; alors Zorobabel se leva."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Avec quel souverain sacrificateur Zorobabel travailla-t-il ?",
+   "choix": [
+    "Josué, fils de Jotsadak",
+    "Esdras",
+    "Éli",
+    "Tsadok"
+   ],
+   "ref": "Aggée 1:1",
+   "explication": "À Zorobabel, gouverneur de Juda, et à Josué, souverain sacrificateur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle parole Zacharie adressa-t-il à Zorobabel ?",
+   "choix": [
+    "Ce n’est ni par la puissance ni par la force, mais par mon esprit",
+    "Lève-toi et bâtis",
+    "Ne crains rien",
+    "Va en paix"
+   ],
+   "ref": "Zacharie 4:6",
+   "explication": "Ce n’est ni par la puissance ni par la force, mais par mon esprit, dit l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que fit le peuple à la pose des fondations du temple ?",
+   "choix": [
+    "Les uns crièrent de joie, les anciens pleurèrent",
+    "Tous jeûnèrent",
+    "Ils repartirent à Babylone",
+    "Ils sacrifièrent mille taureaux"
+   ],
+   "ref": "Esdras 3:12",
+   "explication": "Beaucoup de vieillards, qui avaient vu la première maison, pleuraient à grand bruit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment Dieu appelle-t-il Zorobabel dans Aggée ?",
+   "choix": [
+    "Comme un sceau",
+    "Comme une pierre",
+    "Comme un lion",
+    "Comme une lampe"
+   ],
+   "ref": "Aggée 2:23",
+   "explication": "Je te garderai comme un sceau, car je t’ai choisi."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Zorobabel était gouverneur de Juda.",
+   "reponse": true,
+   "ref": "Aggée 1:1",
+   "explication": "Zorobabel, fils de Schealthiel, gouverneur de Juda."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Zorobabel figure dans la généalogie de Jésus selon Matthieu.",
+   "reponse": true,
+   "ref": "Matthieu 1:12",
+   "explication": "Salathiel engendra Zorobabel."
+  }
+ ]
+}

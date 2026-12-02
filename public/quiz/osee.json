@@ -1,0 +1,102 @@
+{
+ "id": "osee",
+ "nom": "Osée",
+ "groupe": "Prophètes",
+ "ordre": 265,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle femme Dieu demanda-t-il à Osée d’épouser ?",
+   "choix": [
+    "Gomer, une femme infidèle",
+    "Ruth",
+    "Une sacrificatrice",
+    "Une princesse"
+   ],
+   "ref": "Osée 1:2-3",
+   "explication": "Il alla prendre Gomer, fille de Diblaïm."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que représente le mariage d’Osée ?",
+   "choix": [
+    "L’amour fidèle de Dieu pour un peuple infidèle",
+    "La sagesse de Salomon",
+    "La création",
+    "La royauté de David"
+   ],
+   "ref": "Osée 3:1",
+   "explication": "Aime-la comme l’Éternel aime les enfants d’Israël, qui se tournent vers d’autres dieux."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel nom reçut un fils d’Osée, signifiant « pas mon peuple » ?",
+   "choix": [
+    "Lo-Ammi",
+    "Jizreel",
+    "Lo-Ruchama",
+    "Emmanuel"
+   ],
+   "ref": "Osée 1:9",
+   "explication": "Donne-lui le nom de Lo-Ammi, car vous n’êtes pas mon peuple."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Pour quel prix Osée racheta-t-il sa femme ?",
+   "choix": [
+    "Quinze sicles d’argent et de l’orge",
+    "Trente sicles d’argent",
+    "Un champ",
+    "Mille pièces d’or"
+   ],
+   "ref": "Osée 3:2",
+   "explication": "Je l’achetai pour quinze sicles d’argent, un homer d’orge et un léthec d’orge."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel verset d’Osée Jésus cite-t-il sur la miséricorde ?",
+   "choix": [
+    "J’aime la piété et non les sacrifices",
+    "Mon peuple est détruit faute de connaissance",
+    "J’ai appelé mon fils hors d’Égypte",
+    "Semez selon la justice"
+   ],
+   "ref": "Osée 6:6",
+   "explication": "Car j’aime la piété et non les sacrifices."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel nom reçut le premier fils d’Osée ?",
+   "choix": [
+    "Jizreel",
+    "Lo-Ammi",
+    "Ammi",
+    "Ephraïm"
+   ],
+   "ref": "Osée 1:4",
+   "explication": "Donne-lui le nom de Jizreel."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Osée annonce que Dieu appellera « mon peuple » celui qui n’était pas son peuple.",
+   "reponse": true,
+   "ref": "Osée 2:25",
+   "explication": "Je dirai à Lo-Ammi : Tu es mon peuple !"
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Osée prophétisait surtout contre Babylone.",
+   "reponse": false,
+   "ref": "Osée 1:1",
+   "explication": "Il prophétisait au royaume d’Israël, sous Jéroboam II."
+  }
+ ]
+}

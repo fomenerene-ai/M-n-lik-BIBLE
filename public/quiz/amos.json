@@ -1,0 +1,102 @@
+{
+ "id": "amos",
+ "nom": "Amos",
+ "groupe": "Prophètes",
+ "ordre": 264,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel était le métier d’Amos avant d’être prophète ?",
+   "choix": [
+    "Berger et cultivateur de sycomores",
+    "Sacrificateur",
+    "Scribe",
+    "Soldat"
+   ],
+   "ref": "Amos 7:14",
+   "explication": "J’étais berger, et je cultivais des sycomores."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quelle ville était Amos ?",
+   "choix": [
+    "Tekoa",
+    "Béthel",
+    "Anathoth",
+    "Nazareth"
+   ],
+   "ref": "Amos 1:1",
+   "explication": "Paroles d’Amos, l’un des bergers de Tekoa."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Dans quel royaume Amos fut-il envoyé prophétiser ?",
+   "choix": [
+    "Israël, le royaume du Nord",
+    "Juda",
+    "Moab",
+    "L’Égypte"
+   ],
+   "ref": "Amos 7:15",
+   "explication": "Va, prophétise à mon peuple d’Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel sacrificateur de Béthel s’opposa à Amos ?",
+   "choix": [
+    "Amatsia",
+    "Éli",
+    "Tsadok",
+    "Abiathar"
+   ],
+   "ref": "Amos 7:10",
+   "explication": "Amatsia, prêtre de Béthel, fit dire à Jéroboam : Amos conspire contre toi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel objet Amos vit-il dans une vision ?",
+   "choix": [
+    "Un niveau",
+    "Une échelle",
+    "Un chandelier d’or",
+    "Un rouleau volant"
+   ],
+   "ref": "Amos 7:7-8",
+   "explication": "Voici, je mettrai le niveau au milieu de mon peuple d’Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle phrase célèbre d’Amos parle de justice ?",
+   "choix": [
+    "Que la droiture soit comme un courant d’eau",
+    "Cherchez l’Éternel pendant qu’il se trouve",
+    "Le juste vivra par sa foi",
+    "Préparez le chemin du Seigneur"
+   ],
+   "ref": "Amos 5:24",
+   "explication": "Que la droiture soit comme un courant d’eau, et la justice comme un torrent qui jamais ne tarit."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Amos dénonçait l’oppression des pauvres.",
+   "reponse": true,
+   "ref": "Amos 2:6",
+   "explication": "Ils ont vendu le juste pour de l’argent, et le pauvre pour une paire de souliers."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Amos était fils de prophète.",
+   "reponse": false,
+   "ref": "Amos 7:14",
+   "explication": "Je ne suis ni prophète, ni fils de prophète."
+  }
+ ]
+}

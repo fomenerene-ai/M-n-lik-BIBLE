@@ -1,0 +1,102 @@
+{
+ "id": "debora",
+ "nom": "Débora",
+ "groupe": "Juges",
+ "ordre": 122,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle fonction exerçait Débora en Israël ?",
+   "choix": [
+    "Prophétesse et juge",
+    "Reine",
+    "Sacrificatrice",
+    "Servante du temple"
+   ],
+   "ref": "Juges 4:4",
+   "explication": "Débora, prophétesse, femme de Lappidoth, jugeait Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Sous quel arbre Débora siégeait-elle ?",
+   "choix": [
+    "Un palmier",
+    "Un chêne",
+    "Un figuier",
+    "Un olivier"
+   ],
+   "ref": "Juges 4:5",
+   "explication": "Elle siégeait sous le palmier de Débora, entre Rama et Béthel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel chef militaire Débora appela-t-elle ?",
+   "choix": [
+    "Barak",
+    "Gédéon",
+    "Jephthé",
+    "Samson"
+   ],
+   "ref": "Juges 4:6",
+   "explication": "Elle envoya appeler Barak, fils d’Abinoam."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel général cananéen fut vaincu ?",
+   "choix": [
+    "Sisera",
+    "Goliath",
+    "Og",
+    "Holopherne"
+   ],
+   "ref": "Juges 4:7",
+   "explication": "J’attirerai vers toi Sisera, chef de l’armée de Jabin."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui tua Sisera ?",
+   "choix": [
+    "Jaël, femme de Héber",
+    "Débora",
+    "Barak",
+    "Un serviteur"
+   ],
+   "ref": "Juges 4:21",
+   "explication": "Jaël prit un pieu de la tente et l’enfonça dans sa tempe."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Près de quel torrent l’armée de Sisera fut-elle battue ?",
+   "choix": [
+    "Le torrent de Kison",
+    "Le torrent du Kidron",
+    "Le torrent de Jabbok",
+    "Le torrent de Kerith"
+   ],
+   "ref": "Juges 4:13",
+   "explication": "Sisera rassembla ses chars et tout le peuple jusqu’au torrent de Kison."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Barak refusa d’y aller sans Débora.",
+   "reponse": true,
+   "ref": "Juges 4:8",
+   "explication": "Si tu viens avec moi, j’irai ; mais si tu ne viens pas avec moi, je n’irai pas."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Débora et Barak chantèrent un cantique après la victoire.",
+   "reponse": true,
+   "ref": "Juges 5:1",
+   "explication": "En ce jour-là, Débora chanta ce cantique, avec Barak."
+  }
+ ]
+}

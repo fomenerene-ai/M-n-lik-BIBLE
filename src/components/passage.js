@@ -5,6 +5,8 @@
 // étend la sélection jusqu'à lui (suite de versets). Le bouton retour ferme le menu.
 
 import { h, icon, toast, sheet, confirmDialog, copyText } from '../ui.js';
+import { openVerseImage } from './verse-image.js';
+import { addToMemo } from '../screens/memo.js';
 import { ICONS } from '../icons.js';
 import { pushOverlay, popOverlay } from '../router.js';
 import { formatRef } from '../core/reference.js';
@@ -147,6 +149,13 @@ export function createPassage(o) {
     return parts.join(' ');
   }
 
+  // Texte seul, sans numéros (image)
+  const selPlain = () => {
+    const parts = [];
+    for (let n = sel.vs; n <= sel.ve; n++) if (present.has(n)) parts.push(present.get(n));
+    return parts.join(' ');
+  };
+
   const closeFromBack = () => {
     clearSel();
     return true;
@@ -223,6 +232,14 @@ export function createPassage(o) {
         actionBtn(ICONS.projection, 'Projection', async () => {
           await addToQueue(refOfSel());
           toast('Ajouté à la projection');
+          clearSel();
+        }),
+        actionBtn(ICONS.image, 'Image', () => {
+          openVerseImage({ text: selPlain(), ref: formatRef(refOfSel()), version: VERSIONS[version].label });
+          clearSel();
+        }),
+        actionBtn(ICONS.memo, 'Mémoriser', async () => {
+          toast((await addToMemo(refOfSel())) ? 'Ajouté à vos versets à mémoriser' : 'Déjà dans vos versets à mémoriser');
           clearSel();
         }),
       ),

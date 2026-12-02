@@ -1,0 +1,102 @@
+{
+ "id": "trois-compagnons",
+ "nom": "Schadrac, Méschac et Abed-Nego",
+ "groupe": "Exil et retour",
+ "ordre": 333,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pourquoi furent-ils jetés dans la fournaise ?",
+   "choix": [
+    "Ils refusèrent d’adorer la statue d’or",
+    "Ils avaient volé",
+    "Ils avaient fui",
+    "Ils avaient insulté Daniel"
+   ],
+   "ref": "Daniel 3:12",
+   "explication": "Ils n’adorent point la statue d’or que tu as élevée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Combien d’hommes le roi vit-il marcher dans le feu ?",
+   "choix": [
+    "Quatre",
+    "Trois",
+    "Deux",
+    "Sept"
+   ],
+   "ref": "Daniel 3:25",
+   "explication": "Je vois quatre hommes sans liens, qui marchent au milieu du feu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de fois la fournaise fut-elle chauffée plus que d’ordinaire ?",
+   "choix": [
+    "Sept fois",
+    "Deux fois",
+    "Trois fois",
+    "Dix fois"
+   ],
+   "ref": "Daniel 3:19",
+   "explication": "Il ordonna de chauffer la fournaise sept fois plus qu’il ne convenait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quels étaient leurs noms hébreux ?",
+   "choix": [
+    "Hanania, Mischaël et Azaria",
+    "Sem, Cham et Japhet",
+    "Pierre, Jacques et Jean",
+    "Nadab, Abihu et Éléazar"
+   ],
+   "ref": "Daniel 1:7",
+   "explication": "Il donna à Hanania le nom de Schadrac, à Mischaël celui de Méschac, et à Azaria celui d’Abed-Nego."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Dans quelle plaine la statue d’or fut-elle dressée ?",
+   "choix": [
+    "La plaine de Dura",
+    "La plaine de Schinear",
+    "La plaine de Jizreel",
+    "La plaine de Moab"
+   ],
+   "ref": "Daniel 3:1",
+   "explication": "Il la dressa dans la vallée de Dura, dans la province de Babylone."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle était la hauteur de la statue d’or ?",
+   "choix": [
+    "Soixante coudées",
+    "Dix coudées",
+    "Cent coudées",
+    "Trente coudées"
+   ],
+   "ref": "Daniel 3:1",
+   "explication": "Elle avait soixante coudées de hauteur et six coudées de largeur."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Leurs vêtements ne sentaient même pas la fumée en sortant.",
+   "reponse": true,
+   "ref": "Daniel 3:27",
+   "explication": "Le feu n’avait eu aucun pouvoir sur leur corps."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Ils dirent que, même si Dieu ne les délivrait pas, ils n’adoreraient pas la statue.",
+   "reponse": true,
+   "ref": "Daniel 3:17-18",
+   "explication": "Sinon, sache, ô roi, que nous ne servirons pas tes dieux."
+  }
+ ]
+}

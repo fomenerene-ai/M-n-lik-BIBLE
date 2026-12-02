@@ -1,0 +1,102 @@
+{
+ "id": "jacob",
+ "nom": "Jacob",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 51,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel nouveau nom Jacob reçut-il après avoir lutté avec Dieu ?",
+   "choix": [
+    "Israël",
+    "Abraham",
+    "Édom",
+    "Benjamin"
+   ],
+   "ref": "Genèse 32:28",
+   "explication": "Ton nom ne sera plus Jacob, mais tu seras appelé Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Combien de fils eut Jacob ?",
+   "choix": [
+    "Douze",
+    "Sept",
+    "Dix",
+    "Treize"
+   ],
+   "ref": "Genèse 35:22",
+   "explication": "Les fils de Jacob étaient au nombre de douze."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que vit Jacob en songe à Béthel ?",
+   "choix": [
+    "Une échelle reliant la terre au ciel",
+    "Sept vaches grasses",
+    "Un buisson ardent",
+    "Une grande statue"
+   ],
+   "ref": "Genèse 28:12",
+   "explication": "Une échelle était appuyée sur la terre, son sommet touchait au ciel, et des anges y montaient et descendaient."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien d’années Jacob servit-il Laban pour Rachel ?",
+   "choix": [
+    "Quatorze ans au total",
+    "Sept ans seulement",
+    "Vingt et un ans",
+    "Trois ans"
+   ],
+   "ref": "Genèse 29:20-30",
+   "explication": "Sept ans pour Rachel, puis Laban lui donna Léa ; il servit encore sept ans."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel fils Jacob aimait-il plus que les autres ?",
+   "choix": [
+    "Joseph",
+    "Ruben",
+    "Juda",
+    "Lévi"
+   ],
+   "ref": "Genèse 37:3",
+   "explication": "Israël aimait Joseph plus que tous ses autres fils, parce qu’il l’avait eu dans sa vieillesse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Jacob mourut-il ?",
+   "choix": [
+    "En Égypte",
+    "À Béthel",
+    "À Hébron",
+    "À Charan"
+   ],
+   "ref": "Genèse 47:28",
+   "explication": "Jacob vécut dix-sept ans dans le pays d’Égypte."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jacob boita après sa lutte avec l’homme mystérieux.",
+   "reponse": true,
+   "ref": "Genèse 32:31",
+   "explication": "Il boitait de la hanche."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jacob épousa Rachel avant Léa.",
+   "reponse": false,
+   "ref": "Genèse 29:23-28",
+   "explication": "Laban lui donna d’abord Léa, puis Rachel une semaine plus tard."
+  }
+ ]
+}

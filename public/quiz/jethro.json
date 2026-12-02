@@ -1,0 +1,102 @@
+{
+ "id": "jethro",
+ "nom": "Jéthro",
+ "groupe": "Exode et conquête",
+ "ordre": 73,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel lien Jéthro avait-il avec Moïse ?",
+   "choix": [
+    "Son beau-père",
+    "Son oncle",
+    "Son frère",
+    "Son maître d’école"
+   ],
+   "ref": "Exode 18:1",
+   "explication": "Jéthro, sacrificateur de Madian, beau-père de Moïse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel peuple Jéthro était-il sacrificateur ?",
+   "choix": [
+    "Madian",
+    "Moab",
+    "Édom",
+    "Égypte"
+   ],
+   "ref": "Exode 3:1",
+   "explication": "Moïse faisait paître le troupeau de Jéthro, sacrificateur de Madian."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle fille de Jéthro Moïse épousa-t-il ?",
+   "choix": [
+    "Séphora",
+    "Rachel",
+    "Miriam",
+    "Ruth"
+   ],
+   "ref": "Exode 2:21",
+   "explication": "Jéthro donna à Moïse Séphora, sa fille."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel conseil Jéthro donna-t-il à Moïse ?",
+   "choix": [
+    "Établir des chefs pour juger le peuple",
+    "Retourner en Égypte",
+    "Construire une arche",
+    "Partir seul vers Canaan"
+   ],
+   "ref": "Exode 18:21-22",
+   "explication": "Choisis des hommes capables pour juger le peuple ; ils porteront le fardeau avec toi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel autre nom est donné au beau-père de Moïse ?",
+   "choix": [
+    "Réuel",
+    "Laban",
+    "Hobab, son frère",
+    "Balak"
+   ],
+   "ref": "Exode 2:18",
+   "explication": "Quand elles furent de retour auprès de Réuel, leur père."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de filles avait le sacrificateur de Madian ?",
+   "choix": [
+    "Sept",
+    "Deux",
+    "Trois",
+    "Douze"
+   ],
+   "ref": "Exode 2:16",
+   "explication": "Le sacrificateur de Madian avait sept filles."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jéthro se réjouit de ce que Dieu avait fait pour Israël.",
+   "reponse": true,
+   "ref": "Exode 18:9",
+   "explication": "Jéthro se réjouit de tout le bien que l’Éternel avait fait à Israël."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jéthro accompagna Israël jusqu’en Canaan.",
+   "reponse": false,
+   "ref": "Exode 18:27",
+   "explication": "Moïse laissa partir son beau-père, qui s’en alla dans son pays."
+  }
+ ]
+}

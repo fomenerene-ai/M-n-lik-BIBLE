@@ -1,0 +1,102 @@
+{
+ "id": "marie-magdala",
+ "nom": "Marie de Magdala",
+ "groupe": "Évangiles",
+ "ordre": 421,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "À qui Jésus ressuscité apparut-il en premier selon Marc ?",
+   "choix": [
+    "Marie de Magdala",
+    "Pierre",
+    "Jean",
+    "Thomas"
+   ],
+   "ref": "Marc 16:9",
+   "explication": "Jésus apparut d’abord à Marie de Magdala, de laquelle il avait chassé sept démons."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pour qui Marie de Magdala prit-elle d’abord Jésus ressuscité ?",
+   "choix": [
+    "Le jardinier",
+    "Un ange",
+    "Un soldat",
+    "Pierre"
+   ],
+   "ref": "Jean 20:15",
+   "explication": "Elle pensa que c’était le jardinier."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de démons Jésus avait-il chassés de Marie ?",
+   "choix": [
+    "Sept",
+    "Un",
+    "Douze",
+    "Une légion"
+   ],
+   "ref": "Luc 8:2",
+   "explication": "Marie, dite de Magdala, de laquelle étaient sortis sept démons."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Marie reconnut-elle Jésus ?",
+   "choix": [
+    "Quand il l’appela par son nom",
+    "En voyant ses mains",
+    "Quand il rompit le pain",
+    "Grâce à un ange"
+   ],
+   "ref": "Jean 20:16",
+   "explication": "Jésus lui dit : Marie ! Elle se retourna et lui dit : Rabbouni !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que signifie « Rabbouni » ?",
+   "choix": [
+    "Maître",
+    "Seigneur",
+    "Ami",
+    "Sauveur"
+   ],
+   "ref": "Jean 20:16",
+   "explication": "Rabbouni, c’est-à-dire, Maître."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que fit Marie de Magdala avec d’autres femmes en Galilée ?",
+   "choix": [
+    "Elles assistaient Jésus de leurs biens",
+    "Elles prêchaient dans les synagogues",
+    "Elles baptisaient",
+    "Elles tenaient la bourse"
+   ],
+   "ref": "Luc 8:2-3",
+   "explication": "Elles l’assistaient de leurs biens."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Marie de Magdala était présente près de la croix.",
+   "reponse": true,
+   "ref": "Jean 19:25",
+   "explication": "Près de la croix de Jésus se tenaient sa mère et Marie de Magdala."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jésus envoya Marie annoncer sa résurrection aux disciples.",
+   "reponse": true,
+   "ref": "Jean 20:17-18",
+   "explication": "Va trouver mes frères. Marie de Magdala alla annoncer aux disciples qu’elle avait vu le Seigneur."
+  }
+ ]
+}

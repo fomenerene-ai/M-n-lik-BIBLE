@@ -1,0 +1,102 @@
+{
+ "id": "agar",
+ "nom": "Agar",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 32,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel pays Agar était-elle originaire ?",
+   "choix": [
+    "L’Égypte",
+    "Canaan",
+    "Moab",
+    "La Chaldée"
+   ],
+   "ref": "Genèse 16:1",
+   "explication": "Saraï avait une servante égyptienne, nommée Agar."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment s’appelle le fils d’Agar ?",
+   "choix": [
+    "Ismaël",
+    "Isaac",
+    "Ésaü",
+    "Édom"
+   ],
+   "ref": "Genèse 16:11",
+   "explication": "Tu enfanteras un fils, à qui tu donneras le nom d’Ismaël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Agar appela-t-elle l’Éternel qui lui avait parlé ?",
+   "choix": [
+    "Tu es le Dieu qui me voit",
+    "L’Éternel est ma bannière",
+    "L’Éternel pourvoira",
+    "Le Dieu tout-puissant"
+   ],
+   "ref": "Genèse 16:13",
+   "explication": "Elle donna à l’Éternel qui lui avait parlé le nom d’Atta-El-roï, Tu es le Dieu qui me voit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que fit Dieu quand l’eau de l’outre d’Agar fut épuisée ?",
+   "choix": [
+    "Il lui ouvrit les yeux et elle vit un puits",
+    "Il fit pleuvoir",
+    "Il fit jaillir l’eau d’un rocher",
+    "Il envoya des corbeaux"
+   ],
+   "ref": "Genèse 21:19",
+   "explication": "Dieu ouvrit les yeux d’Agar, et elle vit un puits d’eau."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Dans quel désert Agar erra-t-elle après avoir été renvoyée ?",
+   "choix": [
+    "Le désert de Béer-Schéba",
+    "Le désert de Sin",
+    "Le désert de Juda",
+    "Le désert de Paran à Kadès"
+   ],
+   "ref": "Genèse 21:14",
+   "explication": "Elle s’en alla et s’égara dans le désert de Béer-Schéba."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui demanda à Abraham de chasser Agar et son fils ?",
+   "choix": [
+    "Sara",
+    "Isaac",
+    "L’ange de l’Éternel",
+    "Lot"
+   ],
+   "ref": "Genèse 21:10",
+   "explication": "Sara dit à Abraham : Chasse cette servante et son fils."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Dieu promit de faire d’Ismaël une grande nation.",
+   "reponse": true,
+   "ref": "Genèse 21:18",
+   "explication": "Lève-toi, prends l’enfant, car je ferai de lui une grande nation."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Agar s’enfuit une première fois parce que Saraï la maltraitait.",
+   "reponse": true,
+   "ref": "Genèse 16:6",
+   "explication": "Saraï la maltraita ; et Agar s’enfuit loin d’elle."
+  }
+ ]
+}

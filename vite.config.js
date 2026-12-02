@@ -1,6 +1,6 @@
 // Configuration Vite.
 //  - base relative : l'application fonctionne à la racine comme dans un sous-dossier (GitHub Pages) ;
-//  - index des histoires généré depuis public/histoires/*.json ;
+//  - index des quiz généré depuis public/quiz/*.json ;
 //  - service worker généré avec la liste exacte des fichiers à précacher.
 
 import { defineConfig } from 'vite';
@@ -9,36 +9,38 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 const pkg = JSON.parse(fs.readFileSync('./package.json', 'utf8'));
-const STORIES_DIR = path.resolve('public/histoires');
+const QUIZ_DIR = path.resolve('public/quiz');
 
-function storiesIndex() {
+// Index des quiz : une entrée par personnage, sans les questions.
+function quizIndex() {
   const files = fs
-    .readdirSync(STORIES_DIR)
+    .readdirSync(QUIZ_DIR)
     .filter((f) => f.endsWith('.json') && f !== 'index.json')
     .sort();
   return files.map((f) => {
-    const s = JSON.parse(fs.readFileSync(path.join(STORIES_DIR, f), 'utf8'));
+    const z = JSON.parse(fs.readFileSync(path.join(QUIZ_DIR, f), 'utf8'));
     const id = f.replace(/\.json$/, '');
-    if (s.id !== id) throw new Error(`Histoire ${f} : id « ${s.id} » différent du nom de fichier`);
-    return { id, nom: s.nom, cle: s.cle, ordre: s.ordre, groupe: s.groupe, periode: s.periode, resume: s.resume.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, r, l) => l || r) };
+    if (z.id !== id) throw new Error(`Quiz ${f} : id « ${z.id} » différent du nom de fichier`);
+    const cle = z.nom.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    return { id, nom: z.nom, cle, ordre: z.ordre, groupe: z.groupe, n: z.questions.length };
   });
 }
 
-function storiesPlugin() {
+function quizPlugin() {
   return {
-    name: 'histoires-index',
+    name: 'quiz-index',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        if (req.url && req.url.split('?')[0].endsWith('/histoires/index.json')) {
+        if (req.url && req.url.split('?')[0].endsWith('/quiz/index.json')) {
           res.setHeader('content-type', 'application/json');
-          res.end(JSON.stringify(storiesIndex()));
+          res.end(JSON.stringify(quizIndex()));
           return;
         }
         next();
       });
     },
     generateBundle() {
-      this.emitFile({ type: 'asset', fileName: 'histoires/index.json', source: JSON.stringify(storiesIndex()) });
+      this.emitFile({ type: 'asset', fileName: 'quiz/index.json', source: JSON.stringify(quizIndex()) });
     },
   };
 }
@@ -88,7 +90,7 @@ export default defineConfig({
     target: 'es2020',
     assetsInlineLimit: 0,
   },
-  plugins: [storiesPlugin(), serviceWorkerPlugin()],
+  plugins: [quizPlugin(), serviceWorkerPlugin()],
   test: {
     include: ['tests/unit/**/*.test.js'],
     environment: 'node',

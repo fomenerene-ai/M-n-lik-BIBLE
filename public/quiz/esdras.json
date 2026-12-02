@@ -1,0 +1,102 @@
+{
+ "id": "esdras",
+ "nom": "Esdras",
+ "groupe": "Exil et retour",
+ "ordre": 370,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle était la fonction d’Esdras ?",
+   "choix": [
+    "Scribe et sacrificateur",
+    "Roi",
+    "Gouverneur",
+    "Soldat"
+   ],
+   "ref": "Esdras 7:11",
+   "explication": "Esdras, le sacrificateur et le scribe, versé dans la loi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que lut Esdras devant le peuple ?",
+   "choix": [
+    "Le livre de la loi de Moïse",
+    "Les Psaumes",
+    "Les lettres de Cyrus",
+    "Le livre d’Esther"
+   ],
+   "ref": "Néhémie 8:2-3",
+   "explication": "Le sacrificateur Esdras apporta la loi devant l’assemblée et y lut depuis le matin jusqu’au milieu du jour."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Sous quel roi perse Esdras monta-t-il à Jérusalem ?",
+   "choix": [
+    "Artaxerxès",
+    "Cyrus",
+    "Darius",
+    "Assuérus"
+   ],
+   "ref": "Esdras 7:1",
+   "explication": "Sous le règne d’Artaxerxès, roi de Perse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "À quoi Esdras avait-il appliqué son cœur ?",
+   "choix": [
+    "Étudier, pratiquer et enseigner la loi",
+    "Rebâtir la muraille",
+    "Gagner des batailles",
+    "Faire du commerce"
+   ],
+   "ref": "Esdras 7:10",
+   "explication": "Esdras avait appliqué son cœur à étudier et à mettre en pratique la loi de l’Éternel, et à enseigner."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pourquoi Esdras ne demanda-t-il pas d’escorte au roi ?",
+   "choix": [
+    "Il avait dit au roi que Dieu protège ceux qui le cherchent",
+    "Le roi refusa",
+    "La route était sûre",
+    "Il n’avait rien à transporter"
+   ],
+   "ref": "Esdras 8:22",
+   "explication": "J’aurais eu honte de demander au roi une escorte."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel problème Esdras traita-t-il à son arrivée ?",
+   "choix": [
+    "Les mariages avec des femmes étrangères",
+    "La famine",
+    "La guerre avec Moab",
+    "La reconstruction du palais"
+   ],
+   "ref": "Esdras 9:1-2",
+   "explication": "Ils ont pris de leurs filles pour eux et pour leurs fils."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Le peuple pleura en entendant la loi lue par Esdras.",
+   "reponse": true,
+   "ref": "Néhémie 8:9",
+   "explication": "Car tout le peuple pleurait en entendant les paroles de la loi."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Esdras arriva à Jérusalem avant le premier retour sous Zorobabel.",
+   "reponse": false,
+   "ref": "Esdras 7:1-8",
+   "explication": "Esdras vint bien après la reconstruction du temple, sous Artaxerxès."
+  }
+ ]
+}

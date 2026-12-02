@@ -1,0 +1,102 @@
+{
+ "id": "apollos",
+ "nom": "Apollos",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 486,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quelle ville Apollos était-il originaire ?",
+   "choix": [
+    "Alexandrie",
+    "Antioche",
+    "Tarse",
+    "Athènes"
+   ],
+   "ref": "Actes 18:24",
+   "explication": "Un Juif nommé Apollos, originaire d’Alexandrie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment la Bible décrit-elle Apollos ?",
+   "choix": [
+    "Éloquent et versé dans les Écritures",
+    "Timide et silencieux",
+    "Riche marchand",
+    "Ancien soldat"
+   ],
+   "ref": "Actes 18:24",
+   "explication": "Homme éloquent et versé dans les Écritures."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel baptême Apollos connaissait-il seulement au début ?",
+   "choix": [
+    "Le baptême de Jean",
+    "Le baptême du feu",
+    "Le baptême des prosélytes",
+    "Aucun"
+   ],
+   "ref": "Actes 18:25",
+   "explication": "Il ne connaissait que le baptême de Jean."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Dans quelle ville Apollos alla-t-il ensuite servir ?",
+   "choix": [
+    "En Achaïe, à Corinthe",
+    "À Rome",
+    "À Jérusalem",
+    "À Babylone"
+   ],
+   "ref": "Actes 18:27",
+   "explication": "Il fut, par la grâce de Dieu, très utile à ceux qui avaient cru."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle image Paul utilise-t-il pour son travail avec Apollos ?",
+   "choix": [
+    "J’ai planté, Apollos a arrosé",
+    "J’ai bâti, il a détruit",
+    "J’ai semé, il a moissonné seul",
+    "Je suis la tête, il est le corps"
+   ],
+   "ref": "1 Corinthiens 3:6",
+   "explication": "J’ai planté, Apollos a arrosé, mais Dieu a fait croître."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel problème touchait les Corinthiens au sujet d’Apollos ?",
+   "choix": [
+    "Des divisions : moi, je suis d’Apollos",
+    "Ils le rejetaient",
+    "Ils l’adoraient comme un dieu",
+    "Ils voulaient le payer"
+   ],
+   "ref": "1 Corinthiens 1:12",
+   "explication": "Chacun de vous parle ainsi : Moi, je suis de Paul ! Et moi, d’Apollos !"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Apollos parlait avec ferveur et enseignait avec exactitude ce qui concerne Jésus.",
+   "reponse": true,
+   "ref": "Actes 18:25",
+   "explication": "Il était fervent d’esprit."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Apollos fut instruit par Paul en personne à Alexandrie.",
+   "reponse": false,
+   "ref": "Actes 18:26",
+   "explication": "Ce furent Priscille et Aquilas qui l’instruisirent à Éphèse."
+  }
+ ]
+}

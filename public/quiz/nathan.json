@@ -1,0 +1,102 @@
+{
+ "id": "nathan",
+ "nom": "Nathan",
+ "groupe": "Prophètes",
+ "ordre": 250,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel roi Nathan conseillait-il ?",
+   "choix": [
+    "David",
+    "Saül",
+    "Achab",
+    "Ézéchias"
+   ],
+   "ref": "2 Samuel 7:2",
+   "explication": "Le roi dit à Nathan le prophète : Vois donc ! J’habite dans une maison de cèdre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle histoire Nathan raconta-t-il à David ?",
+   "choix": [
+    "Celle d’un riche qui prit la brebis d’un pauvre",
+    "Celle d’un fils prodigue",
+    "Celle d’un bon Samaritain",
+    "Celle de dix vierges"
+   ],
+   "ref": "2 Samuel 12:1-4",
+   "explication": "Le pauvre n’avait rien du tout qu’une petite brebis."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle phrase Nathan adressa-t-il à David ?",
+   "choix": [
+    "Tu es cet homme-là",
+    "Lève-toi et marche",
+    "Va en paix",
+    "Ta foi t’a sauvé"
+   ],
+   "ref": "2 Samuel 12:7",
+   "explication": "Nathan dit à David : Tu es cet homme-là !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que promit Dieu à David par Nathan ?",
+   "choix": [
+    "Une maison et un trône établis pour toujours",
+    "La richesse de Salomon",
+    "La victoire sur l’Égypte",
+    "Une longue vie"
+   ],
+   "ref": "2 Samuel 7:16",
+   "explication": "Ta maison et ton règne seront pour toujours assurés."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel nom Nathan donna-t-il à Salomon ?",
+   "choix": [
+    "Jedidja",
+    "Emmanuel",
+    "Benjamin",
+    "Ben-Oni"
+   ],
+   "ref": "2 Samuel 12:25",
+   "explication": "Il l’appela Jedidja, à cause de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pour qui Nathan intervint-il à la fin du règne de David ?",
+   "choix": [
+    "Salomon, contre Adonija",
+    "Absalom",
+    "Amnon",
+    "Joab"
+   ],
+   "ref": "1 Rois 1:11-12",
+   "explication": "Nathan conseilla Bath-Schéba pour sauver sa vie et celle de Salomon."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Nathan approuva d’abord le projet de David de bâtir un temple.",
+   "reponse": true,
+   "ref": "2 Samuel 7:3",
+   "explication": "Va, fais tout ce que tu as dans le cœur ; puis Dieu lui parla la nuit même."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Nathan oignit Salomon roi avec le sacrificateur Tsadok.",
+   "reponse": true,
+   "ref": "1 Rois 1:34",
+   "explication": "Le sacrificateur Tsadok et le prophète Nathan l’oindront pour roi."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  * Généré au build : la liste des fichiers et le numéro de version sont insérés par vite.config.js.
  *
  * Stratégie :
- *  - à l'installation, toute l'enveloppe (HTML, JS, CSS, polices, icônes, histoires) est mise
+ *  - à l'installation, toute l'enveloppe (HTML, JS, CSS, polices, icônes, quiz) est mise
  *    en cache d'un seul bloc ; si un fichier manque, l'installation échoue et l'ancienne
  *    version reste active : l'accès hors ligne n'est jamais cassé ;
  *  - la nouvelle version attend l'accord de l'utilisateur (message SKIP_WAITING) ;
@@ -50,7 +50,9 @@ self.addEventListener('fetch', (event) => {
     );
     return;
   }
+  // ignoreVary : un serveur qui répond « Vary: Origin » ne doit pas empêcher de retrouver le fichier
+  // (les scripts de module sont demandés avec un en-tête Origin, absent lors de la mise en cache).
   event.respondWith(
-    caches.match(req, { cacheName: CACHE, ignoreSearch: true }).then((r) => r || fetch(req)),
+    caches.match(req, { cacheName: CACHE, ignoreSearch: true, ignoreVary: true }).then((r) => r || fetch(req)),
   );
 });

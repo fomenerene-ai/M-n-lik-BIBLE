@@ -1,0 +1,102 @@
+{
+ "id": "onesime",
+ "nom": "Onésime et Philémon",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 490,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était Onésime par rapport à Philémon ?",
+   "choix": [
+    "Son esclave",
+    "Son fils",
+    "Son frère",
+    "Son maître"
+   ],
+   "ref": "Philémon 1:15-16",
+   "explication": "Non plus comme un esclave, mais comme supérieur à un esclave, comme un frère bien-aimé."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui écrivit la lettre à Philémon ?",
+   "choix": [
+    "Paul",
+    "Pierre",
+    "Jean",
+    "Jacques"
+   ],
+   "ref": "Philémon 1:1",
+   "explication": "Paul, prisonnier de Jésus-Christ."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que signifie le nom Onésime ?",
+   "choix": [
+    "Utile",
+    "Libre",
+    "Fidèle",
+    "Aimé"
+   ],
+   "ref": "Philémon 1:11",
+   "explication": "Qui autrefois t’a été inutile, mais qui maintenant est utile, et à toi et à moi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que demandait Paul à Philémon ?",
+   "choix": [
+    "Accueillir Onésime comme un frère",
+    "Le punir",
+    "Le vendre",
+    "L’envoyer à Rome comme soldat"
+   ],
+   "ref": "Philémon 1:17",
+   "explication": "Reçois-le comme moi-même."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que proposa Paul pour ce qu’Onésime devait ?",
+   "choix": [
+    "De le payer lui-même",
+    "De l’oublier",
+    "De le faire rembourser par l’Église",
+    "Rien"
+   ],
+   "ref": "Philémon 1:18-19",
+   "explication": "Mets-le sur mon compte. Moi Paul, je le paierai."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Dans quelle épître Onésime est-il appelé frère fidèle et bien-aimé ?",
+   "choix": [
+    "Colossiens",
+    "Romains",
+    "Galates",
+    "Éphésiens"
+   ],
+   "ref": "Colossiens 4:9",
+   "explication": "Avec Onésime, le fidèle et bien-aimé frère, qui est des vôtres."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Paul écrivit à Philémon alors qu’il était prisonnier.",
+   "reponse": true,
+   "ref": "Philémon 1:9",
+   "explication": "Moi, Paul, vieillard, et de plus actuellement prisonnier de Jésus-Christ."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Onésime devint chrétien auprès de Paul.",
+   "reponse": true,
+   "ref": "Philémon 1:10",
+   "explication": "Mon enfant, que j’ai engendré étant dans les chaînes, Onésime."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "josue",
+ "nom": "Josué",
+ "groupe": "Exode et conquête",
+ "ordre": 80,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui succéda à Moïse pour conduire Israël ?",
+   "choix": [
+    "Josué",
+    "Caleb",
+    "Aaron",
+    "Gédéon"
+   ],
+   "ref": "Josué 1:1-2",
+   "explication": "Moïse, mon serviteur, est mort ; maintenant, lève-toi, passe ce Jourdain."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle ville tomba après qu’Israël en eut fait le tour sept jours ?",
+   "choix": [
+    "Jéricho",
+    "Aï",
+    "Jérusalem",
+    "Hébron"
+   ],
+   "ref": "Josué 6:20",
+   "explication": "Le peuple poussa de grands cris, et la muraille s’écroula."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que demanda Josué au soleil lors de la bataille contre les Amoréens ?",
+   "choix": [
+    "De s’arrêter",
+    "De se cacher",
+    "De briller davantage",
+    "De se coucher tôt"
+   ],
+   "ref": "Josué 10:12-13",
+   "explication": "Soleil, arrête-toi sur Gabaon ! Et le soleil s’arrêta."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel fleuve Israël traversa-t-il à pied sec sous Josué ?",
+   "choix": [
+    "Le Jourdain",
+    "Le Nil",
+    "L’Euphrate",
+    "Le Kidron"
+   ],
+   "ref": "Josué 3:17",
+   "explication": "Tout Israël passa à sec, jusqu’à ce que toute la nation eût passé le Jourdain."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel était le nom de Josué avant que Moïse le change ?",
+   "choix": [
+    "Osée",
+    "Hur",
+    "Nun",
+    "Jéphunné"
+   ],
+   "ref": "Nombres 13:16",
+   "explication": "Moïse donna à Osée, fils de Nun, le nom de Josué."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel âge avait Josué à sa mort ?",
+   "choix": [
+    "Cent dix ans",
+    "Cent vingt ans",
+    "Quatre-vingts ans",
+    "Cent quarante ans"
+   ],
+   "ref": "Josué 24:29",
+   "explication": "Josué, fils de Nun, serviteur de l’Éternel, mourut, âgé de cent dix ans."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Josué déclara : Moi et ma maison, nous servirons l’Éternel.",
+   "reponse": true,
+   "ref": "Josué 24:15",
+   "explication": "C’est l’engagement de Josué devant le peuple à Sichem."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Josué fut l’un des douze espions envoyés en Canaan.",
+   "reponse": true,
+   "ref": "Nombres 13:8",
+   "explication": "Pour la tribu d’Éphraïm : Osée, fils de Nun."
+  }
+ ]
+}

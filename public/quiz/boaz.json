@@ -1,0 +1,102 @@
+{
+ "id": "boaz",
+ "nom": "Boaz",
+ "groupe": "Juges",
+ "ordre": 132,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville habitait Boaz ?",
+   "choix": [
+    "Bethléhem",
+    "Jérusalem",
+    "Hébron",
+    "Silo"
+   ],
+   "ref": "Ruth 2:4",
+   "explication": "Boaz arriva de Bethléhem et dit aux moissonneurs : Que l’Éternel soit avec vous !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel rôle Boaz joua-t-il pour Ruth ?",
+   "choix": [
+    "Celui de parent rédempteur",
+    "Celui de juge",
+    "Celui de sacrificateur",
+    "Celui de roi"
+   ],
+   "ref": "Ruth 3:9",
+   "explication": "Étends ton aile sur ta servante, car tu as droit de rachat."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle était la mère de Boaz selon Matthieu ?",
+   "choix": [
+    "Rahab",
+    "Ruth",
+    "Tamar",
+    "Naomi"
+   ],
+   "ref": "Matthieu 1:5",
+   "explication": "Salmon engendra Boaz de Rahab."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Ruth vint-elle trouver Boaz la nuit ?",
+   "choix": [
+    "Sur l’aire, à ses pieds",
+    "Dans sa maison",
+    "Au puits",
+    "À la porte de la ville"
+   ],
+   "ref": "Ruth 3:7",
+   "explication": "Elle vint tout doucement, découvrit ses pieds et se coucha."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’anciens Boaz prit-il comme témoins ?",
+   "choix": [
+    "Dix",
+    "Douze",
+    "Sept",
+    "Trois"
+   ],
+   "ref": "Ruth 4:2",
+   "explication": "Boaz prit alors dix hommes parmi les anciens de la ville."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de mesures d’orge Boaz donna-t-il à Ruth ?",
+   "choix": [
+    "Six",
+    "Trois",
+    "Dix",
+    "Une"
+   ],
+   "ref": "Ruth 3:15",
+   "explication": "Il mesura six mesures d’orge et les chargea sur elle."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Boaz demanda à ses serviteurs de laisser tomber des épis pour Ruth.",
+   "reponse": true,
+   "ref": "Ruth 2:16",
+   "explication": "Vous ôterez même pour elle des gerbes quelques épis, que vous la laisserez glaner."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Boaz était le parent le plus proche de Naomi.",
+   "reponse": false,
+   "ref": "Ruth 3:12",
+   "explication": "Il y en a un autre plus proche que moi."
+  }
+ ]
+}

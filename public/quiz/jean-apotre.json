@@ -1,0 +1,102 @@
+{
+ "id": "jean-apotre",
+ "nom": "Jean, l’apôtre",
+ "groupe": "Évangiles",
+ "ordre": 411,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était le frère de l’apôtre Jean ?",
+   "choix": [
+    "Jacques",
+    "Pierre",
+    "André",
+    "Philippe"
+   ],
+   "ref": "Matthieu 4:21",
+   "explication": "Jacques, fils de Zébédée, et Jean, son frère."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel surnom Jésus donna-t-il à Jean et Jacques ?",
+   "choix": [
+    "Fils du tonnerre",
+    "Pêcheurs d’hommes",
+    "Fils de la lumière",
+    "Enfants du royaume"
+   ],
+   "ref": "Marc 3:17",
+   "explication": "Il leur donna le nom de Boanergès, qui signifie fils du tonnerre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Sur quelle île Jean reçut-il l’Apocalypse ?",
+   "choix": [
+    "Patmos",
+    "Chypre",
+    "Malte",
+    "Crète"
+   ],
+   "ref": "Apocalypse 1:9",
+   "explication": "J’étais dans l’île appelée Patmos, à cause de la parole de Dieu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "À quel événement Jean fut-il témoin avec Pierre et Jacques seulement ?",
+   "choix": [
+    "La transfiguration",
+    "La multiplication des pains",
+    "Les noces de Cana",
+    "L’entrée à Jérusalem"
+   ],
+   "ref": "Marc 9:2",
+   "explication": "Jésus prit avec lui Pierre, Jacques et Jean, et les conduisit sur une haute montagne."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel était le métier du père de Jean ?",
+   "choix": [
+    "Pêcheur",
+    "Charpentier",
+    "Sacrificateur",
+    "Berger"
+   ],
+   "ref": "Marc 1:19-20",
+   "explication": "Ils laissèrent leur père Zébédée dans la barque avec les ouvriers."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui arriva le premier au tombeau vide, selon l’Évangile de Jean ?",
+   "choix": [
+    "L’autre disciple",
+    "Pierre",
+    "Thomas",
+    "Marie de Magdala"
+   ],
+   "ref": "Jean 20:4",
+   "explication": "L’autre disciple courut plus vite que Pierre, et arriva le premier au sépulcre."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jean se désigne comme le disciple que Jésus aimait.",
+   "reponse": true,
+   "ref": "Jean 21:20",
+   "explication": "C’est ainsi que l’Évangile parle de lui."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jean et Jacques demandèrent à siéger à la droite et à la gauche de Jésus.",
+   "reponse": true,
+   "ref": "Marc 10:37",
+   "explication": "Accorde-nous d’être assis l’un à ta droite et l’autre à ta gauche."
+  }
+ ]
+}

@@ -2,7 +2,8 @@
 
 Bible personnelle pour tablette Android, installable (PWA) et utilisable entièrement hors ligne.
 Deux versions : Louis Segond 1910 et Bible du Semeur 2015. Recherche par référence, lecture continue,
-surlignage, notes, favoris, projection en visioconférence, histoires des personnages bibliques.
+surlignage, notes, favoris, lecture vocale, plans de lecture, mémorisation de versets, verset en image,
+quiz sur 92 personnages bibliques, projection en visioconférence.
 
 Usage strictement personnel. Aucun compte, aucun serveur, aucune statistique : rien ne quitte la tablette.
 
@@ -70,12 +71,12 @@ Netlify, qui accepte les dépôts privés gratuitement (build : `npm run build`,
 npm install
 npm run dev            # serveur de développement (sans service worker)
 npm test               # tests unitaires (références, découpage, navigation, données)
-npm run check:stories  # contrôle des fiches d'histoires
+npm run check:quiz     # contrôle des quiz (champs, choix, références)
 npm run build          # build de production dans dist/ (+ sw.js)
 npm run preview        # sert dist/ sur http://localhost:4173
 npm run test:e2e       # parcours complet dans Chromium (après build), textes simulés
                        # options : VIEWPORT=390x844 (téléphone), SHOTS=1 (captures),
-                       # AXE=…/axe.min.js (audit d'accessibilité WCAG 2.1 AA, 12 écrans × 2 thèmes)
+                       # AXE=…/axe.min.js (audit d'accessibilité WCAG 2.1 AA, 15 écrans × 2 thèmes)
 npm run icons          # régénère les icônes PNG (Playwright requis)
 ```
 
@@ -85,7 +86,7 @@ Node 20 ou plus. Aucune dépendance d’exécution : seules Vite et Vitest serve
 
 ```
 index.html                 enveloppe HTML
-vite.config.js             build ; index des histoires ; génération de sw.js (précache)
+vite.config.js             build ; index des quiz ; génération de sw.js (précache)
 src/
   main.js                  démarrage, bandeau, rendu des écrans
   router.js                routes #/…, bouton retour (flèche et Android) qui remonte d’un niveau
@@ -110,18 +111,27 @@ src/
     db.js                  wrapper IndexedDB
     userdata.js            réglages, marques, file de projection, sauvegarde
     versions.js            LSG et BDS
+    versification.js       renumérotation de la BDS sur la LSG
+    speech.js              lecture vocale (synthèse du navigateur)
+    quiz.js                tirage et correction des questions
+    plans.js               plans de lecture : découpage en jours, progression
+    memo.js                mémorisation par répétition espacée (boîtes de Leitner)
+    verse-card.js          verset en image : mise en page et dessin sur canvas
   components/
     passage.js             versets, marques, menu d’action par verset
     refinput.js            champ de référence avec autocomplétion
+    player.js              barre de lecture vocale
+    verse-image.js         feuille « verset en image » (aperçu, partage)
   projection/
     projector.js           rendu et mesure des diapositives (aperçu = plein écran)
     live.js                plein écran, gestes, clavier, écran noir, Wake Lock
   screens/                 accueil, préparation, version, livres, chapitres, lecture,
-                           recherche, favoris, projection, histoires, réglages, mise à jour
+                           recherche, favoris, projection, quiz, plans, mémoriser,
+                           réglages, mise à jour
 public/
   manifest.webmanifest     manifeste PWA
   icons/                   icônes 192/512, maskable
-  histoires/*.json         une fiche par personnage (voir docs/HISTOIRES.md)
+  quiz/*.json              un quiz par personnage (voir docs/QUIZ.md)
 tests/unit/                tests Vitest
 tests/e2e/run.mjs          parcours complet Playwright
 ```
@@ -164,4 +174,4 @@ visibles quand on change de version.
 - Lighthouse a retiré sa catégorie « PWA » (version 12). L’installabilité se vérifie dans Chrome :
   DevTools › Application › Manifest. Les audits Accessibilité, Bonnes pratiques et Performances
   donnent 100, 100 et 95 sur l’écran de premier lancement.
-- Les références des histoires suivent la numérotation de la Louis Segond 1910.
+- Les références des quiz suivent la numérotation de la Louis Segond 1910.

@@ -1,0 +1,102 @@
+{
+ "id": "samson",
+ "nom": "Samson",
+ "groupe": "Juges",
+ "ordre": 128,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "D’où venait la force de Samson ?",
+   "choix": [
+    "De son naziréat, signifié par ses cheveux non coupés",
+    "D’une épée magique",
+    "D’une potion",
+    "De son père"
+   ],
+   "ref": "Juges 16:17",
+   "explication": "Le rasoir n’a point passé sur ma tête, parce que je suis consacré à Dieu dès le ventre de ma mère."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui trahit Samson en faisant couper ses cheveux ?",
+   "choix": [
+    "Dalila",
+    "Jézabel",
+    "Sa mère",
+    "Rahab"
+   ],
+   "ref": "Juges 16:19",
+   "explication": "Elle l’endormit sur ses genoux et fit raser les sept tresses de sa tête."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel animal Samson déchira-t-il à mains nues ?",
+   "choix": [
+    "Un lion",
+    "Un ours",
+    "Un taureau",
+    "Un loup"
+   ],
+   "ref": "Juges 14:6",
+   "explication": "Il déchira le lion comme on déchire un chevreau."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Avec quelle arme Samson tua-t-il mille Philistins ?",
+   "choix": [
+    "Une mâchoire d’âne",
+    "Une épée",
+    "Une massue",
+    "Un javelot"
+   ],
+   "ref": "Juges 15:15",
+   "explication": "Il trouva une mâchoire d’âne fraîche et tua mille hommes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de renards Samson utilisa-t-il pour brûler les champs ?",
+   "choix": [
+    "Trois cents",
+    "Cent",
+    "Sept",
+    "Mille"
+   ],
+   "ref": "Juges 15:4",
+   "explication": "Samson attrapa trois cents renards."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel dieu les Philistins honoraient-ils quand Samson renversa le temple ?",
+   "choix": [
+    "Dagon",
+    "Baal",
+    "Moloc",
+    "Astarté"
+   ],
+   "ref": "Juges 16:23",
+   "explication": "Les princes des Philistins s’assemblèrent pour offrir un sacrifice à Dagon."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Samson mourut en faisant s’écrouler le temple sur les Philistins.",
+   "reponse": true,
+   "ref": "Juges 16:30",
+   "explication": "Il en fit périr plus à sa mort qu’il n’en avait fait mourir pendant sa vie."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Les Philistins crevèrent les yeux de Samson.",
+   "reponse": true,
+   "ref": "Juges 16:21",
+   "explication": "Ils lui crevèrent les yeux et le firent descendre à Gaza."
+  }
+ ]
+}

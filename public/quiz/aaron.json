@@ -1,0 +1,102 @@
+{
+ "id": "aaron",
+ "nom": "Aaron",
+ "groupe": "Exode et conquête",
+ "ordre": 71,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel était le lien entre Aaron et Moïse ?",
+   "choix": [
+    "Son frère aîné",
+    "Son cousin",
+    "Son beau-père",
+    "Son serviteur"
+   ],
+   "ref": "Exode 7:7",
+   "explication": "Aaron avait trois ans de plus que Moïse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle statue Aaron fabriqua-t-il pendant que Moïse était sur la montagne ?",
+   "choix": [
+    "Un veau d’or",
+    "Un serpent d’airain",
+    "Une statue de Baal",
+    "Un taureau d’argent"
+   ],
+   "ref": "Exode 32:4",
+   "explication": "Il en fit un veau en fonte."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle fonction reçut Aaron ?",
+   "choix": [
+    "Souverain sacrificateur",
+    "Roi",
+    "Juge",
+    "Prophète de cour"
+   ],
+   "ref": "Exode 28:1",
+   "explication": "Fais approcher Aaron, ton frère, pour qu’il soit à mon service dans le sacerdoce."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que se passa-t-il avec le bâton d’Aaron devant Pharaon ?",
+   "choix": [
+    "Il devint un serpent",
+    "Il fleurit",
+    "Il se brisa",
+    "Il prit feu"
+   ],
+   "ref": "Exode 7:10",
+   "explication": "Aaron jeta sa verge devant Pharaon, et elle devint un serpent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que produisit le bâton d’Aaron dans le tabernacle ?",
+   "choix": [
+    "Des boutons, des fleurs et des amandes",
+    "De l’eau",
+    "De la manne",
+    "Une flamme"
+   ],
+   "ref": "Nombres 17:8",
+   "explication": "La verge d’Aaron avait fleuri : elle avait poussé des boutons, produit des fleurs et mûri des amandes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Sur quelle montagne Aaron mourut-il ?",
+   "choix": [
+    "Le mont Hor",
+    "Le mont Nebo",
+    "Le mont Sinaï",
+    "Le mont Garizim"
+   ],
+   "ref": "Nombres 20:28",
+   "explication": "Aaron mourut là, au sommet de la montagne."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Aaron parlait au peuple à la place de Moïse.",
+   "reponse": true,
+   "ref": "Exode 4:16",
+   "explication": "Il parlera pour toi au peuple ; il te servira de bouche."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Aaron entra dans le pays de Canaan.",
+   "reponse": false,
+   "ref": "Nombres 20:24",
+   "explication": "Aaron va être recueilli auprès de son peuple ; il n’entrera point dans le pays."
+  }
+ ]
+}

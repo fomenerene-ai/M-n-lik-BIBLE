@@ -1,0 +1,102 @@
+{
+ "id": "anne",
+ "nom": "Anne",
+ "groupe": "Juges",
+ "ordre": 141,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que demanda Anne dans sa prière à Silo ?",
+   "choix": [
+    "Un fils",
+    "La guérison de son mari",
+    "La pluie",
+    "La victoire sur les Philistins"
+   ],
+   "ref": "1 Samuel 1:11",
+   "explication": "Si tu donnes à ta servante un enfant mâle, je le consacrerai à l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment s’appelle le fils d’Anne ?",
+   "choix": [
+    "Samuel",
+    "Samson",
+    "Saül",
+    "Siméon"
+   ],
+   "ref": "1 Samuel 1:20",
+   "explication": "Elle lui donna le nom de Samuel, car, dit-elle, je l’ai demandé à l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui était le mari d’Anne ?",
+   "choix": [
+    "Elkana",
+    "Éli",
+    "Manoach",
+    "Boaz"
+   ],
+   "ref": "1 Samuel 1:2",
+   "explication": "Elkana avait deux femmes : Anne et Peninna."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui provoquait Anne parce qu’elle n’avait pas d’enfants ?",
+   "choix": [
+    "Peninna",
+    "Michal",
+    "Agar",
+    "Orpa"
+   ],
+   "ref": "1 Samuel 1:6",
+   "explication": "Sa rivale lui prodiguait les mortifications."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que confectionnait Anne chaque année pour Samuel ?",
+   "choix": [
+    "Un petit manteau",
+    "Des sandales",
+    "Une ceinture",
+    "Un pain spécial"
+   ],
+   "ref": "1 Samuel 2:19",
+   "explication": "Sa mère lui faisait chaque année un petit manteau."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’autres enfants Anne eut-elle après Samuel ?",
+   "choix": [
+    "Cinq",
+    "Un",
+    "Deux",
+    "Aucun"
+   ],
+   "ref": "1 Samuel 2:21",
+   "explication": "Elle eut encore trois fils et deux filles."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Anne chanta un cantique de louange en confiant Samuel à l’Éternel.",
+   "reponse": true,
+   "ref": "1 Samuel 2:1",
+   "explication": "Mon cœur se réjouit en l’Éternel."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Anne amena Samuel au temple dès sa naissance.",
+   "reponse": false,
+   "ref": "1 Samuel 1:22-24",
+   "explication": "Elle attendit qu’il soit sevré."
+  }
+ ]
+}

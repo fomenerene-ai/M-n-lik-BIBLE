@@ -1,0 +1,102 @@
+{
+ "id": "samuel",
+ "nom": "Samuel",
+ "groupe": "Juges",
+ "ordre": 142,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Combien de fois Dieu appela-t-il le jeune Samuel la nuit ?",
+   "choix": [
+    "Quatre fois",
+    "Une fois",
+    "Deux fois",
+    "Sept fois"
+   ],
+   "ref": "1 Samuel 3:10",
+   "explication": "L’Éternel vint et appela comme les autres fois : Samuel, Samuel !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel roi Samuel oignit-il en premier ?",
+   "choix": [
+    "Saül",
+    "David",
+    "Salomon",
+    "Jéroboam"
+   ],
+   "ref": "1 Samuel 10:1",
+   "explication": "Samuel prit une fiole d’huile, qu’il répandit sur la tête de Saül."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel fils d’Isaï Samuel oignit-il roi ?",
+   "choix": [
+    "David, le plus jeune",
+    "Éliab, l’aîné",
+    "Abinadab",
+    "Schamma"
+   ],
+   "ref": "1 Samuel 16:12-13",
+   "explication": "Lève-toi, oins-le, car c’est lui ! Samuel prit la corne d’huile et l’oignit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que dit Samuel à Saül après sa désobéissance contre Amalek ?",
+   "choix": [
+    "L’obéissance vaut mieux que les sacrifices",
+    "Tu seras roi pour toujours",
+    "Va en paix",
+    "Offre un holocauste"
+   ],
+   "ref": "1 Samuel 15:22",
+   "explication": "L’obéissance vaut mieux que les sacrifices."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle pierre Samuel dressa-t-il après une victoire sur les Philistins ?",
+   "choix": [
+    "Ében-Ézer",
+    "Béthel",
+    "Guilgal",
+    "Mitspa"
+   ],
+   "ref": "1 Samuel 7:12",
+   "explication": "Il lui donna le nom d’Ében-Ézer, en disant : Jusqu’ici l’Éternel nous a secourus."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Samuel fut-il enterré ?",
+   "choix": [
+    "À Rama",
+    "À Silo",
+    "À Bethléhem",
+    "À Hébron"
+   ],
+   "ref": "1 Samuel 25:1",
+   "explication": "Samuel mourut, tout Israël le pleura, et on l’enterra dans sa demeure à Rama."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Le peuple demanda à Samuel un roi comme les autres nations.",
+   "reponse": true,
+   "ref": "1 Samuel 8:5",
+   "explication": "Établis sur nous un roi pour nous juger, comme il y en a chez toutes les nations."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Dieu dit à Samuel : L’homme regarde au cœur, l’Éternel regarde à ce qui frappe les yeux.",
+   "reponse": false,
+   "ref": "1 Samuel 16:7",
+   "explication": "C’est l’inverse : l’homme regarde à ce qui frappe les yeux, mais l’Éternel regarde au cœur."
+  }
+ ]
+}

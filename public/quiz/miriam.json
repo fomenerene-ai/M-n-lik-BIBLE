@@ -1,0 +1,102 @@
+{
+ "id": "miriam",
+ "nom": "Miriam",
+ "groupe": "Exode et conquête",
+ "ordre": 72,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel lien unissait Miriam à Moïse ?",
+   "choix": [
+    "Sa sœur",
+    "Sa mère",
+    "Sa femme",
+    "Sa nourrice"
+   ],
+   "ref": "Nombres 26:59",
+   "explication": "Jokébed enfanta à Amram Aaron, Moïse, et Marie, leur sœur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que fit Miriam après la traversée de la mer Rouge ?",
+   "choix": [
+    "Elle chanta avec un tambourin",
+    "Elle construisit un autel",
+    "Elle pleura",
+    "Elle s’endormit"
+   ],
+   "ref": "Exode 15:20",
+   "explication": "Marie, la prophétesse, prit à la main un tambourin, et toutes les femmes vinrent après elle."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel titre la Bible donne-t-elle à Miriam ?",
+   "choix": [
+    "Prophétesse",
+    "Reine",
+    "Juge",
+    "Sacrificatrice"
+   ],
+   "ref": "Exode 15:20",
+   "explication": "Elle est appelée la prophétesse, sœur d’Aaron."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quoi Miriam fut-elle frappée après avoir critiqué Moïse ?",
+   "choix": [
+    "De la lèpre",
+    "De cécité",
+    "De mutisme",
+    "De fièvre"
+   ],
+   "ref": "Nombres 12:10",
+   "explication": "Marie était frappée d’une lèpre, blanche comme la neige."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de jours Miriam fut-elle tenue hors du camp ?",
+   "choix": [
+    "Sept jours",
+    "Trois jours",
+    "Quarante jours",
+    "Un mois"
+   ],
+   "ref": "Nombres 12:15",
+   "explication": "Marie fut enfermée sept jours en dehors du camp."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Miriam mourut-elle ?",
+   "choix": [
+    "À Kadès",
+    "Au mont Hor",
+    "En Égypte",
+    "À Jéricho"
+   ],
+   "ref": "Nombres 20:1",
+   "explication": "Le peuple s’arrêta à Kadès ; c’est là que mourut Marie."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Miriam reprocha à Moïse sa femme éthiopienne.",
+   "reponse": true,
+   "ref": "Nombres 12:1",
+   "explication": "Marie et Aaron parlèrent contre Moïse au sujet de la femme éthiopienne qu’il avait prise."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Moïse pria pour la guérison de Miriam.",
+   "reponse": true,
+   "ref": "Nombres 12:13",
+   "explication": "Ô Dieu, je te prie, guéris-la !"
+  }
+ ]
+}

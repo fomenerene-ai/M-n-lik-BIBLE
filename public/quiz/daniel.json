@@ -1,0 +1,102 @@
+{
+ "id": "daniel",
+ "nom": "Daniel",
+ "groupe": "Exil et retour",
+ "ordre": 332,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quoi Daniel fut-il jeté pour avoir prié ?",
+   "choix": [
+    "La fosse aux lions",
+    "Une fournaise",
+    "Une citerne",
+    "Le Nil"
+   ],
+   "ref": "Daniel 6:16",
+   "explication": "On amena Daniel et on le jeta dans la fosse aux lions."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que refusa Daniel à la cour de Babylone ?",
+   "choix": [
+    "De se souiller avec les mets du roi",
+    "D’apprendre la langue",
+    "De porter un nouveau nom",
+    "De servir le roi"
+   ],
+   "ref": "Daniel 1:8",
+   "explication": "Daniel résolut de ne pas se souiller par les mets du roi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel nom babylonien reçut Daniel ?",
+   "choix": [
+    "Beltschatsar",
+    "Abed-Nego",
+    "Schadrac",
+    "Belschatsar"
+   ],
+   "ref": "Daniel 1:7",
+   "explication": "Le chef des eunuques donna à Daniel le nom de Beltschatsar."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de fois par jour Daniel priait-il ?",
+   "choix": [
+    "Trois fois",
+    "Une fois",
+    "Sept fois",
+    "Deux fois"
+   ],
+   "ref": "Daniel 6:10",
+   "explication": "Trois fois le jour il se mettait à genoux, il priait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle inscription Daniel lut-il sur le mur ?",
+   "choix": [
+    "Compté, compté, pesé, et divisé",
+    "Le roi vivra toujours",
+    "Dieu est grand",
+    "Babylone tombera demain"
+   ],
+   "ref": "Daniel 5:25-28",
+   "explication": "Mené, mené, thekel, upharsin."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel roi jeta Daniel dans la fosse ?",
+   "choix": [
+    "Darius",
+    "Nebucadnetsar",
+    "Belschatsar",
+    "Cyrus"
+   ],
+   "ref": "Daniel 6:16",
+   "explication": "Le roi Darius donna l’ordre, mais il dit à Daniel : Puisse ton Dieu te délivrer !"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Un ange ferma la gueule des lions.",
+   "reponse": true,
+   "ref": "Daniel 6:22",
+   "explication": "Mon Dieu a envoyé son ange et fermé la gueule des lions."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Daniel priait la fenêtre ouverte en direction de Jérusalem.",
+   "reponse": true,
+   "ref": "Daniel 6:10",
+   "explication": "Les fenêtres de sa chambre étaient ouvertes dans la direction de Jérusalem."
+  }
+ ]
+}

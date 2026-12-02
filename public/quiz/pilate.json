@@ -1,0 +1,102 @@
+{
+ "id": "pilate",
+ "nom": "Ponce Pilate",
+ "groupe": "Évangiles",
+ "ordre": 445,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle fonction occupait Pilate ?",
+   "choix": [
+    "Gouverneur romain de Judée",
+    "Roi des Juifs",
+    "Souverain sacrificateur",
+    "Centenier"
+   ],
+   "ref": "Luc 3:1",
+   "explication": "Ponce Pilate étant gouverneur de la Judée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel geste fit Pilate devant la foule ?",
+   "choix": [
+    "Il se lava les mains",
+    "Il déchira ses vêtements",
+    "Il s’agenouilla",
+    "Il brisa son sceptre"
+   ],
+   "ref": "Matthieu 27:24",
+   "explication": "Il prit de l’eau et se lava les mains en présence de la foule."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel prisonnier fut relâché à la place de Jésus ?",
+   "choix": [
+    "Barabbas",
+    "Malchus",
+    "Simon de Cyrène",
+    "Lazare"
+   ],
+   "ref": "Matthieu 27:26",
+   "explication": "Alors Pilate leur relâcha Barabbas."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle question célèbre Pilate posa-t-il à Jésus ?",
+   "choix": [
+    "Qu’est-ce que la vérité ?",
+    "Qui est ton père ?",
+    "D’où viens-tu, Galiléen ?",
+    "Pourquoi te tais-tu ?"
+   ],
+   "ref": "Jean 18:38",
+   "explication": "Pilate lui dit : Qu’est-ce que la vérité ?"
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui avertit Pilate de ne pas condamner ce juste ?",
+   "choix": [
+    "Sa femme",
+    "Hérode",
+    "Caïphe",
+    "Un centenier"
+   ],
+   "ref": "Matthieu 27:19",
+   "explication": "J’ai été aujourd’hui très tourmentée en songe à cause de lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle inscription Pilate fit-il placer sur la croix ?",
+   "choix": [
+    "Jésus de Nazareth, roi des Juifs",
+    "Celui-ci a blasphémé",
+    "Fils de Dieu",
+    "Roi d’Israël, rebelle"
+   ],
+   "ref": "Jean 19:19",
+   "explication": "Pilate fit une inscription qu’il plaça sur la croix."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Pilate envoya Jésus à Hérode.",
+   "reponse": true,
+   "ref": "Luc 23:7",
+   "explication": "Ayant appris qu’il était de la juridiction d’Hérode, il le renvoya à Hérode."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Pilate déclara ne trouver aucun crime en Jésus.",
+   "reponse": true,
+   "ref": "Jean 18:38",
+   "explication": "Je ne trouve aucun crime en lui."
+  }
+ ]
+}

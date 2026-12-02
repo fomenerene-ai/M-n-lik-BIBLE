@@ -1,0 +1,102 @@
+{
+ "id": "joseph-nazareth",
+ "nom": "Joseph de Nazareth",
+ "groupe": "Évangiles",
+ "ordre": 402,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel métier exerçait Joseph ?",
+   "choix": [
+    "Charpentier",
+    "Pêcheur",
+    "Berger",
+    "Collecteur d’impôts"
+   ],
+   "ref": "Matthieu 13:55",
+   "explication": "N’est-ce pas le fils du charpentier ?"
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment Dieu parla-t-il plusieurs fois à Joseph ?",
+   "choix": [
+    "Par des songes",
+    "Par un buisson ardent",
+    "Par un prophète",
+    "Par une voix au temple"
+   ],
+   "ref": "Matthieu 1:20",
+   "explication": "Un ange du Seigneur lui apparut en songe."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Joseph emmena-t-il la famille pour fuir Hérode ?",
+   "choix": [
+    "En Égypte",
+    "À Babylone",
+    "À Damas",
+    "En Galilée"
+   ],
+   "ref": "Matthieu 2:13-14",
+   "explication": "Joseph prit de nuit le petit enfant et sa mère, et se retira en Égypte."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quelle lignée royale Joseph descendait-il ?",
+   "choix": [
+    "De David",
+    "De Saül",
+    "D’Aaron",
+    "De Jéroboam"
+   ],
+   "ref": "Luc 2:4",
+   "explication": "Parce qu’il était de la maison et de la famille de David."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pourquoi Joseph alla-t-il à Bethléhem ?",
+   "choix": [
+    "Pour le recensement",
+    "Pour la Pâque",
+    "Pour un mariage",
+    "Pour fuir Hérode"
+   ],
+   "ref": "Luc 2:1-4",
+   "explication": "César Auguste ordonna un recensement de toute la terre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que voulait faire Joseph en apprenant la grossesse de Marie ?",
+   "choix": [
+    "Rompre secrètement les fiançailles",
+    "La dénoncer",
+    "Partir seul en Égypte",
+    "L’épouser aussitôt"
+   ],
+   "ref": "Matthieu 1:19",
+   "explication": "Ne voulant pas la diffamer, il se proposa de rompre secrètement avec elle."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Joseph est appelé un homme de bien.",
+   "reponse": true,
+   "ref": "Matthieu 1:19",
+   "explication": "Joseph, son époux, était un homme de bien."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Joseph et Marie cherchèrent Jésus trois jours à Jérusalem quand il avait douze ans.",
+   "reponse": true,
+   "ref": "Luc 2:46",
+   "explication": "Au bout de trois jours, ils le trouvèrent dans le temple."
+  }
+ ]
+}

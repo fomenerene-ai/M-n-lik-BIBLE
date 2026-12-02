@@ -1,0 +1,102 @@
+{
+ "id": "lydie",
+ "nom": "Lydie",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 482,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel commerce faisait Lydie ?",
+   "choix": [
+    "Marchande de pourpre",
+    "Tisserande de tentes",
+    "Potière",
+    "Marchande d’huile"
+   ],
+   "ref": "Actes 16:14",
+   "explication": "Une marchande de pourpre, de la ville de Thyatire."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville Lydie rencontra-t-elle Paul ?",
+   "choix": [
+    "Philippes",
+    "Thyatire",
+    "Rome",
+    "Éphèse"
+   ],
+   "ref": "Actes 16:12-14",
+   "explication": "Nous allâmes à Philippes ; le jour du sabbat, nous nous rendîmes au bord d’une rivière."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Paul rencontra-t-il Lydie ?",
+   "choix": [
+    "Au bord d’une rivière, lieu de prière",
+    "Au marché",
+    "Dans la synagogue",
+    "En prison"
+   ],
+   "ref": "Actes 16:13",
+   "explication": "Hors de la porte, vers une rivière, où nous pensions que se trouvait un lieu de prière."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que fit le Seigneur pour Lydie ?",
+   "choix": [
+    "Il lui ouvrit le cœur",
+    "Il la guérit",
+    "Il lui donna un fils",
+    "Il la délivra de prison"
+   ],
+   "ref": "Actes 16:14",
+   "explication": "Le Seigneur lui ouvrit le cœur, pour qu’elle soit attentive à ce que disait Paul."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "De quelle ville Lydie était-elle originaire ?",
+   "choix": [
+    "Thyatire",
+    "Philippes",
+    "Corinthe",
+    "Tarse"
+   ],
+   "ref": "Actes 16:14",
+   "explication": "Une marchande de pourpre, de la ville de Thyatire."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Paul et Silas allèrent-ils en sortant de prison ?",
+   "choix": [
+    "Chez Lydie",
+    "Chez le geôlier",
+    "À la synagogue",
+    "Directement à Thessalonique"
+   ],
+   "ref": "Actes 16:40",
+   "explication": "Ils entrèrent chez Lydie, et, après avoir vu et exhorté les frères, ils partirent."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Lydie fut baptisée avec sa famille.",
+   "reponse": true,
+   "ref": "Actes 16:15",
+   "explication": "Lorsqu’elle eut été baptisée avec sa famille, elle nous fit cette demande."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Lydie insista pour accueillir Paul et ses compagnons chez elle.",
+   "reponse": true,
+   "ref": "Actes 16:15",
+   "explication": "Entrez dans ma maison, et demeurez-y. Et elle nous pressa par ses instances."
+  }
+ ]
+}

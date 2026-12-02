@@ -1,0 +1,102 @@
+{
+ "id": "jephte",
+ "nom": "Jephthé",
+ "groupe": "Juges",
+ "ordre": 126,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Contre quel peuple Jephthé combattit-il ?",
+   "choix": [
+    "Les Ammonites",
+    "Les Philistins",
+    "Les Madianites",
+    "Les Égyptiens"
+   ],
+   "ref": "Juges 11:32",
+   "explication": "Jephthé marcha contre les fils d’Ammon, et l’Éternel les livra entre ses mains."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel vœu Jephthé fit-il ?",
+   "choix": [
+    "Offrir ce qui sortirait le premier de sa maison",
+    "Construire un temple",
+    "Ne plus jamais boire de vin",
+    "Se raser la tête"
+   ],
+   "ref": "Juges 11:31",
+   "explication": "Quiconque sortira des portes de ma maison à ma rencontre sera consacré à l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui sortit la première de la maison de Jephthé ?",
+   "choix": [
+    "Sa fille unique",
+    "Sa femme",
+    "Son chien",
+    "Son serviteur"
+   ],
+   "ref": "Juges 11:34",
+   "explication": "Sa fille sortit à sa rencontre avec des tambourins et des danses. C’était son unique enfant."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Pourquoi Jephthé avait-il été chassé par ses frères ?",
+   "choix": [
+    "Il était fils d’une prostituée",
+    "Il avait volé",
+    "Il était lépreux",
+    "Il adorait Baal"
+   ],
+   "ref": "Juges 11:1-2",
+   "explication": "Il était fils d’une femme prostituée ; ses frères le chassèrent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel mot servit à reconnaître les Éphraïmites ?",
+   "choix": [
+    "Schibboleth",
+    "Hosanna",
+    "Amen",
+    "Mizpa"
+   ],
+   "ref": "Juges 12:6",
+   "explication": "Ils disaient Sibboleth, car ils ne pouvaient pas bien prononcer."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de temps Jephthé jugea-t-il Israël ?",
+   "choix": [
+    "Six ans",
+    "Quarante ans",
+    "Vingt ans",
+    "Un an"
+   ],
+   "ref": "Juges 12:7",
+   "explication": "Jephthé jugea Israël pendant six ans."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "La fille de Jephthé demanda deux mois pour pleurer avec ses compagnes.",
+   "reponse": true,
+   "ref": "Juges 11:37",
+   "explication": "Laisse-moi libre pendant deux mois."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jephthé est cité parmi les héros de la foi dans l’épître aux Hébreux.",
+   "reponse": true,
+   "ref": "Hébreux 11:32",
+   "explication": "Le temps me manquerait pour parler de Gédéon, de Barak, de Samson, de Jephthé…"
+  }
+ ]
+}

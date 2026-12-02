@@ -1,6 +1,6 @@
 // Routage par fragment (#/...) et gestion du bouton retour.
 //
-// Hiérarchie : accueil > version > livres > chapitres > lecture (et accueil > histoires > fiche…).
+// Hiérarchie : accueil > version > livres > chapitres > lecture (et accueil > quiz > partie).
 // Le bouton retour (flèche en haut ou bouton Android) remonte toujours d'un niveau.
 //
 // Technique : l'historique du navigateur ne contient que deux entrées :
@@ -37,8 +37,13 @@ export function parse(hash) {
       return { name: 'favorites' };
     case 'projection':
       return { name: 'projection' };
-    case 'histoires':
-      return b ? { name: 'story', id: b } : { name: 'stories' };
+    case 'quiz':
+      if (b === 'melange') return { name: 'quizPlay', mode: 'mix', niveau: +c || 1 };
+      return b ? { name: 'quizPlay', mode: 'person', id: b } : { name: 'quiz' };
+    case 'plans':
+      return b ? { name: 'plan', id: b } : { name: 'plans' };
+    case 'memoriser':
+      return b === 'revision' ? { name: 'memoReview' } : { name: 'memo' };
     case 'reglages':
       return { name: 'settings' };
     case 'mise-a-jour':
@@ -62,8 +67,12 @@ export function parentOf(path) {
     }
     case 'reader':
       return `/l/${r.version}/${r.book}`;
-    case 'story':
-      return '/histoires';
+    case 'quizPlay':
+      return '/quiz';
+    case 'plan':
+      return '/plans';
+    case 'memoReview':
+      return '/memoriser';
     default:
       return '/';
   }

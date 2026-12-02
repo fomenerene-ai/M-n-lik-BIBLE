@@ -1,0 +1,102 @@
+{
+ "id": "jonas",
+ "nom": "Jonas",
+ "groupe": "Prophètes",
+ "ordre": 262,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville Dieu envoya-t-il Jonas ?",
+   "choix": [
+    "Ninive",
+    "Babylone",
+    "Tarsis",
+    "Jérusalem"
+   ],
+   "ref": "Jonas 1:2",
+   "explication": "Lève-toi, va à Ninive, la grande ville."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qu’est-ce qui avala Jonas ?",
+   "choix": [
+    "Un grand poisson",
+    "Un serpent de mer",
+    "Un lion",
+    "La terre"
+   ],
+   "ref": "Jonas 1:17",
+   "explication": "L’Éternel fit venir un grand poisson pour engloutir Jonas."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Vers quelle ville Jonas voulut-il fuir ?",
+   "choix": [
+    "Tarsis",
+    "Ninive",
+    "Damas",
+    "Tyr"
+   ],
+   "ref": "Jonas 1:3",
+   "explication": "Jonas se leva pour s’enfuir à Tarsis, loin de la face de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de jours Jonas resta-t-il dans le poisson ?",
+   "choix": [
+    "Trois jours et trois nuits",
+    "Sept jours",
+    "Un jour",
+    "Quarante jours"
+   ],
+   "ref": "Jonas 1:17",
+   "explication": "Jonas fut dans le ventre du poisson trois jours et trois nuits."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle plante Dieu fit-il pousser pour abriter Jonas ?",
+   "choix": [
+    "Un ricin",
+    "Un figuier",
+    "Une vigne",
+    "Un palmier"
+   ],
+   "ref": "Jonas 4:6",
+   "explication": "L’Éternel Dieu fit croître un ricin au-dessus de Jonas."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel délai Jonas annonça-t-il à Ninive ?",
+   "choix": [
+    "Quarante jours",
+    "Sept jours",
+    "Trois jours",
+    "Un an"
+   ],
+   "ref": "Jonas 3:4",
+   "explication": "Encore quarante jours, et Ninive est détruite !"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Les habitants de Ninive se repentirent et Dieu les épargna.",
+   "reponse": true,
+   "ref": "Jonas 3:10",
+   "explication": "Dieu se repentit du mal qu’il avait résolu de leur faire."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jonas se réjouit du pardon accordé à Ninive.",
+   "reponse": false,
+   "ref": "Jonas 4:1",
+   "explication": "Cela déplut fort à Jonas, et il fut irrité."
+  }
+ ]
+}

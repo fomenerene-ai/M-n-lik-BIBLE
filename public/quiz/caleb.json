@@ -1,0 +1,102 @@
+{
+ "id": "caleb",
+ "nom": "Caleb",
+ "groupe": "Exode et conquête",
+ "ordre": 81,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quelle tribu était Caleb ?",
+   "choix": [
+    "Juda",
+    "Lévi",
+    "Benjamin",
+    "Éphraïm"
+   ],
+   "ref": "Nombres 13:6",
+   "explication": "Pour la tribu de Juda : Caleb, fils de Jephunné."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel rapport Caleb fit-il sur Canaan ?",
+   "choix": [
+    "Montons, nous en serons vainqueurs",
+    "Le pays dévore ses habitants",
+    "Il faut retourner en Égypte",
+    "Le pays est désert"
+   ],
+   "ref": "Nombres 13:30",
+   "explication": "Caleb dit : Montons, emparons-nous du pays, car nous y serons vainqueurs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle ville Caleb reçut-il en héritage ?",
+   "choix": [
+    "Hébron",
+    "Jéricho",
+    "Silo",
+    "Béthel"
+   ],
+   "ref": "Josué 14:13",
+   "explication": "Josué bénit Caleb et lui donna Hébron pour possession."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel âge avait Caleb quand il réclama son héritage ?",
+   "choix": [
+    "Quatre-vingt-cinq ans",
+    "Quarante ans",
+    "Cent ans",
+    "Soixante ans"
+   ],
+   "ref": "Josué 14:10",
+   "explication": "Me voici aujourd’hui âgé de quatre-vingt-cinq ans."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui épousa Acsa, la fille de Caleb ?",
+   "choix": [
+    "Othniel",
+    "Josué",
+    "Boaz",
+    "Gédéon"
+   ],
+   "ref": "Josué 15:17",
+   "explication": "Othniel, fils de Kenaz, frère de Caleb, s’en empara ; et Caleb lui donna pour femme sa fille Acsa."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel peuple de géants habitait Hébron avant Caleb ?",
+   "choix": [
+    "Les fils d’Anak",
+    "Les Philistins",
+    "Les Moabites",
+    "Les Hittites"
+   ],
+   "ref": "Josué 15:14",
+   "explication": "Caleb chassa d’Hébron les trois fils d’Anak."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Caleb et Josué furent les seuls de leur génération à entrer en Canaan.",
+   "reponse": true,
+   "ref": "Nombres 14:30",
+   "explication": "Excepté Caleb, fils de Jephunné, et Josué, fils de Nun."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Caleb suivit pleinement l’Éternel.",
+   "reponse": true,
+   "ref": "Nombres 14:24",
+   "explication": "Mon serviteur Caleb a été animé d’un autre esprit et a pleinement suivi ma voie."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "isaac",
+ "nom": "Isaac",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 40,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui sont les parents d’Isaac ?",
+   "choix": [
+    "Abraham et Sara",
+    "Abraham et Agar",
+    "Jacob et Rachel",
+    "Térach et Sara"
+   ],
+   "ref": "Genèse 21:2-3",
+   "explication": "Sara devint enceinte et enfanta un fils à Abraham dans sa vieillesse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui Isaac épousa-t-il ?",
+   "choix": [
+    "Rébecca",
+    "Rachel",
+    "Léa",
+    "Tamar"
+   ],
+   "ref": "Genèse 24:67",
+   "explication": "Isaac prit Rébecca, qui devint sa femme, et il l’aima."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quels jumeaux naquirent d’Isaac ?",
+   "choix": [
+    "Ésaü et Jacob",
+    "Caïn et Abel",
+    "Pérets et Zérach",
+    "Éphraïm et Manassé"
+   ],
+   "ref": "Genèse 25:25-26",
+   "explication": "Le premier sortit entièrement roux : Ésaü. Ensuite sortit son frère, tenant le talon d’Ésaü : Jacob."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Jacob se fit-il passer pour Ésaü devant Isaac aveugle ?",
+   "choix": [
+    "Il couvrit ses mains de peaux de chevreaux",
+    "Il changea sa voix",
+    "Il se rasa la tête",
+    "Il porta un masque"
+   ],
+   "ref": "Genèse 27:16",
+   "explication": "Rébecca couvrit ses mains et son cou de la peau des chevreaux."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel âge avait Isaac quand il épousa Rébecca ?",
+   "choix": [
+    "Quarante ans",
+    "Vingt ans",
+    "Soixante ans",
+    "Cent ans"
+   ],
+   "ref": "Genèse 25:20",
+   "explication": "Isaac était âgé de quarante ans quand il prit pour femme Rébecca."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pour quoi Isaac et les bergers de Guérar se disputèrent-ils ?",
+   "choix": [
+    "Des puits",
+    "Des champs de blé",
+    "Des troupeaux volés",
+    "Un autel"
+   ],
+   "ref": "Genèse 26:20",
+   "explication": "Les bergers de Guérar querellèrent les bergers d’Isaac en disant : L’eau est à nous."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Isaac préférait Ésaü, et Rébecca préférait Jacob.",
+   "reponse": true,
+   "ref": "Genèse 25:28",
+   "explication": "Isaac aimait Ésaü parce qu’il mangeait du gibier ; Rébecca aimait Jacob."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Isaac mourut avant la mort d’Abraham.",
+   "reponse": false,
+   "ref": "Genèse 35:28-29",
+   "explication": "Isaac vécut cent quatre-vingts ans, longtemps après Abraham."
+  }
+ ]
+}

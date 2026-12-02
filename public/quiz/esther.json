@@ -1,0 +1,102 @@
+{
+ "id": "esther",
+ "nom": "Esther",
+ "groupe": "Exil et retour",
+ "ordre": 360,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel roi perse Esther devint-elle la reine ?",
+   "choix": [
+    "Assuérus",
+    "Cyrus",
+    "Darius",
+    "Artaxerxès"
+   ],
+   "ref": "Esther 2:17",
+   "explication": "Le roi aima Esther plus que toutes les autres femmes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui avait élevé Esther ?",
+   "choix": [
+    "Son cousin Mardochée",
+    "Son oncle Esdras",
+    "Le roi",
+    "Une servante"
+   ],
+   "ref": "Esther 2:7",
+   "explication": "Il élevait Hadassa, qui est Esther, fille de son oncle."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel ennemi voulait exterminer les Juifs ?",
+   "choix": [
+    "Haman",
+    "Sanchérib",
+    "Goliath",
+    "Sanballat"
+   ],
+   "ref": "Esther 3:6",
+   "explication": "Haman chercha à détruire tous les Juifs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que dit Esther avant d’aller vers le roi sans être appelée ?",
+   "choix": [
+    "Si je dois périr, je périrai",
+    "Le roi m’aime",
+    "Dieu me gardera",
+    "Je reviendrai demain"
+   ],
+   "ref": "Esther 4:16",
+   "explication": "J’entrerai chez le roi malgré la loi ; et si je dois périr, je périrai."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel était le nom hébreu d’Esther ?",
+   "choix": [
+    "Hadassa",
+    "Miriam",
+    "Débora",
+    "Tsippora"
+   ],
+   "ref": "Esther 2:7",
+   "explication": "Il élevait Hadassa, qui est Esther."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle fête rappelle la délivrance du temps d’Esther ?",
+   "choix": [
+    "Pourim",
+    "La Pâque",
+    "Les Tabernacles",
+    "Hanoucca"
+   ],
+   "ref": "Esther 9:26",
+   "explication": "C’est pourquoi on appela ces jours Purim, du nom de pur."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Mardochée dit à Esther : Qui sait si ce n’est pas pour un temps comme celui-ci que tu es parvenue à la royauté ?",
+   "reponse": true,
+   "ref": "Esther 4:14",
+   "explication": "C’est l’encouragement de Mardochée."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Haman fut pendu au gibet qu’il avait préparé pour Mardochée.",
+   "reponse": true,
+   "ref": "Esther 7:10",
+   "explication": "On pendit Haman au bois qu’il avait préparé pour Mardochée."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "timothee",
+ "nom": "Timothée",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 481,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel lien Paul avait-il avec Timothée ?",
+   "choix": [
+    "Il le considérait comme son enfant dans la foi",
+    "Son frère",
+    "Son maître",
+    "Son père"
+   ],
+   "ref": "1 Timothée 1:2",
+   "explication": "À Timothée, mon enfant légitime en la foi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Combien de lettres de Paul sont adressées à Timothée ?",
+   "choix": [
+    "Deux",
+    "Une",
+    "Trois",
+    "Quatre"
+   ],
+   "ref": "2 Timothée 1:2",
+   "explication": "Paul lui écrivit 1 Timothée et 2 Timothée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment s’appelaient la mère et la grand-mère de Timothée ?",
+   "choix": [
+    "Eunice et Loïs",
+    "Marie et Anne",
+    "Lydie et Dorcas",
+    "Priscille et Phœbé"
+   ],
+   "ref": "2 Timothée 1:5",
+   "explication": "Cette foi habita d’abord dans ton aïeule Loïs et dans ta mère Eunice."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Dans quelle ville Paul rencontra-t-il Timothée ?",
+   "choix": [
+    "Lystre",
+    "Rome",
+    "Corinthe",
+    "Athènes"
+   ],
+   "ref": "Actes 16:1",
+   "explication": "Il se rendit ensuite à Derbe et à Lystre. Il y avait là un disciple nommé Timothée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle origine avait le père de Timothée ?",
+   "choix": [
+    "Grec",
+    "Juif",
+    "Romain",
+    "Égyptien"
+   ],
+   "ref": "Actes 16:1",
+   "explication": "Fils d’une femme juive fidèle et d’un père grec."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que conseilla Paul à Timothée au sujet de sa jeunesse ?",
+   "choix": [
+    "Que personne ne méprise ta jeunesse",
+    "Attends d’être plus âgé",
+    "Laisse parler les anciens",
+    "Ne prêche pas encore"
+   ],
+   "ref": "1 Timothée 4:12",
+   "explication": "Que personne ne méprise ta jeunesse ; mais sois un modèle pour les fidèles."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Timothée connaissait les Écritures depuis son enfance.",
+   "reponse": true,
+   "ref": "2 Timothée 3:15",
+   "explication": "Dès ton enfance, tu connais les saintes lettres."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Paul laissa Timothée à Éphèse.",
+   "reponse": true,
+   "ref": "1 Timothée 1:3",
+   "explication": "Je te rappelle l’exhortation que je te fis, à mon départ pour la Macédoine, de rester à Éphèse."
+  }
+ ]
+}

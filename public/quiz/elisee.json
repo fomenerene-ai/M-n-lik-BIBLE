@@ -1,0 +1,102 @@
+{
+ "id": "elisee",
+ "nom": "Élisée",
+ "groupe": "Prophètes",
+ "ordre": 256,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que faisait Élisée quand Élie l’appela ?",
+   "choix": [
+    "Il labourait avec des bœufs",
+    "Il gardait les brebis",
+    "Il pêchait",
+    "Il priait au temple"
+   ],
+   "ref": "1 Rois 19:19",
+   "explication": "Il labourait, ayant devant lui douze paires de bœufs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que demanda Élisée à Élie ?",
+   "choix": [
+    "Une double portion de son esprit",
+    "Son char",
+    "La richesse",
+    "De ne jamais mourir"
+   ],
+   "ref": "2 Rois 2:9",
+   "explication": "Qu’il y ait sur moi, je te prie, une double portion de ton esprit !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel général syrien Élisée guérit-il de la lèpre ?",
+   "choix": [
+    "Naaman",
+    "Ben-Hadad",
+    "Hazaël",
+    "Sisera"
+   ],
+   "ref": "2 Rois 5:14",
+   "explication": "Naaman se plongea sept fois dans le Jourdain, et sa chair redevint comme celle d’un jeune enfant."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que multiplia Élisée pour la veuve d’un prophète ?",
+   "choix": [
+    "L’huile",
+    "La farine",
+    "Le vin",
+    "Le miel"
+   ],
+   "ref": "2 Rois 4:6",
+   "explication": "L’huile s’arrêta quand il n’y eut plus de vase."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel objet en fer Élisée fit-il flotter ?",
+   "choix": [
+    "Le fer d’une hache",
+    "Une épée",
+    "Un clou",
+    "Une marmite"
+   ],
+   "ref": "2 Rois 6:6",
+   "explication": "Il coupa un morceau de bois, le jeta à cet endroit, et fit surnager le fer."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel enfant Élisée ressuscita-t-il ?",
+   "choix": [
+    "Le fils de la Sunamite",
+    "Le fils de la veuve de Naïn",
+    "Le fils de Naaman",
+    "Le fils de Jéhu"
+   ],
+   "ref": "2 Rois 4:32-35",
+   "explication": "L’enfant éternua sept fois et ouvrit les yeux."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Élisée frappa le Jourdain avec le manteau d’Élie et les eaux se partagèrent.",
+   "reponse": true,
+   "ref": "2 Rois 2:14",
+   "explication": "Où est l’Éternel, le Dieu d’Élie ?"
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Guéhazi, serviteur d’Élisée, fut frappé de lèpre pour sa cupidité.",
+   "reponse": true,
+   "ref": "2 Rois 5:27",
+   "explication": "La lèpre de Naaman s’attachera à toi."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "lea",
+ "nom": "Léa",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 52,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était le père de Léa ?",
+   "choix": [
+    "Laban",
+    "Isaac",
+    "Béthuel",
+    "Nachor"
+   ],
+   "ref": "Genèse 29:16",
+   "explication": "Laban avait deux filles : l’aînée s’appelait Léa, la cadette Rachel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment Léa devint-elle la femme de Jacob ?",
+   "choix": [
+    "Laban la donna à Jacob à la place de Rachel",
+    "Jacob la choisit",
+    "Rachel le demanda",
+    "Isaac l’ordonna"
+   ],
+   "ref": "Genèse 29:23-25",
+   "explication": "Le soir, Laban prit Léa et l’amena vers Jacob ; le matin, il vit que c’était Léa."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Lequel de ces fils est un fils de Léa ?",
+   "choix": [
+    "Juda",
+    "Joseph",
+    "Benjamin",
+    "Dan"
+   ],
+   "ref": "Genèse 29:35",
+   "explication": "Elle dit : Cette fois, je louerai l’Éternel. C’est pourquoi elle lui donna le nom de Juda."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment s’appelle la fille de Léa ?",
+   "choix": [
+    "Dina",
+    "Tamar",
+    "Miriam",
+    "Bilha"
+   ],
+   "ref": "Genèse 30:21",
+   "explication": "Ensuite elle enfanta une fille, et elle l’appela Dina."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle servante Léa donna-t-elle à Jacob ?",
+   "choix": [
+    "Zilpa",
+    "Bilha",
+    "Agar",
+    "Débora"
+   ],
+   "ref": "Genèse 30:9",
+   "explication": "Léa prit Zilpa, sa servante, et la donna pour femme à Jacob."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Léa fut-elle enterrée ?",
+   "choix": [
+    "Dans la caverne de Macpéla",
+    "Près de Bethléhem",
+    "À Béthel",
+    "En Égypte"
+   ],
+   "ref": "Genèse 49:31",
+   "explication": "Là on a enterré Isaac et Rébecca, sa femme, et là j’ai enterré Léa."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Léa avait les yeux délicats, et Rachel était belle de figure.",
+   "reponse": true,
+   "ref": "Genèse 29:17",
+   "explication": "C’est la description donnée par la Genèse."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Léa eut six fils de Jacob.",
+   "reponse": true,
+   "ref": "Genèse 35:23",
+   "explication": "Ruben, Siméon, Lévi, Juda, Issacar et Zabulon."
+  }
+ ]
+}

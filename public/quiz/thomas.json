@@ -1,0 +1,102 @@
+{
+ "id": "thomas",
+ "nom": "Thomas",
+ "groupe": "Évangiles",
+ "ordre": 412,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pourquoi Thomas douta-t-il de la résurrection ?",
+   "choix": [
+    "Il n’était pas là lors de l’apparition",
+    "Il avait vu le corps",
+    "Pierre lui avait menti",
+    "Il dormait"
+   ],
+   "ref": "Jean 20:24",
+   "explication": "Thomas n’était pas avec eux lorsque Jésus vint."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que déclara Thomas en voyant Jésus ressuscité ?",
+   "choix": [
+    "Mon Seigneur et mon Dieu !",
+    "Rabbi, c’est toi !",
+    "Je crois enfin",
+    "Pardonne-moi"
+   ],
+   "ref": "Jean 20:28",
+   "explication": "Thomas lui répondit : Mon Seigneur et mon Dieu !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel autre nom portait Thomas ?",
+   "choix": [
+    "Didyme",
+    "Céphas",
+    "Barsabbas",
+    "Zélote"
+   ],
+   "ref": "Jean 11:16",
+   "explication": "Thomas, appelé Didyme, dit aux autres disciples…"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de jours après Pâques Jésus apparut-il à Thomas ?",
+   "choix": [
+    "Huit jours",
+    "Trois jours",
+    "Quarante jours",
+    "Le même soir"
+   ],
+   "ref": "Jean 20:26",
+   "explication": "Huit jours après, les disciples étaient de nouveau dans la maison, et Thomas se trouvait avec eux."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que dit Thomas quand Jésus voulut aller vers Lazare ?",
+   "choix": [
+    "Allons aussi, afin de mourir avec lui",
+    "N’y va pas",
+    "Il dort seulement",
+    "Attendons deux jours"
+   ],
+   "ref": "Jean 11:16",
+   "explication": "Thomas dit : Allons aussi, afin de mourir avec lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle question de Thomas amena la réponse « Je suis le chemin, la vérité et la vie » ?",
+   "choix": [
+    "Comment pouvons-nous en savoir le chemin ?",
+    "Qui es-tu ?",
+    "Où est le Père ?",
+    "Quand reviendras-tu ?"
+   ],
+   "ref": "Jean 14:5-6",
+   "explication": "Seigneur, nous ne savons où tu vas ; comment pouvons-nous en savoir le chemin ?"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jésus dit : Heureux ceux qui n’ont pas vu, et qui ont cru !",
+   "reponse": true,
+   "ref": "Jean 20:29",
+   "explication": "C’est la réponse de Jésus à Thomas."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Thomas faisait partie des douze apôtres.",
+   "reponse": true,
+   "ref": "Matthieu 10:3",
+   "explication": "Philippe, et Barthélemy ; Thomas, et Matthieu."
+  }
+ ]
+}

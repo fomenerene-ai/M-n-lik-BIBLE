@@ -1,0 +1,102 @@
+{
+ "id": "acan",
+ "nom": "Acan",
+ "groupe": "Exode et conquête",
+ "ordre": 86,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Après la chute de quelle ville Acan commit-il son vol ?",
+   "choix": [
+    "Jéricho",
+    "Aï",
+    "Hébron",
+    "Gabaon"
+   ],
+   "ref": "Josué 7:1",
+   "explication": "Acan prit des choses dévouées par interdit à Jéricho."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle bataille Israël perdit-il à cause du péché d’Acan ?",
+   "choix": [
+    "La bataille d’Aï",
+    "La bataille de Jéricho",
+    "La bataille de Guilboa",
+    "La bataille d’Afek"
+   ],
+   "ref": "Josué 7:4-5",
+   "explication": "Les gens d’Aï leur tuèrent environ trente-six hommes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’avait volé Acan ?",
+   "choix": [
+    "Un manteau, de l’argent et un lingot d’or",
+    "Des idoles",
+    "Le bâton d’Aaron",
+    "Des chameaux"
+   ],
+   "ref": "Josué 7:21",
+   "explication": "Un beau manteau de Schinear, deux cents sicles d’argent et un lingot d’or."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Acan avait-il caché son butin ?",
+   "choix": [
+    "Dans la terre au milieu de sa tente",
+    "Dans une grotte",
+    "Dans un puits",
+    "Chez Rahab"
+   ],
+   "ref": "Josué 7:21",
+   "explication": "Ces choses sont cachées dans la terre au milieu de ma tente."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel nom reçut la vallée où Acan fut jugé ?",
+   "choix": [
+    "La vallée d’Acor",
+    "La vallée d’Éla",
+    "La vallée de Josaphat",
+    "La vallée de Hinnom"
+   ],
+   "ref": "Josué 7:26",
+   "explication": "C’est à cause de cet événement qu’on a donné jusqu’à ce jour à ce lieu le nom de vallée d’Acor."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "De quelle tribu était Acan ?",
+   "choix": [
+    "Juda",
+    "Benjamin",
+    "Éphraïm",
+    "Dan"
+   ],
+   "ref": "Josué 7:1",
+   "explication": "Acan, fils de Carmi, fils de Zabdi, fils de Zérach, de la tribu de Juda."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Acan finit par avouer son péché.",
+   "reponse": true,
+   "ref": "Josué 7:20",
+   "explication": "Il est vrai que j’ai péché contre l’Éternel, le Dieu d’Israël."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Le coupable fut découvert par le sort.",
+   "reponse": true,
+   "ref": "Josué 7:16-18",
+   "explication": "La tribu, la famille, puis la maison furent désignées, et Acan fut désigné."
+  }
+ ]
+}

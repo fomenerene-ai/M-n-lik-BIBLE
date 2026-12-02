@@ -2,7 +2,7 @@
 //
 // La Bible du Semeur fournie par bolls.life suit la numérotation hébraïque dans une vingtaine
 // de chapitres (Genèse 32, Nombres 17, 1 Rois 5, Daniel 4, Joël, Malachie…), alors que la LSG
-// suit la numérotation traditionnelle. On renumérote donc la BDS à l'import : histoires,
+// suit la numérotation traditionnelle. On renumérote donc la BDS à l'import : quiz,
 // surlignages, projection et changement de version utilisent ainsi les mêmes numéros.
 // Écarts relevés sur les textes installés (export de structure du 24/10/2026).
 
