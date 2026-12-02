@@ -1,0 +1,102 @@
+{
+ "id": "rachel",
+ "nom": "Rachel",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 53,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel métier faisait Rachel quand Jacob la rencontra ?",
+   "choix": [
+    "Bergère",
+    "Tisserande",
+    "Servante au palais",
+    "Vendeuse de pourpre"
+   ],
+   "ref": "Genèse 29:9",
+   "explication": "Rachel arriva avec le troupeau de son père, car elle était bergère."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quels sont les deux fils de Rachel ?",
+   "choix": [
+    "Joseph et Benjamin",
+    "Ruben et Siméon",
+    "Dan et Nephthali",
+    "Éphraïm et Manassé"
+   ],
+   "ref": "Genèse 35:24",
+   "explication": "Fils de Rachel : Joseph et Benjamin."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’est-ce que Rachel déroba à son père en partant ?",
+   "choix": [
+    "Ses théraphims",
+    "Son troupeau",
+    "Son or",
+    "Son manteau"
+   ],
+   "ref": "Genèse 31:19",
+   "explication": "Rachel déroba les théraphims de son père."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment mourut Rachel ?",
+   "choix": [
+    "En donnant naissance à Benjamin",
+    "De vieillesse",
+    "D’une maladie en Égypte",
+    "Dans une bataille"
+   ],
+   "ref": "Genèse 35:18",
+   "explication": "Comme elle allait rendre l’âme, car elle était mourante, elle donna à son fils le nom de Ben-Oni."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Près de quelle ville Rachel fut-elle enterrée ?",
+   "choix": [
+    "Bethléhem",
+    "Hébron",
+    "Béthel",
+    "Sichem"
+   ],
+   "ref": "Genèse 35:19",
+   "explication": "Rachel mourut et fut enterrée sur le chemin d’Éphrata, qui est Bethléhem."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle servante Rachel donna-t-elle à Jacob ?",
+   "choix": [
+    "Bilha",
+    "Zilpa",
+    "Agar",
+    "Dina"
+   ],
+   "ref": "Genèse 30:3-4",
+   "explication": "Voici ma servante Bilha ; va vers elle."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jacob aimait Rachel plus que Léa.",
+   "reponse": true,
+   "ref": "Genèse 29:30",
+   "explication": "Jacob aima Rachel plus que Léa."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Rachel cacha les théraphims sous la selle de son chameau.",
+   "reponse": true,
+   "ref": "Genèse 31:34",
+   "explication": "Elle s’assit dessus et Laban ne les trouva pas."
+  }
+ ]
+}

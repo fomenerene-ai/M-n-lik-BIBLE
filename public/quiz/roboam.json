@@ -1,0 +1,102 @@
+{
+ "id": "roboam",
+ "nom": "Roboam",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 190,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De qui Roboam était-il le fils ?",
+   "choix": [
+    "Salomon",
+    "David",
+    "Jéroboam",
+    "Achab"
+   ],
+   "ref": "1 Rois 11:43",
+   "explication": "Roboam, son fils, régna à sa place."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel conseil Roboam suivit-il ?",
+   "choix": [
+    "Celui des jeunes gens",
+    "Celui des anciens",
+    "Celui d’un prophète",
+    "Celui de sa mère"
+   ],
+   "ref": "1 Rois 12:13-14",
+   "explication": "Il parla au peuple selon le conseil des jeunes gens."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que répondit Roboam au peuple ?",
+   "choix": [
+    "Mon père vous a châtiés avec des fouets, moi avec des scorpions",
+    "Je vous allégerai le joug",
+    "Je partirai en guerre",
+    "Je bâtirai un temple"
+   ],
+   "ref": "1 Rois 12:14",
+   "explication": "Mon père a rendu votre joug pesant, et moi je le rendrai plus pesant."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de tribus restèrent fidèles à Roboam ?",
+   "choix": [
+    "Juda et Benjamin",
+    "Dix tribus",
+    "Toutes",
+    "Lévi seule"
+   ],
+   "ref": "1 Rois 12:21",
+   "explication": "Toute la maison de Juda et la tribu de Benjamin."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel roi d’Égypte pilla Jérusalem sous Roboam ?",
+   "choix": [
+    "Schischak",
+    "Néco",
+    "Pharaon Hophra",
+    "Ramsès"
+   ],
+   "ref": "1 Rois 14:25-26",
+   "explication": "Schischak, roi d’Égypte, prit les trésors de la maison de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Par quoi Roboam remplaça-t-il les boucliers d’or emportés ?",
+   "choix": [
+    "Des boucliers d’airain",
+    "Des boucliers d’argent",
+    "Des boucliers de bois",
+    "Rien"
+   ],
+   "ref": "1 Rois 14:27",
+   "explication": "Le roi Roboam fit des boucliers d’airain pour les remplacer."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Le royaume fut divisé sous le règne de Roboam.",
+   "reponse": true,
+   "ref": "1 Rois 12:19",
+   "explication": "C’est ainsi qu’Israël s’est détaché de la maison de David jusqu’à ce jour."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Roboam fit la paix avec Jéroboam pendant tout son règne.",
+   "reponse": false,
+   "ref": "1 Rois 14:30",
+   "explication": "Il y eut toujours guerre entre Roboam et Jéroboam."
+  }
+ ]
+}

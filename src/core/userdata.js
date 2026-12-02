@@ -17,6 +17,9 @@ export const DEFAULT_SETTINGS = {
   ttsRate: 1, // vitesse de la lecture vocale
   ttsVoice: '', // voiceURI choisie ; vide = meilleure voix française
   ttsAnnounce: false, // dire « Verset n » avant chaque verset
+  lastRead: null, // dernier chapitre ouvert : {v, b, c}
+  plans: {}, // plans de lecture suivis : {id: {start, done: [jours]}}
+  memo: [], // cartes de mémorisation (voir core/memo.js)
 };
 
 let settingsCache = null;
@@ -145,6 +148,16 @@ export function removeFromQueue(id) {
 export async function clearQueue() {
   const q = await getQueue();
   await db.batch('queue', { remove: q.map((x) => x.id) });
+}
+
+/* ---------- Mémorisation ---------- */
+
+export function memoCards() {
+  return settings().memo || [];
+}
+
+export async function saveMemo(cards) {
+  await setSetting('memo', cards);
 }
 
 /* ---------- Sauvegarde ---------- */

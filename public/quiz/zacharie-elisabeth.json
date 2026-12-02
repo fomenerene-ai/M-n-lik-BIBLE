@@ -1,0 +1,102 @@
+{
+ "id": "zacharie-elisabeth",
+ "nom": "Zacharie et Élisabeth",
+ "groupe": "Évangiles",
+ "ordre": 400,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel fils naquit de Zacharie et Élisabeth ?",
+   "choix": [
+    "Jean-Baptiste",
+    "Jésus",
+    "Jacques",
+    "Samuel"
+   ],
+   "ref": "Luc 1:13",
+   "explication": "Ta femme Élisabeth t’enfantera un fils, et tu lui donneras le nom de Jean."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle était la fonction de Zacharie ?",
+   "choix": [
+    "Sacrificateur",
+    "Pharisien",
+    "Scribe",
+    "Collecteur d’impôts"
+   ],
+   "ref": "Luc 1:5",
+   "explication": "Un sacrificateur, nommé Zacharie, de la classe d’Abia."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel ange annonça la naissance à Zacharie ?",
+   "choix": [
+    "Gabriel",
+    "Michel",
+    "Raphaël",
+    "Un ange sans nom"
+   ],
+   "ref": "Luc 1:19",
+   "explication": "Je suis Gabriel, je me tiens devant Dieu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que devint Zacharie parce qu’il ne crut pas l’ange ?",
+   "choix": [
+    "Muet",
+    "Aveugle",
+    "Sourd",
+    "Paralysé"
+   ],
+   "ref": "Luc 1:20",
+   "explication": "Tu seras muet, et tu ne pourras parler jusqu’au jour où ces choses arriveront."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment Zacharie retrouva-t-il la parole ?",
+   "choix": [
+    "En écrivant : Jean est son nom",
+    "En priant au temple",
+    "Au bout de neuf mois",
+    "Par la visite de Marie"
+   ],
+   "ref": "Luc 1:63-64",
+   "explication": "Au même instant, sa bouche s’ouvrit, sa langue se délia."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel lien unissait Élisabeth et Marie ?",
+   "choix": [
+    "Elles étaient parentes",
+    "Sœurs",
+    "Voisines",
+    "Aucun"
+   ],
+   "ref": "Luc 1:36",
+   "explication": "Élisabeth, ta parente, a conçu elle aussi un fils dans sa vieillesse."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "L’enfant tressaillit dans le sein d’Élisabeth quand Marie la salua.",
+   "reponse": true,
+   "ref": "Luc 1:41",
+   "explication": "Élisabeth fut remplie du Saint-Esprit."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Zacharie et Élisabeth étaient jeunes à la naissance de Jean.",
+   "reponse": false,
+   "ref": "Luc 1:7",
+   "explication": "Ils étaient l’un et l’autre avancés en âge."
+  }
+ ]
+}

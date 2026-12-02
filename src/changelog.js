@@ -3,6 +3,18 @@
 
 export const CHANGELOG = [
   {
+    version: '1.5.0',
+    date: '2026-12-02',
+    items: [
+      'Nouvelle interface : accueil en tableau de bord (verset du jour, reprise de lecture, plan du jour, révisions) et barre de navigation en bas de l’écran.',
+      'Quiz sur 92 personnages bibliques, 736 questions : par personnage ou mélangé (facile, moyen, difficile), avec correction et passage à lire. Il remplace l’onglet Histoires.',
+      'Plans de lecture : la Bible en un an, le Nouveau Testament en 90 jours, les Évangiles en 30 jours, Psaumes et Proverbes en un mois.',
+      'Mémorisation de versets par répétition espacée, avec aide par initiales.',
+      'Verset en image : carte au style parchemin ou nuit, à partager ou enregistrer.',
+      'Hors ligne plus robuste : les fichiers de l’application sont retrouvés dans le cache quel que soit le serveur.',
+    ],
+  },
+  {
     version: '1.4.1',
     date: '2026-12-02',
     items: [

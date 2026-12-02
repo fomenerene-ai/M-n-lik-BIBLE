@@ -1,0 +1,102 @@
+{
+ "id": "rebecca",
+ "nom": "Rébecca",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 41,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Près de quoi le serviteur d’Abraham rencontra-t-il Rébecca ?",
+   "choix": [
+    "Un puits",
+    "Un temple",
+    "Un champ de blé",
+    "Une tente"
+   ],
+   "ref": "Genèse 24:15-16",
+   "explication": "Rébecca sortit, sa cruche sur l’épaule, et descendit à la source."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel signe montra au serviteur que Rébecca était la bonne épouse ?",
+   "choix": [
+    "Elle offrit à boire à ses chameaux",
+    "Elle lui lava les pieds",
+    "Elle lui donna du pain",
+    "Elle connaissait Abraham"
+   ],
+   "ref": "Genèse 24:19",
+   "explication": "Je puiserai aussi pour tes chameaux, jusqu’à ce qu’ils aient assez bu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui était le frère de Rébecca ?",
+   "choix": [
+    "Laban",
+    "Lot",
+    "Nachor",
+    "Béthuel"
+   ],
+   "ref": "Genèse 24:29",
+   "explication": "Rébecca avait un frère, nommé Laban."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Lequel de ses fils Rébecca préférait-elle ?",
+   "choix": [
+    "Jacob",
+    "Ésaü",
+    "Ismaël",
+    "Joseph"
+   ],
+   "ref": "Genèse 25:28",
+   "explication": "Rébecca aimait Jacob."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que dit l’Éternel à Rébecca sur ses jumeaux ?",
+   "choix": [
+    "Le plus grand sera assujetti au plus petit",
+    "Ils seront rois tous les deux",
+    "L’un mourra jeune",
+    "Ils bâtiront une ville"
+   ],
+   "ref": "Genèse 25:23",
+   "explication": "Deux nations sont dans ton ventre, et le plus grand sera assujetti au plus petit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Rébecca envoya-t-elle Jacob pour échapper à Ésaü ?",
+   "choix": [
+    "Chez Laban à Charan",
+    "En Égypte",
+    "À Sodome",
+    "Chez Abimélec"
+   ],
+   "ref": "Genèse 27:43",
+   "explication": "Lève-toi, fuis chez Laban, mon frère, à Charan."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Rébecca accepta de partir avec le serviteur pour épouser Isaac.",
+   "reponse": true,
+   "ref": "Genèse 24:58",
+   "explication": "Veux-tu aller avec cet homme ? Elle répondit : J’irai."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Rébecca eut des enfants dès la première année de son mariage.",
+   "reponse": false,
+   "ref": "Genèse 25:21",
+   "explication": "Elle était stérile ; Isaac pria pour elle et l’Éternel l’exauça."
+  }
+ ]
+}

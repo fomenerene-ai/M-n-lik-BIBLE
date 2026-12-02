@@ -1,0 +1,102 @@
+{
+ "id": "naomi",
+ "nom": "Naomi",
+ "groupe": "Juges",
+ "ordre": 130,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pourquoi Naomi quitta-t-elle Bethléhem ?",
+   "choix": [
+    "À cause d’une famine",
+    "À cause d’une guerre",
+    "Pour se marier",
+    "Pour fuir un roi"
+   ],
+   "ref": "Ruth 1:1",
+   "explication": "Il y eut une famine dans le pays ; un homme de Bethléhem partit avec sa femme et ses deux fils."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quel pays Naomi alla-t-elle vivre ?",
+   "choix": [
+    "Moab",
+    "L’Égypte",
+    "Édom",
+    "La Philistie"
+   ],
+   "ref": "Ruth 1:1",
+   "explication": "Pour séjourner dans le pays de Moab."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel nom Naomi voulut-elle porter à son retour ?",
+   "choix": [
+    "Mara",
+    "Ruth",
+    "Orpa",
+    "Anne"
+   ],
+   "ref": "Ruth 1:20",
+   "explication": "Ne m’appelez pas Naomi ; appelez-moi Mara, car le Tout-Puissant m’a remplie d’amertume."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle belle-fille resta avec Naomi ?",
+   "choix": [
+    "Ruth",
+    "Orpa",
+    "Tamar",
+    "Abigaïl"
+   ],
+   "ref": "Ruth 1:16",
+   "explication": "Où tu iras j’irai, où tu demeureras je demeurerai."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment s’appelait le mari de Naomi ?",
+   "choix": [
+    "Élimélec",
+    "Boaz",
+    "Machlon",
+    "Obed"
+   ],
+   "ref": "Ruth 1:2",
+   "explication": "Le nom de cet homme était Élimélec, celui de sa femme Naomi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel enfant Naomi prit-elle sur son sein à la fin du livre ?",
+   "choix": [
+    "Obed",
+    "David",
+    "Jessé",
+    "Salmon"
+   ],
+   "ref": "Ruth 4:16-17",
+   "explication": "Naomi prit l’enfant et le mit sur son sein ; les voisines l’appelèrent Obed."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Naomi perdit son mari et ses deux fils à Moab.",
+   "reponse": true,
+   "ref": "Ruth 1:3-5",
+   "explication": "Elle resta privée de ses deux fils et de son mari."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Naomi conseilla à Ruth d’aller trouver Boaz.",
+   "reponse": true,
+   "ref": "Ruth 3:1-4",
+   "explication": "Ma fille, je voudrais assurer ton repos."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "esau",
+ "nom": "Ésaü",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 50,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Contre quoi Ésaü vendit-il son droit d’aînesse ?",
+   "choix": [
+    "Un plat de lentilles",
+    "Un agneau",
+    "Trente pièces d’argent",
+    "Une tunique"
+   ],
+   "ref": "Genèse 25:34",
+   "explication": "Jacob donna à Ésaü du pain et du potage de lentilles."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel métier exerçait Ésaü ?",
+   "choix": [
+    "Chasseur",
+    "Berger",
+    "Pêcheur",
+    "Charpentier"
+   ],
+   "ref": "Genèse 25:27",
+   "explication": "Ésaü devint un habile chasseur, un homme des champs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel autre nom fut donné à Ésaü ?",
+   "choix": [
+    "Édom",
+    "Israël",
+    "Séir",
+    "Amalek"
+   ],
+   "ref": "Genèse 25:30",
+   "explication": "C’est pour cela qu’on a donné à Ésaü le nom d’Édom, c’est-à-dire roux."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Ésaü accueillit-il Jacob à son retour ?",
+   "choix": [
+    "Il courut à sa rencontre et l’embrassa",
+    "Il l’attaqua avec quatre cents hommes",
+    "Il refusa de le voir",
+    "Il lui réclama la bénédiction"
+   ],
+   "ref": "Genèse 33:4",
+   "explication": "Ésaü courut à sa rencontre, l’embrassa, se jeta à son cou ; et ils pleurèrent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’hommes accompagnaient Ésaü quand il vint vers Jacob ?",
+   "choix": [
+    "Quatre cents",
+    "Trois cents",
+    "Mille",
+    "Soixante-dix"
+   ],
+   "ref": "Genèse 32:6",
+   "explication": "Ton frère Ésaü marche à ta rencontre, avec quatre cents hommes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel signe physique distinguait Ésaü ?",
+   "choix": [
+    "Il était velu",
+    "Il boitait",
+    "Il était très grand",
+    "Il était aveugle"
+   ],
+   "ref": "Genèse 27:11",
+   "explication": "Ésaü, mon frère, est velu, et je n’ai point de poil."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Ésaü était le premier-né des jumeaux.",
+   "reponse": true,
+   "ref": "Genèse 25:25",
+   "explication": "Le premier sortit entièrement roux : on lui donna le nom d’Ésaü."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Ésaü épousa des femmes hittites, ce qui attrista ses parents.",
+   "reponse": true,
+   "ref": "Genèse 26:34-35",
+   "explication": "Elles furent un sujet d’amertume pour Isaac et Rébecca."
+  }
+ ]
+}

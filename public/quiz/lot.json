@@ -1,0 +1,102 @@
+{
+ "id": "lot",
+ "nom": "Lot",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 34,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel lien de parenté unissait Lot à Abram ?",
+   "choix": [
+    "Son neveu",
+    "Son frère",
+    "Son fils",
+    "Son serviteur"
+   ],
+   "ref": "Genèse 12:5",
+   "explication": "Abram prit Saraï, sa femme, et Lot, fils de son frère."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville Lot s’installa-t-il ?",
+   "choix": [
+    "Sodome",
+    "Ninive",
+    "Béthel",
+    "Hébron"
+   ],
+   "ref": "Genèse 13:12",
+   "explication": "Lot habita dans les villes de la plaine et dressa ses tentes jusqu’à Sodome."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que devint la femme de Lot ?",
+   "choix": [
+    "Une statue de sel",
+    "Une pierre",
+    "Une colonne de feu",
+    "Une lépreuse"
+   ],
+   "ref": "Genèse 19:26",
+   "explication": "La femme de Lot regarda en arrière, et elle devint une statue de sel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien d’anges vinrent à Sodome chez Lot ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Un",
+    "Sept"
+   ],
+   "ref": "Genèse 19:1",
+   "explication": "Les deux anges arrivèrent à Sodome sur le soir."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Pourquoi Lot et Abram se séparèrent-ils ?",
+   "choix": [
+    "Leurs troupeaux étaient trop nombreux",
+    "Ils s’étaient disputés pour un puits sacré",
+    "Dieu l’avait ordonné",
+    "Lot voulait retourner à Ur"
+   ],
+   "ref": "Genèse 13:6",
+   "explication": "La contrée était insuffisante pour qu’ils demeurent ensemble, car leurs biens étaient trop considérables."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Dans quelle petite ville Lot se réfugia-t-il ?",
+   "choix": [
+    "Tsoar",
+    "Gomorrhe",
+    "Adma",
+    "Tseboïm"
+   ],
+   "ref": "Genèse 19:22-23",
+   "explication": "C’est pour cela que l’on a donné à cette ville le nom de Tsoar."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Abram délivra Lot qui avait été fait prisonnier.",
+   "reponse": true,
+   "ref": "Genèse 14:14-16",
+   "explication": "Abram arma trois cent dix-huit serviteurs et ramena Lot avec ses biens."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Lot choisit la région montagneuse de Canaan.",
+   "reponse": false,
+   "ref": "Genèse 13:10-11",
+   "explication": "Il choisit toute la plaine du Jourdain, arrosée partout."
+  }
+ ]
+}

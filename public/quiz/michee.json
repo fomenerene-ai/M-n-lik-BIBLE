@@ -1,0 +1,102 @@
+{
+ "id": "michee",
+ "nom": "Michée",
+ "groupe": "Prophètes",
+ "ordre": 272,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle ville Michée annonce-t-il comme lieu de naissance du chef d’Israël ?",
+   "choix": [
+    "Bethléhem",
+    "Jérusalem",
+    "Nazareth",
+    "Hébron"
+   ],
+   "ref": "Michée 5:1",
+   "explication": "Et toi, Bethléhem Éphrata, de toi sortira pour moi celui qui dominera sur Israël."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que demande l’Éternel selon Michée ?",
+   "choix": [
+    "Pratiquer la justice, aimer la miséricorde, marcher humblement",
+    "Offrir mille béliers",
+    "Construire des autels",
+    "Jeûner chaque semaine"
+   ],
+   "ref": "Michée 6:8",
+   "explication": "Que tu pratiques la justice, que tu aimes la miséricorde, et que tu marches humblement avec ton Dieu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quelle ville était Michée ?",
+   "choix": [
+    "Moréscheth",
+    "Tekoa",
+    "Anathoth",
+    "Gath-Hépher"
+   ],
+   "ref": "Michée 1:1",
+   "explication": "Michée, de Moréscheth."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que deviendront les épées selon la vision de Michée ?",
+   "choix": [
+    "Des hoyaux",
+    "Des couronnes",
+    "Des boucliers",
+    "Des chaînes"
+   ],
+   "ref": "Michée 4:3",
+   "explication": "De leurs glaives ils forgeront des hoyaux, et de leurs lances des serpes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Sous quels rois Michée prophétisa-t-il ?",
+   "choix": [
+    "Jotham, Achaz et Ézéchias",
+    "David et Salomon",
+    "Josias et Jojakim",
+    "Achab et Joram"
+   ],
+   "ref": "Michée 1:1",
+   "explication": "Au temps de Jotham, d’Achaz, d’Ézéchias, rois de Juda."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui cite la prophétie de Michée sur Bethléhem dans l’Évangile ?",
+   "choix": [
+    "Les scribes devant Hérode",
+    "Jean-Baptiste",
+    "Pierre",
+    "Marie"
+   ],
+   "ref": "Matthieu 2:4-6",
+   "explication": "Les principaux sacrificateurs et les scribes répondirent : À Bethléhem en Judée."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Michée annonce que chacun se reposera sous sa vigne et sous son figuier.",
+   "reponse": true,
+   "ref": "Michée 4:4",
+   "explication": "Et il n’y aura personne pour les troubler."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Michée annonce que Dieu jettera nos péchés au fond de la mer.",
+   "reponse": true,
+   "ref": "Michée 7:19",
+   "explication": "Tu jetteras au fond de la mer tous leurs péchés."
+  }
+ ]
+}

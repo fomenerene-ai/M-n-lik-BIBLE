@@ -1,0 +1,102 @@
+{
+ "id": "jeremie",
+ "nom": "Jérémie",
+ "groupe": "Prophètes",
+ "ordre": 290,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle objection Jérémie fit-il à son appel ?",
+   "choix": [
+    "Je suis un enfant",
+    "Je bégaie",
+    "Je suis pécheur",
+    "Je suis trop vieux"
+   ],
+   "ref": "Jérémie 1:6",
+   "explication": "Ah ! Seigneur Éternel ! voici, je ne sais point parler, car je suis un enfant."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment surnomme-t-on souvent Jérémie ?",
+   "choix": [
+    "Le prophète des larmes",
+    "Le prophète de feu",
+    "Le prophète du désert",
+    "Le prophète de la joie"
+   ],
+   "ref": "Jérémie 9:1",
+   "explication": "Oh ! si ma tête était remplie d’eau, je pleurerais jour et nuit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Dans quoi Jérémie fut-il jeté ?",
+   "choix": [
+    "Une citerne boueuse",
+    "Une fosse aux lions",
+    "Une fournaise",
+    "La mer"
+   ],
+   "ref": "Jérémie 38:6",
+   "explication": "Il n’y avait point d’eau dans la citerne, mais de la boue, et Jérémie enfonça dans la boue."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel secrétaire écrivait les paroles de Jérémie ?",
+   "choix": [
+    "Baruc",
+    "Esdras",
+    "Schaphan",
+    "Ébed-Mélec"
+   ],
+   "ref": "Jérémie 36:4",
+   "explication": "Baruc écrivit dans le livre, sous la dictée de Jérémie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’années d’exil Jérémie annonça-t-il ?",
+   "choix": [
+    "Soixante-dix ans",
+    "Quarante ans",
+    "Sept ans",
+    "Cent ans"
+   ],
+   "ref": "Jérémie 25:11",
+   "explication": "Ces nations seront asservies au roi de Babylone pendant soixante-dix ans."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel roi brûla le rouleau des prophéties de Jérémie ?",
+   "choix": [
+    "Jojakim",
+    "Josias",
+    "Sédécias",
+    "Ézéchias"
+   ],
+   "ref": "Jérémie 36:23",
+   "explication": "Le roi le coupa avec le canif du secrétaire et le jeta dans le feu."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jérémie annonça une nouvelle alliance écrite dans les cœurs.",
+   "reponse": true,
+   "ref": "Jérémie 31:33",
+   "explication": "Je mettrai ma loi au-dedans d’eux, je l’écrirai dans leur cœur."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jérémie acheta un champ à Anathoth pendant le siège de Jérusalem.",
+   "reponse": true,
+   "ref": "Jérémie 32:9",
+   "explication": "Signe qu’on achèterait encore des champs dans ce pays."
+  }
+ ]
+}

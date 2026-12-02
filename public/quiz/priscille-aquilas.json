@@ -1,0 +1,102 @@
+{
+ "id": "priscille-aquilas",
+ "nom": "Priscille et Aquilas",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 485,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel métier partageaient Aquilas, Priscille et Paul ?",
+   "choix": [
+    "Faiseurs de tentes",
+    "Pêcheurs",
+    "Marchands de pourpre",
+    "Scribes"
+   ],
+   "ref": "Actes 18:3",
+   "explication": "Ils étaient faiseurs de tentes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville Paul rencontra-t-il le couple ?",
+   "choix": [
+    "Corinthe",
+    "Rome",
+    "Antioche",
+    "Philippes"
+   ],
+   "ref": "Actes 18:1-2",
+   "explication": "Paul partit d’Athènes et se rendit à Corinthe ; il y trouva un Juif nommé Aquilas."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Pourquoi avaient-ils quitté l’Italie ?",
+   "choix": [
+    "Claude avait chassé les Juifs de Rome",
+    "Une famine",
+    "Une persécution à Jérusalem",
+    "Pour suivre Paul"
+   ],
+   "ref": "Actes 18:2",
+   "explication": "Parce que Claude avait ordonné à tous les Juifs de sortir de Rome."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel prédicateur instruisirent-ils plus exactement ?",
+   "choix": [
+    "Apollos",
+    "Timothée",
+    "Tite",
+    "Silas"
+   ],
+   "ref": "Actes 18:26",
+   "explication": "Priscille et Aquilas le prirent avec eux, et lui exposèrent plus exactement la voie de Dieu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "De quelle région Aquilas était-il originaire ?",
+   "choix": [
+    "Le Pont",
+    "La Galilée",
+    "La Macédoine",
+    "L’Égypte"
+   ],
+   "ref": "Actes 18:2",
+   "explication": "Un Juif nommé Aquilas, originaire du Pont."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que dit Paul de leur dévouement envers lui ?",
+   "choix": [
+    "Ils ont exposé leur tête pour sauver sa vie",
+    "Ils lui ont donné de l’argent",
+    "Ils l’ont accompagné à Rome",
+    "Ils ont écrit pour lui"
+   ],
+   "ref": "Romains 16:3-4",
+   "explication": "Ils ont exposé leur tête pour sauver ma vie."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Une Église se réunissait dans leur maison.",
+   "reponse": true,
+   "ref": "1 Corinthiens 16:19",
+   "explication": "Aquilas et Priscille, avec l’Église qui est dans leur maison, vous saluent."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Priscille et Aquilas accompagnèrent Paul jusqu’à Éphèse.",
+   "reponse": true,
+   "ref": "Actes 18:18-19",
+   "explication": "Paul s’embarqua pour la Syrie, avec Priscille et Aquilas."
+  }
+ ]
+}

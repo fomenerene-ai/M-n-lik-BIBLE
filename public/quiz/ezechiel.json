@@ -1,0 +1,102 @@
+{
+ "id": "ezechiel",
+ "nom": "Ézéchiel",
+ "groupe": "Prophètes",
+ "ordre": 300,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Où Ézéchiel vivait-il quand il reçut ses visions ?",
+   "choix": [
+    "En exil près du fleuve Kebar",
+    "À Jérusalem",
+    "En Égypte",
+    "À Ninive"
+   ],
+   "ref": "Ézéchiel 1:1",
+   "explication": "J’étais parmi les captifs du fleuve du Kebar."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que vit Ézéchiel dans la vallée ?",
+   "choix": [
+    "Des ossements desséchés reprenant vie",
+    "Un buisson ardent",
+    "Une échelle",
+    "Une grande statue"
+   ],
+   "ref": "Ézéchiel 37:1-10",
+   "explication": "L’esprit entra en eux, et ils reprirent vie, et ils se tinrent sur leurs pieds."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’est-ce que Dieu donna à manger à Ézéchiel ?",
+   "choix": [
+    "Un rouleau",
+    "De la manne",
+    "Du miel sauvage",
+    "Du pain d’orge"
+   ],
+   "ref": "Ézéchiel 3:1-3",
+   "explication": "Mange ce rouleau ; il fut dans ma bouche doux comme du miel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quoi Dieu promet-il de remplacer le cœur de pierre ?",
+   "choix": [
+    "Un cœur de chair",
+    "Un cœur d’or",
+    "Un cœur de lion",
+    "Un cœur d’enfant"
+   ],
+   "ref": "Ézéchiel 36:26",
+   "explication": "J’ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de visages avaient les êtres vivants de la vision d’Ézéchiel ?",
+   "choix": [
+    "Quatre",
+    "Deux",
+    "Six",
+    "Sept"
+   ],
+   "ref": "Ézéchiel 1:6",
+   "explication": "Chacun d’eux avait quatre faces, et chacun avait quatre ailes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel titre Dieu donne-t-il à Ézéchiel pour le peuple ?",
+   "choix": [
+    "Sentinelle",
+    "Roi",
+    "Juge",
+    "Berger"
+   ],
+   "ref": "Ézéchiel 3:17",
+   "explication": "Je t’établis comme sentinelle sur la maison d’Israël."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Ézéchiel était aussi sacrificateur.",
+   "reponse": true,
+   "ref": "Ézéchiel 1:3",
+   "explication": "La parole de l’Éternel fut adressée à Ézéchiel, fils de Buzi, le sacrificateur."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Ézéchiel vit une rivière sortir du temple.",
+   "reponse": true,
+   "ref": "Ézéchiel 47:1",
+   "explication": "De l’eau sortait sous le seuil de la maison."
+  }
+ ]
+}

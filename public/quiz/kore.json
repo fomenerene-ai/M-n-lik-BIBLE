@@ -1,0 +1,102 @@
+{
+ "id": "kore",
+ "nom": "Koré",
+ "groupe": "Exode et conquête",
+ "ordre": 82,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Contre qui Koré se révolta-t-il ?",
+   "choix": [
+    "Moïse et Aaron",
+    "Josué",
+    "Pharaon",
+    "Samuel"
+   ],
+   "ref": "Nombres 16:3",
+   "explication": "Ils s’assemblèrent contre Moïse et Aaron."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment Koré et ses partisans périrent-ils ?",
+   "choix": [
+    "La terre s’ouvrit et les engloutit",
+    "Ils furent noyés",
+    "Ils moururent de la peste",
+    "Ils furent tués à l’épée"
+   ],
+   "ref": "Nombres 16:32",
+   "explication": "La terre ouvrit sa bouche et les engloutit, eux et leurs maisons."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quelle tribu était Koré ?",
+   "choix": [
+    "Lévi",
+    "Ruben",
+    "Juda",
+    "Dan"
+   ],
+   "ref": "Nombres 16:1",
+   "explication": "Koré, fils de Jitsehar, fils de Kehath, fils de Lévi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de chefs se joignirent à la révolte de Koré ?",
+   "choix": [
+    "Deux cent cinquante",
+    "Douze",
+    "Soixante-dix",
+    "Mille"
+   ],
+   "ref": "Nombres 16:2",
+   "explication": "Deux cent cinquante hommes, princes de l’assemblée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quels Rubénites s’associèrent à Koré ?",
+   "choix": [
+    "Dathan et Abiram",
+    "Nadab et Abihu",
+    "Hophni et Phinées",
+    "Éldad et Médad"
+   ],
+   "ref": "Nombres 16:1",
+   "explication": "Dathan et Abiram, fils d’Éliab, et On, fils de Péleth, fils de Ruben."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que fit-on des brasiers des deux cent cinquante hommes ?",
+   "choix": [
+    "Des lames pour revêtir l’autel",
+    "Des cloches",
+    "Ils furent enterrés",
+    "Des coupes pour le temple"
+   ],
+   "ref": "Nombres 16:38-39",
+   "explication": "On en fit des lames étendues pour revêtir l’autel, en souvenir pour les enfants d’Israël."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Les fils de Koré ne moururent pas.",
+   "reponse": true,
+   "ref": "Nombres 26:11",
+   "explication": "Les fils de Koré ne moururent pas ; plusieurs psaumes portent leur nom."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Koré accusait Moïse et Aaron de s’élever au-dessus de l’assemblée.",
+   "reponse": true,
+   "ref": "Nombres 16:3",
+   "explication": "Pourquoi vous élevez-vous au-dessus de l’assemblée de l’Éternel ?"
+  }
+ ]
+}

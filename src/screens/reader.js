@@ -136,6 +136,7 @@ export async function renderReader(route) {
     icon(ICONS.listen),
   );
   const autoplay = takeContinue();
+  setSetting('lastRead', { v: version, b: book.id, c: chapter });
 
   const article = h(
     'article',

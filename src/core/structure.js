@@ -1,6 +1,6 @@
 // Structure des textes installés : nombre de versets par chapitre, versets absents,
 // et début de quelques versets témoins situés là où les numérotations divergent
-// (numérotation « anglaise » ou « hébraïque »). Sert à vérifier les références des histoires.
+// (numérotation « anglaise » ou « hébraïque »). Sert à vérifier les références bibliques.
 
 // [livre, chapitre, verset] : versets dont le contenu révèle la numérotation suivie.
 export const PROBES = [

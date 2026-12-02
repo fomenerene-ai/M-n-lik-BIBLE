@@ -1,0 +1,102 @@
+{
+ "id": "joseph",
+ "nom": "Joseph",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 60,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que reçut Joseph de son père, provoquant la jalousie de ses frères ?",
+   "choix": [
+    "Une tunique de plusieurs couleurs",
+    "Un anneau d’or",
+    "Un troupeau",
+    "Une épée"
+   ],
+   "ref": "Genèse 37:3",
+   "explication": "Israël lui fit une tunique de plusieurs couleurs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pour combien les frères de Joseph le vendirent-ils ?",
+   "choix": [
+    "Vingt sicles d’argent",
+    "Trente sicles d’argent",
+    "Cent sicles d’or",
+    "Un plat de lentilles"
+   ],
+   "ref": "Genèse 37:28",
+   "explication": "Ils le vendirent pour vingt sicles d’argent aux Ismaélites."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quels songes de Pharaon Joseph expliqua-t-il ?",
+   "choix": [
+    "Sept vaches et sept épis",
+    "Une échelle vers le ciel",
+    "Une grande statue",
+    "Quatre bêtes"
+   ],
+   "ref": "Genèse 41:26-27",
+   "explication": "Les sept vaches et les sept épis annonçaient sept années d’abondance puis sept de famine."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Chez quel officier égyptien Joseph fut-il serviteur ?",
+   "choix": [
+    "Potiphar",
+    "Pharaon lui-même",
+    "Le chef des échansons",
+    "Ramsès"
+   ],
+   "ref": "Genèse 39:1",
+   "explication": "Potiphar, officier de Pharaon, l’acheta des Ismaélites."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel objet Joseph fit-il cacher dans le sac de Benjamin ?",
+   "choix": [
+    "Sa coupe d’argent",
+    "Un sceau royal",
+    "Une bourse d’or",
+    "Une lettre"
+   ],
+   "ref": "Genèse 44:2",
+   "explication": "Tu mettras aussi ma coupe, la coupe d’argent, à l’entrée du sac du plus jeune."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quels sont les noms des deux fils de Joseph ?",
+   "choix": [
+    "Manassé et Éphraïm",
+    "Juda et Lévi",
+    "Ruben et Benjamin",
+    "Pérets et Zérach"
+   ],
+   "ref": "Genèse 41:51-52",
+   "explication": "Il donna au premier-né le nom de Manassé, et au second celui d’Éphraïm."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Joseph pardonna à ses frères.",
+   "reponse": true,
+   "ref": "Genèse 45:4-5",
+   "explication": "Ne soyez pas affligés : c’est pour vous sauver la vie que Dieu m’a envoyé devant vous."
+  },
+  {
+   "type": "vf",
+   "niveau": 3,
+   "q": "Joseph avait trente ans quand il se présenta devant Pharaon.",
+   "reponse": true,
+   "ref": "Genèse 41:46",
+   "explication": "Joseph était âgé de trente ans lorsqu’il se présenta devant Pharaon."
+  }
+ ]
+}

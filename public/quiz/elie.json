@@ -1,0 +1,102 @@
+{
+ "id": "elie",
+ "nom": "Élie",
+ "groupe": "Prophètes",
+ "ordre": 255,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quels oiseaux nourrirent Élie près du torrent ?",
+   "choix": [
+    "Des corbeaux",
+    "Des colombes",
+    "Des aigles",
+    "Des cailles"
+   ],
+   "ref": "1 Rois 17:6",
+   "explication": "Les corbeaux lui apportaient du pain et de la viande le matin et le soir."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Sur quelle montagne Élie affronta-t-il les prophètes de Baal ?",
+   "choix": [
+    "Le mont Carmel",
+    "Le mont Sinaï",
+    "Le mont Thabor",
+    "Le mont Sion"
+   ],
+   "ref": "1 Rois 18:19-20",
+   "explication": "Achab rassembla les prophètes sur le mont Carmel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment Élie quitta-t-il la terre ?",
+   "choix": [
+    "Enlevé au ciel dans un tourbillon",
+    "Mort de vieillesse",
+    "Tué par Jézabel",
+    "Noyé dans le Jourdain"
+   ],
+   "ref": "2 Rois 2:11",
+   "explication": "Un char de feu et des chevaux de feu les séparèrent, et Élie monta au ciel dans un tourbillon."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Chez qui Élie logea-t-il pendant la famine ?",
+   "choix": [
+    "Une veuve de Sarepta",
+    "Abdias",
+    "Naboth",
+    "Le roi de Sidon"
+   ],
+   "ref": "1 Rois 17:9",
+   "explication": "Lève-toi, va à Sarepta ; j’y ai ordonné à une femme veuve de te nourrir."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Dieu se manifesta-t-il à Élie à Horeb ?",
+   "choix": [
+    "Par un murmure doux et léger",
+    "Par un tremblement de terre",
+    "Par un grand feu",
+    "Par un vent violent"
+   ],
+   "ref": "1 Rois 19:12",
+   "explication": "L’Éternel n’était pas dans le vent, ni dans le tremblement, ni dans le feu."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de temps dura la sécheresse annoncée par Élie ?",
+   "choix": [
+    "Trois ans et six mois",
+    "Sept ans",
+    "Un an",
+    "Quarante jours"
+   ],
+   "ref": "Jacques 5:17",
+   "explication": "Il ne tomba point de pluie sur la terre pendant trois ans et six mois."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Élie apparut avec Moïse lors de la transfiguration de Jésus.",
+   "reponse": true,
+   "ref": "Matthieu 17:3",
+   "explication": "Moïse et Élie leur apparurent, s’entretenant avec lui."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Élie fit tomber le feu du ciel sur un sacrifice arrosé d’eau.",
+   "reponse": true,
+   "ref": "1 Rois 18:38",
+   "explication": "Le feu de l’Éternel tomba et consuma l’holocauste, le bois, les pierres et l’eau."
+  }
+ ]
+}

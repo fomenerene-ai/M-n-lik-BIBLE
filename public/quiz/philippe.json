@@ -1,0 +1,102 @@
+{
+ "id": "philippe",
+ "nom": "Philippe l’évangéliste",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 472,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle région Philippe prêcha-t-il d’abord après la dispersion ?",
+   "choix": [
+    "La Samarie",
+    "La Galilée",
+    "L’Égypte",
+    "Rome"
+   ],
+   "ref": "Actes 8:5",
+   "explication": "Philippe descendit dans la ville de Samarie, et y prêcha le Christ."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel haut fonctionnaire Philippe baptisa-t-il sur la route ?",
+   "choix": [
+    "Un eunuque éthiopien",
+    "Un centenier romain",
+    "Un pharisien",
+    "Un roi"
+   ],
+   "ref": "Actes 8:38",
+   "explication": "Philippe et l’eunuque descendirent tous deux dans l’eau, et Philippe baptisa l’eunuque."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel livre l’eunuque lisait-il ?",
+   "choix": [
+    "Le prophète Ésaïe",
+    "Les Psaumes",
+    "La Genèse",
+    "Jérémie"
+   ],
+   "ref": "Actes 8:28",
+   "explication": "Il était assis sur son char, et lisait le prophète Ésaïe."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel magicien de Samarie crut à la prédication de Philippe ?",
+   "choix": [
+    "Simon",
+    "Élymas",
+    "Bar-Jésus",
+    "Démétrius"
+   ],
+   "ref": "Actes 8:13",
+   "explication": "Simon lui-même crut, et, après avoir été baptisé, il ne quittait plus Philippe."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de filles prophétesses avait Philippe ?",
+   "choix": [
+    "Quatre",
+    "Deux",
+    "Sept",
+    "Aucune"
+   ],
+   "ref": "Actes 21:9",
+   "explication": "Il avait quatre filles vierges qui prophétisaient."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Dans quelle ville Paul logea-t-il chez Philippe ?",
+   "choix": [
+    "Césarée",
+    "Antioche",
+    "Joppé",
+    "Damas"
+   ],
+   "ref": "Actes 21:8",
+   "explication": "Nous arrivâmes à Césarée ; nous entrâmes dans la maison de Philippe l’évangéliste."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Philippe faisait partie des sept choisis pour le service.",
+   "reponse": true,
+   "ref": "Actes 6:5",
+   "explication": "Ils élurent Étienne, et Philippe, Prochore…"
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Après le baptême de l’eunuque, l’Esprit enleva Philippe.",
+   "reponse": true,
+   "ref": "Actes 8:39",
+   "explication": "L’esprit du Seigneur enleva Philippe, et l’eunuque ne le vit plus."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "rahab",
+ "nom": "Rahab",
+ "groupe": "Exode et conquête",
+ "ordre": 85,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville habitait Rahab ?",
+   "choix": [
+    "Jéricho",
+    "Aï",
+    "Gabaon",
+    "Sodome"
+   ],
+   "ref": "Josué 2:1",
+   "explication": "Allez, examinez le pays, et en particulier Jéricho. Ils entrèrent dans la maison d’une prostituée, nommée Rahab."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui Rahab cacha-t-elle ?",
+   "choix": [
+    "Deux espions israélites",
+    "Des prophètes",
+    "Le roi de Jéricho",
+    "Ses frères"
+   ],
+   "ref": "Josué 2:4",
+   "explication": "La femme prit les deux hommes et les cacha."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Rahab cacha-t-elle les espions ?",
+   "choix": [
+    "Sous des tiges de lin sur son toit",
+    "Dans un puits",
+    "Dans une cave",
+    "Dans un coffre"
+   ],
+   "ref": "Josué 2:6",
+   "explication": "Elle les avait cachés sous des tiges de lin, qu’elle avait arrangées sur le toit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel signe Rahab devait-elle attacher à sa fenêtre ?",
+   "choix": [
+    "Un cordon de fil cramoisi",
+    "Une branche d’olivier",
+    "Un drap blanc",
+    "Une lampe allumée"
+   ],
+   "ref": "Josué 2:18",
+   "explication": "Tu attacheras ce cordon de fil cramoisi à la fenêtre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "De qui Rahab devint-elle la mère, selon Matthieu ?",
+   "choix": [
+    "Boaz",
+    "Obed",
+    "Jessé",
+    "Salmon"
+   ],
+   "ref": "Matthieu 1:5",
+   "explication": "Salmon engendra Boaz de Rahab."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel livre du Nouveau Testament cite Rahab comme exemple de foi ?",
+   "choix": [
+    "Hébreux",
+    "Romains",
+    "Apocalypse",
+    "1 Pierre"
+   ],
+   "ref": "Hébreux 11:31",
+   "explication": "C’est par la foi que Rahab la prostituée ne périt pas avec les rebelles."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Rahab et sa famille furent épargnées lors de la prise de Jéricho.",
+   "reponse": true,
+   "ref": "Josué 6:25",
+   "explication": "Josué laissa la vie à Rahab, à la maison de son père et à tous les siens."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Rahab fit descendre les espions par sa fenêtre avec une corde.",
+   "reponse": true,
+   "ref": "Josué 2:15",
+   "explication": "Sa maison était dans la muraille de la ville."
+  }
+ ]
+}

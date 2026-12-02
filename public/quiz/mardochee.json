@@ -1,0 +1,102 @@
+{
+ "id": "mardochee",
+ "nom": "Mardochée",
+ "groupe": "Exil et retour",
+ "ordre": 361,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Devant qui Mardochée refusa-t-il de se prosterner ?",
+   "choix": [
+    "Haman",
+    "Le roi Assuérus",
+    "Esther",
+    "Darius"
+   ],
+   "ref": "Esther 3:2",
+   "explication": "Mardochée ne fléchissait point le genou et ne se prosternait point."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel complot Mardochée découvrit-il ?",
+   "choix": [
+    "Un complot contre le roi",
+    "Un vol au temple",
+    "Un complot contre Esther",
+    "Une révolte en Juda"
+   ],
+   "ref": "Esther 2:21-22",
+   "explication": "Deux eunuques cherchaient à porter la main sur le roi Assuérus."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quelle tribu était Mardochée ?",
+   "choix": [
+    "Benjamin",
+    "Juda",
+    "Lévi",
+    "Dan"
+   ],
+   "ref": "Esther 2:5",
+   "explication": "Mardochée, fils de Jaïr, fils de Schimeï, fils de Kis, homme benjamite."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment le roi honora-t-il Mardochée ?",
+   "choix": [
+    "Promené sur le cheval du roi, vêtu de l’habit royal",
+    "Il le fit gouverneur de Juda",
+    "Il lui donna Esther",
+    "Il lui offrit un palais en Égypte"
+   ],
+   "ref": "Esther 6:11",
+   "explication": "Haman prit le vêtement et le cheval, et promena Mardochée à cheval."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qu’est-ce qui rappela au roi le service rendu par Mardochée ?",
+   "choix": [
+    "La lecture des chroniques pendant une nuit d’insomnie",
+    "Un songe",
+    "Esther",
+    "Un prophète"
+   ],
+   "ref": "Esther 6:1-2",
+   "explication": "Cette nuit-là, le roi ne put pas dormir ; il se fit apporter le livre des annales."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle fonction Mardochée reçut-il finalement ?",
+   "choix": [
+    "Le second après le roi",
+    "Gouverneur de Babylone",
+    "Souverain sacrificateur",
+    "Chef de l’armée"
+   ],
+   "ref": "Esther 10:3",
+   "explication": "Mardochée, le Juif, était le premier après le roi Assuérus."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Mardochée était le cousin d’Esther.",
+   "reponse": true,
+   "ref": "Esther 2:7",
+   "explication": "Esther était la fille de son oncle."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Haman voulait pendre Mardochée.",
+   "reponse": true,
+   "ref": "Esther 5:14",
+   "explication": "Qu’on prépare un bois haut de cinquante coudées, et demain matin demande au roi qu’on y pende Mardochée."
+  }
+ ]
+}

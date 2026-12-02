@@ -1,0 +1,102 @@
+{
+ "id": "silas",
+ "nom": "Silas",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 480,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Avec qui Silas voyagea-t-il en mission ?",
+   "choix": [
+    "Paul",
+    "Pierre seul",
+    "Barnabas seul",
+    "Jean-Marc"
+   ],
+   "ref": "Actes 15:40",
+   "explication": "Paul fit choix de Silas, et partit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Où Paul et Silas furent-ils emprisonnés et libérés par un tremblement de terre ?",
+   "choix": [
+    "À Philippes",
+    "À Rome",
+    "À Jérusalem",
+    "À Éphèse"
+   ],
+   "ref": "Actes 16:26",
+   "explication": "Il se fit un grand tremblement de terre ; toutes les portes s’ouvrirent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui se convertit après le tremblement de terre ?",
+   "choix": [
+    "Le geôlier et sa famille",
+    "Le magistrat",
+    "Lydie",
+    "Une servante devineresse"
+   ],
+   "ref": "Actes 16:33-34",
+   "explication": "Il fut baptisé, lui et tous les siens."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle question le geôlier posa-t-il ?",
+   "choix": [
+    "Que faut-il que je fasse pour être sauvé ?",
+    "Qui êtes-vous ?",
+    "D’où venez-vous ?",
+    "Pourquoi chantez-vous ?"
+   ],
+   "ref": "Actes 16:30",
+   "explication": "Seigneurs, que faut-il que je fasse pour être sauvé ?"
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel rôle Silas avait-il dans l’Église de Jérusalem ?",
+   "choix": [
+    "Un des hommes considérés, prophète",
+    "Ancien du sanhédrin",
+    "Trésorier",
+    "Diacre"
+   ],
+   "ref": "Actes 15:32",
+   "explication": "Jude et Silas, hommes considérés entre les frères, étant eux-mêmes prophètes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Par l’intermédiaire de qui Pierre écrivit-il sa première épître ?",
+   "choix": [
+    "Silvain",
+    "Marc",
+    "Luc",
+    "Tite"
+   ],
+   "ref": "1 Pierre 5:12",
+   "explication": "C’est par Silvain, qui est à mes yeux un frère fidèle, que je vous écris."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Silas était citoyen romain, comme Paul.",
+   "reponse": true,
+   "ref": "Actes 16:37",
+   "explication": "Après nous avoir battus de verges publiquement et sans jugement, nous qui sommes Romains…"
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Silas porta la lettre du concile à Antioche.",
+   "reponse": true,
+   "ref": "Actes 15:22",
+   "explication": "Ils choisirent Jude et Silas pour les envoyer à Antioche avec Paul et Barnabas."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "ezechias",
+ "nom": "Ézéchias",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 230,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel royaume Ézéchias était-il roi ?",
+   "choix": [
+    "Juda",
+    "Israël du Nord",
+    "Assyrie",
+    "Moab"
+   ],
+   "ref": "2 Rois 18:1",
+   "explication": "Ézéchias, fils d’Achaz, roi de Juda, régna."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel roi assyrien menaça Jérusalem sous Ézéchias ?",
+   "choix": [
+    "Sanchérib",
+    "Nebucadnetsar",
+    "Cyrus",
+    "Pharaon Néco"
+   ],
+   "ref": "2 Rois 18:13",
+   "explication": "Sanchérib, roi d’Assyrie, monta contre toutes les villes fortes de Juda."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel prophète conseillait Ézéchias ?",
+   "choix": [
+    "Ésaïe",
+    "Jérémie",
+    "Élie",
+    "Daniel"
+   ],
+   "ref": "2 Rois 19:2",
+   "explication": "Il envoya vers le prophète Ésaïe, fils d’Amots."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel objet de Moïse Ézéchias brisa-t-il ?",
+   "choix": [
+    "Le serpent d’airain",
+    "Les tables de la loi",
+    "Le bâton d’Aaron",
+    "L’arche"
+   ],
+   "ref": "2 Rois 18:4",
+   "explication": "Il mit en pièces le serpent d’airain que Moïse avait fait, car les enfants d’Israël brûlaient des parfums devant lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’années Dieu ajouta-t-il à la vie d’Ézéchias ?",
+   "choix": [
+    "Quinze ans",
+    "Dix ans",
+    "Sept ans",
+    "Quarante ans"
+   ],
+   "ref": "2 Rois 20:6",
+   "explication": "J’ajouterai à tes jours quinze années."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel signe Dieu donna-t-il à Ézéchias ?",
+   "choix": [
+    "L’ombre recula de dix degrés",
+    "Une étoile apparut",
+    "Il tomba du feu",
+    "La pluie cessa"
+   ],
+   "ref": "2 Rois 20:11",
+   "explication": "L’Éternel fit reculer l’ombre de dix degrés sur les degrés d’Achaz."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "L’ange de l’Éternel frappa le camp assyrien pendant la nuit.",
+   "reponse": true,
+   "ref": "2 Rois 19:35",
+   "explication": "Cent quatre-vingt-cinq mille hommes furent frappés dans le camp des Assyriens."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Ézéchias fit creuser un canal pour amener l’eau dans Jérusalem.",
+   "reponse": true,
+   "ref": "2 Rois 20:20",
+   "explication": "Il fit l’étang et l’aqueduc, et amena les eaux dans la ville."
+  }
+ ]
+}

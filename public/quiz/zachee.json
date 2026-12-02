@@ -1,0 +1,102 @@
+{
+ "id": "zachee",
+ "nom": "Zachée",
+ "groupe": "Évangiles",
+ "ordre": 430,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Pourquoi Zachée monta-t-il sur un arbre ?",
+   "choix": [
+    "Il était de petite taille",
+    "Pour se cacher",
+    "Pour cueillir des fruits",
+    "Pour prêcher"
+   ],
+   "ref": "Luc 19:3-4",
+   "explication": "Il ne pouvait y parvenir, à cause de la foule, car il était de petite taille."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel était le métier de Zachée ?",
+   "choix": [
+    "Chef des publicains",
+    "Pharisien",
+    "Pêcheur",
+    "Centenier"
+   ],
+   "ref": "Luc 19:2",
+   "explication": "Un homme riche, appelé Zachée, chef des publicains."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Sur quel arbre Zachée monta-t-il ?",
+   "choix": [
+    "Un sycomore",
+    "Un figuier",
+    "Un olivier",
+    "Un palmier"
+   ],
+   "ref": "Luc 19:4",
+   "explication": "Il courut en avant et monta sur un sycomore pour le voir."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Dans quelle ville vivait Zachée ?",
+   "choix": [
+    "Jéricho",
+    "Capernaüm",
+    "Jérusalem",
+    "Nazareth"
+   ],
+   "ref": "Luc 19:1",
+   "explication": "Jésus, étant entré dans Jéricho, traversait la ville."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle part de ses biens Zachée donna-t-il aux pauvres ?",
+   "choix": [
+    "La moitié",
+    "Le tiers",
+    "La dîme",
+    "Tout"
+   ],
+   "ref": "Luc 19:8",
+   "explication": "Je donne aux pauvres la moitié de mes biens."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien promit-il de rendre à ceux qu’il avait lésés ?",
+   "choix": [
+    "Le quadruple",
+    "Le double",
+    "Autant",
+    "Sept fois plus"
+   ],
+   "ref": "Luc 19:8",
+   "explication": "Si j’ai fait tort de quelque chose à quelqu’un, je lui rends le quadruple."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jésus dit : Le Fils de l’homme est venu chercher et sauver ce qui était perdu.",
+   "reponse": true,
+   "ref": "Luc 19:10",
+   "explication": "C’est la conclusion de la rencontre avec Zachée."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "La foule se réjouit que Jésus loge chez Zachée.",
+   "reponse": false,
+   "ref": "Luc 19:7",
+   "explication": "Tous murmuraient : Il est allé loger chez un homme pécheur."
+  }
+ ]
+}

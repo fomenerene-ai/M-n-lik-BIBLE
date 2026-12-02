@@ -1,0 +1,102 @@
+{
+ "id": "achab",
+ "nom": "Achab",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 200,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle femme Achab épousa-t-il ?",
+   "choix": [
+    "Jézabel",
+    "Athalie",
+    "Bath-Schéba",
+    "Mical"
+   ],
+   "ref": "1 Rois 16:31",
+   "explication": "Il prit pour femme Jézabel, fille d’Ethbaal, roi des Sidoniens."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel prophète s’opposa à Achab ?",
+   "choix": [
+    "Élie",
+    "Ésaïe",
+    "Jérémie",
+    "Nathan"
+   ],
+   "ref": "1 Rois 18:17",
+   "explication": "Est-ce toi, qui jettes le trouble en Israël ?"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel dieu Achab servit-il ?",
+   "choix": [
+    "Baal",
+    "Dagon",
+    "Moloc",
+    "Kemosch"
+   ],
+   "ref": "1 Rois 16:31-32",
+   "explication": "Il servit Baal et se prosterna devant lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle vigne Achab convoitait-il ?",
+   "choix": [
+    "Celle de Naboth",
+    "Celle de Boaz",
+    "Celle d’Élie",
+    "Celle de Jéhu"
+   ],
+   "ref": "1 Rois 21:2",
+   "explication": "Cède-moi ta vigne, dont je ferai un jardin potager."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "De quelle ville Achab était-il roi ?",
+   "choix": [
+    "Samarie",
+    "Jérusalem",
+    "Damas",
+    "Tyr"
+   ],
+   "ref": "1 Rois 16:29",
+   "explication": "Achab régna sur Israël à Samarie vingt-deux ans."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment Achab mourut-il ?",
+   "choix": [
+    "Frappé par une flèche tirée au hasard",
+    "Empoisonné",
+    "Dévoré par des chiens",
+    "De vieillesse"
+   ],
+   "ref": "1 Rois 22:34",
+   "explication": "Un homme tira de son arc au hasard, et frappa le roi d’Israël."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Achab s’humilia après l’annonce du jugement par Élie.",
+   "reponse": true,
+   "ref": "1 Rois 21:27-29",
+   "explication": "Parce qu’il s’est humilié devant moi, je ne ferai pas venir le malheur pendant sa vie."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Achab fut le plus fidèle des rois d’Israël.",
+   "reponse": false,
+   "ref": "1 Rois 16:30",
+   "explication": "Achab fit ce qui est mal plus que tous ceux qui avaient été avant lui."
+  }
+ ]
+}

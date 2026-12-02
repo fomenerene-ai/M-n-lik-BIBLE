@@ -2,9 +2,14 @@
 
 ## Accueil
 
-Un verset du jour, puis six tuiles : Recherche, Ancien Testament, Nouveau Testament, Histoires,
-Favoris, Projection. En dessous, deux accès secondaires : **Mise à jour** et **Réglages**.
-La flèche en haut à gauche, comme le bouton retour d’Android, remonte toujours d’un niveau.
+Un tableau de bord : le verset du jour (à lire, à mettre en image ou à mémoriser), puis quatre
+cartes : reprendre la lecture, plan de lecture du jour, versets à réviser, quiz. En dessous, les
+rubriques (Ancien et Nouveau Testament, Plans, Mémoriser, Quiz, Projection) et deux accès
+secondaires : **Mise à jour** et **Réglages**.
+
+La barre du bas donne accès à tout moment à l’Accueil, à la Bible (qui rouvre le dernier chapitre
+lu), à la Recherche, au Quiz et aux Favoris. La flèche en haut à gauche, comme le bouton retour
+d’Android, remonte toujours d’un niveau.
 
 ## Mise à jour
 
@@ -33,7 +38,7 @@ Pendant la lecture :
 
 ## Lecture vocale
 
-Toucher le haut-parleur dans la lecture, ou **Écouter le récit** dans une histoire. Une barre
+Toucher le haut-parleur dans la lecture. Une barre
 apparaît en bas : lecture ou pause, position, vitesse (− et +), arrêt. Le verset lu est mis en
 valeur et l’écran suit la lecture ; à la fin d’un chapitre, la lecture continue sur le suivant.
 L’écran reste allumé pendant l’écoute ; quitter l’écran arrête la lecture.
@@ -83,10 +88,36 @@ En plein écran :
 
 L’écran reste allumé pendant la projection.
 
-## Histoires
+## Quiz
 
-Liste alphabétique ou chronologique. Chaque fiche : récit, encadré de contexte historique
-(hors texte biblique), chronologie, références. Toute référence soulignée ouvre le passage.
+92 personnages, de l’Ancien au Nouveau Testament, 8 questions chacun : questions à quatre choix
+et vrai ou faux. Deux façons de jouer :
+
+- **Par personnage** : toutes ses questions, dans un ordre différent à chaque partie ;
+- **Quiz mélangé** : 10 questions tirées parmi tous les personnages, niveau facile, moyen ou difficile.
+
+Après chaque réponse, la bonne réponse est signalée, avec une explication et la référence :
+**Lire** affiche le passage sans quitter la partie. Le score s’affiche à la fin, avec les questions
+à revoir. Il n’est pas enregistré.
+
+## Plans de lecture
+
+Quatre parcours : la Bible en un an, le Nouveau Testament en 90 jours, les Évangiles en 30 jours,
+Psaumes et Proverbes en un mois. **Commencer aujourd’hui**, puis chaque jour : lire, et
+**Marquer comme lu**. Chaque jour peut aussi être coché ou décoché dans la liste. En cas de retard,
+le plan reprend simplement là où vous en êtes.
+
+## Mémoriser
+
+Touchez un verset pendant la lecture puis **Mémoriser** (ou depuis le verset du jour). Chaque jour,
+**Commencer la révision** : récitez le verset à l’aide des initiales, affichez-le, puis indiquez
+**Je le savais** ou **À revoir**. Un verset su revient de plus en plus espacé (1, 2, 4, 8, 16 puis
+32 jours) ; un verset oublié revient le lendemain.
+
+## Verset en image
+
+Touchez un verset puis **Image** (ou **Image** sur le verset du jour). Choisissez le style
+Parchemin ou Nuit, puis **Partager** (WhatsApp, messages…) ou **Enregistrer** l’image.
 
 ## Réglages
 

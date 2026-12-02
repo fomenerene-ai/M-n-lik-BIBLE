@@ -1,0 +1,102 @@
+{
+ "id": "ruth",
+ "nom": "Ruth",
+ "groupe": "Juges",
+ "ordre": 131,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel peuple était Ruth ?",
+   "choix": [
+    "Moabite",
+    "Israélite",
+    "Égyptienne",
+    "Philistine"
+   ],
+   "ref": "Ruth 1:22",
+   "explication": "Ruth la Moabite, sa belle-fille."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui Ruth épousa-t-elle en Israël ?",
+   "choix": [
+    "Boaz",
+    "Obed",
+    "Élimélec",
+    "David"
+   ],
+   "ref": "Ruth 4:13",
+   "explication": "Boaz prit Ruth, qui devint sa femme."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que faisait Ruth dans les champs de Boaz ?",
+   "choix": [
+    "Elle glanait des épis",
+    "Elle gardait les moutons",
+    "Elle vendangeait",
+    "Elle puisait de l’eau"
+   ],
+   "ref": "Ruth 2:3",
+   "explication": "Elle alla glaner dans un champ derrière les moissonneurs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel roi célèbre descend de Ruth ?",
+   "choix": [
+    "David",
+    "Saül",
+    "Salomon",
+    "Josias"
+   ],
+   "ref": "Ruth 4:17",
+   "explication": "Obed fut le père d’Isaï, père de David."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pendant quelle moisson Ruth arriva-t-elle à Bethléhem ?",
+   "choix": [
+    "La moisson des orges",
+    "La moisson du blé",
+    "Les vendanges",
+    "La récolte des olives"
+   ],
+   "ref": "Ruth 1:22",
+   "explication": "Elles arrivèrent à Bethléhem au commencement de la moisson des orges."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qu’est-ce qui scella le rachat devant les anciens ?",
+   "choix": [
+    "Un homme ôta son soulier",
+    "Un sacrifice",
+    "Un anneau",
+    "Une lettre écrite"
+   ],
+   "ref": "Ruth 4:7-8",
+   "explication": "Autrefois, pour valider une affaire, l’un ôtait son soulier et le donnait à l’autre."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Ruth dit à Naomi : Ton peuple sera mon peuple, et ton Dieu sera mon Dieu.",
+   "reponse": true,
+   "ref": "Ruth 1:16",
+   "explication": "C’est l’engagement célèbre de Ruth."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Orpa, l’autre belle-fille, resta aussi avec Naomi.",
+   "reponse": false,
+   "ref": "Ruth 1:14",
+   "explication": "Orpa baisa sa belle-mère et retourna vers son peuple."
+  }
+ ]
+}

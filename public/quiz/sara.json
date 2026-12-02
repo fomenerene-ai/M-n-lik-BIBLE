@@ -1,0 +1,102 @@
+{
+ "id": "sara",
+ "nom": "Sara",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 31,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Comment Sara réagit-elle en entendant qu’elle aurait un fils ?",
+   "choix": [
+    "Elle rit en elle-même",
+    "Elle pleura",
+    "Elle chanta",
+    "Elle s’enfuit"
+   ],
+   "ref": "Genèse 18:12",
+   "explication": "Sara rit en elle-même, car elle était âgée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel était le premier nom de Sara ?",
+   "choix": [
+    "Saraï",
+    "Rébecca",
+    "Milca",
+    "Agar"
+   ],
+   "ref": "Genèse 17:15",
+   "explication": "Tu ne l’appelleras plus Saraï ; mais son nom sera Sara."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle servante Sara donna-t-elle à Abram pour avoir un enfant ?",
+   "choix": [
+    "Agar",
+    "Bilha",
+    "Zilpa",
+    "Débora"
+   ],
+   "ref": "Genèse 16:3",
+   "explication": "Saraï prit Agar, l’Égyptienne, sa servante, et la donna pour femme à Abram."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que signifie le nom d’Isaac, en lien avec la réaction de Sara ?",
+   "choix": [
+    "Il rit",
+    "Dieu entend",
+    "Dieu donne",
+    "Fils de ma droite"
+   ],
+   "ref": "Genèse 21:6",
+   "explication": "Sara dit : Dieu m’a fait un sujet de rire."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "À quel âge Sara mourut-elle ?",
+   "choix": [
+    "Cent vingt-sept ans",
+    "Quatre-vingt-dix ans",
+    "Cent ans",
+    "Cent soixante-quinze ans"
+   ],
+   "ref": "Genèse 23:1",
+   "explication": "La vie de Sara fut de cent vingt-sept ans."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Devant quel roi Abram fit-il passer Sara pour sa sœur la première fois ?",
+   "choix": [
+    "Pharaon",
+    "Abimélec",
+    "Melchisédek",
+    "Nimrod"
+   ],
+   "ref": "Genèse 12:15",
+   "explication": "Pendant la famine, en Égypte, la femme fut emmenée dans la maison de Pharaon."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Sara était stérile avant la naissance d’Isaac.",
+   "reponse": true,
+   "ref": "Genèse 11:30",
+   "explication": "Saraï était stérile : elle n’avait point d’enfants."
+  },
+  {
+   "type": "vf",
+   "niveau": 3,
+   "q": "Sara mourut à Béer-Schéba.",
+   "reponse": false,
+   "ref": "Genèse 23:2",
+   "explication": "Elle mourut à Kirjath-Arba, qui est Hébron, au pays de Canaan."
+  }
+ ]
+}

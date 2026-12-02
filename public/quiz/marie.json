@@ -1,0 +1,102 @@
+{
+ "id": "marie",
+ "nom": "Marie",
+ "groupe": "Évangiles",
+ "ordre": 401,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quelle ville Marie habitait-elle à l’annonce de l’ange ?",
+   "choix": [
+    "Nazareth",
+    "Bethléhem",
+    "Jérusalem",
+    "Capernaüm"
+   ],
+   "ref": "Luc 1:26-27",
+   "explication": "L’ange Gabriel fut envoyé dans une ville de Galilée, appelée Nazareth."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que répondit Marie à l’ange ?",
+   "choix": [
+    "Je suis la servante du Seigneur",
+    "Comment est-ce possible ? Je refuse",
+    "Laisse-moi réfléchir",
+    "Je dois demander à Joseph"
+   ],
+   "ref": "Luc 1:38",
+   "explication": "Qu’il me soit fait selon ta parole."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Où Marie déposa-t-elle Jésus à sa naissance ?",
+   "choix": [
+    "Dans une crèche",
+    "Dans un berceau d’or",
+    "Dans le temple",
+    "Sur un lit"
+   ],
+   "ref": "Luc 2:7",
+   "explication": "Elle le coucha dans une crèche, parce qu’il n’y avait pas de place pour eux dans l’hôtellerie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Lors de quelles noces Marie intervint-elle ?",
+   "choix": [
+    "Les noces de Cana",
+    "Les noces de Jérusalem",
+    "Les noces de Naïn",
+    "Les noces de Béthanie"
+   ],
+   "ref": "Jean 2:1-5",
+   "explication": "Faites ce qu’il vous dira."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment s’appelle le cantique de Marie ?",
+   "choix": [
+    "Mon âme exalte le Seigneur",
+    "Maintenant, Seigneur, tu laisses ton serviteur",
+    "Béni soit le Seigneur",
+    "Gloire à Dieu"
+   ],
+   "ref": "Luc 1:46-47",
+   "explication": "Mon âme exalte le Seigneur, et mon esprit se réjouit en Dieu, mon Sauveur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "À qui Jésus confia-t-il Marie depuis la croix ?",
+   "choix": [
+    "Au disciple qu’il aimait",
+    "À Pierre",
+    "À Jacques",
+    "À Marie de Magdala"
+   ],
+   "ref": "Jean 19:26-27",
+   "explication": "Voilà ta mère. Dès ce moment, le disciple la prit chez lui."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Marie gardait toutes ces choses et les repassait dans son cœur.",
+   "reponse": true,
+   "ref": "Luc 2:19",
+   "explication": "Marie méditait les événements de la naissance."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Marie était présente dans la chambre haute après l’ascension.",
+   "reponse": true,
+   "ref": "Actes 1:14",
+   "explication": "Avec Marie, mère de Jésus, et avec les frères de Jésus."
+  }
+ ]
+}

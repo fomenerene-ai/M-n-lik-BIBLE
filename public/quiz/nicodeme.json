@@ -1,0 +1,102 @@
+{
+ "id": "nicodeme",
+ "nom": "Nicodème",
+ "groupe": "Évangiles",
+ "ordre": 420,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "À quel moment Nicodème vint-il voir Jésus ?",
+   "choix": [
+    "La nuit",
+    "Au lever du soleil",
+    "À midi",
+    "Pendant la Pâque, au temple"
+   ],
+   "ref": "Jean 3:2",
+   "explication": "Il vint, lui, auprès de Jésus, de nuit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "À quel groupe appartenait Nicodème ?",
+   "choix": [
+    "Les pharisiens",
+    "Les sadducéens",
+    "Les zélotes",
+    "Les esséniens"
+   ],
+   "ref": "Jean 3:1",
+   "explication": "Il y avait un homme d’entre les pharisiens, nommé Nicodème, un chef des Juifs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que dit Jésus à Nicodème ?",
+   "choix": [
+    "Il faut que vous naissiez de nouveau",
+    "Vends tout ce que tu as",
+    "Suis-moi",
+    "Va te montrer au sacrificateur"
+   ],
+   "ref": "Jean 3:7",
+   "explication": "Ne t’étonne pas que je t’aie dit : Il faut que vous naissiez de nouveau."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel verset célèbre fait partie de l’entretien avec Nicodème ?",
+   "choix": [
+    "Car Dieu a tant aimé le monde…",
+    "Je suis le bon berger",
+    "Venez à moi, vous tous qui êtes fatigués",
+    "Le Seigneur est mon berger"
+   ],
+   "ref": "Jean 3:16",
+   "explication": "Afin que quiconque croit en lui ne périsse point, mais qu’il ait la vie éternelle."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qu’apporta Nicodème pour l’ensevelissement de Jésus ?",
+   "choix": [
+    "Un mélange de myrrhe et d’aloès",
+    "Un linceul",
+    "De l’huile",
+    "Des fleurs"
+   ],
+   "ref": "Jean 19:39",
+   "explication": "Nicodème vint aussi, apportant un mélange d’environ cent livres de myrrhe et d’aloès."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Avec qui Nicodème ensevelit-il Jésus ?",
+   "choix": [
+    "Joseph d’Arimathée",
+    "Pierre",
+    "Jean",
+    "Lazare"
+   ],
+   "ref": "Jean 19:38-40",
+   "explication": "Ils prirent le corps de Jésus et l’enveloppèrent de bandes, avec les aromates."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Nicodème défendit Jésus devant les autres pharisiens.",
+   "reponse": true,
+   "ref": "Jean 7:50-51",
+   "explication": "Notre loi condamne-t-elle un homme avant qu’on l’entende ?"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Nicodème était un chef des Juifs.",
+   "reponse": true,
+   "ref": "Jean 3:1",
+   "explication": "Un chef des Juifs."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "paul",
+ "nom": "Paul",
+ "groupe": "Apôtres et compagnons de Paul",
+ "ordre": 475,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Sur quelle route Saul rencontra-t-il Jésus ?",
+   "choix": [
+    "La route de Damas",
+    "La route d’Emmaüs",
+    "La route de Jéricho",
+    "La route de Gaza"
+   ],
+   "ref": "Actes 9:3",
+   "explication": "Comme il était en chemin et approchait de Damas, une lumière venant du ciel resplendit autour de lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel était le métier manuel de Paul ?",
+   "choix": [
+    "Faiseur de tentes",
+    "Charpentier",
+    "Pêcheur",
+    "Potier"
+   ],
+   "ref": "Actes 18:3",
+   "explication": "Ils étaient faiseurs de tentes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel disciple de Damas imposa les mains à Saul ?",
+   "choix": [
+    "Ananias",
+    "Barnabas",
+    "Pierre",
+    "Étienne"
+   ],
+   "ref": "Actes 9:17",
+   "explication": "Ananias sortit ; et, après être entré dans la maison, il imposa les mains à Saul."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quelle ville Paul était-il originaire ?",
+   "choix": [
+    "Tarse",
+    "Jérusalem",
+    "Antioche",
+    "Corinthe"
+   ],
+   "ref": "Actes 22:3",
+   "explication": "Je suis Juif, né à Tarse en Cilicie."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Sur quelle île Paul fit-il naufrage ?",
+   "choix": [
+    "Malte",
+    "Chypre",
+    "Crète",
+    "Patmos"
+   ],
+   "ref": "Actes 28:1",
+   "explication": "Nous reconnûmes que l’île s’appelait Malte."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel maître enseigna Paul dans sa jeunesse ?",
+   "choix": [
+    "Gamaliel",
+    "Nicodème",
+    "Caïphe",
+    "Hillel"
+   ],
+   "ref": "Actes 22:3",
+   "explication": "J’ai été élevé dans cette ville-ci, et instruit aux pieds de Gamaliel."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Paul resta aveugle trois jours après sa rencontre avec Jésus.",
+   "reponse": true,
+   "ref": "Actes 9:9",
+   "explication": "Il resta trois jours sans voir, et il ne mangea ni ne but."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Paul et Silas chantaient en prison à Philippes.",
+   "reponse": true,
+   "ref": "Actes 16:25",
+   "explication": "Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu."
+  }
+ ]
+}

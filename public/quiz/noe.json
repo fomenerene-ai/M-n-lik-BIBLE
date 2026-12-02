@@ -1,0 +1,102 @@
+{
+ "id": "noe",
+ "nom": "Noé",
+ "groupe": "Les origines",
+ "ordre": 20,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que Dieu demanda-t-il à Noé de construire ?",
+   "choix": [
+    "Une arche",
+    "Une tour",
+    "Un autel de pierre",
+    "Une ville"
+   ],
+   "ref": "Genèse 6:14",
+   "explication": "Fais-toi une arche de bois de gopher."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel signe Dieu donna-t-il après le déluge ?",
+   "choix": [
+    "L’arc-en-ciel",
+    "Une étoile",
+    "Une colombe",
+    "Un buisson ardent"
+   ],
+   "ref": "Genèse 9:13",
+   "explication": "J’ai placé mon arc dans la nue, et il servira de signe d’alliance."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Combien de fils avait Noé ?",
+   "choix": [
+    "Trois",
+    "Deux",
+    "Sept",
+    "Douze"
+   ],
+   "ref": "Genèse 6:10",
+   "explication": "Noé engendra trois fils : Sem, Cham et Japhet."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel oiseau revint avec une feuille d’olivier ?",
+   "choix": [
+    "La colombe",
+    "Le corbeau",
+    "L’aigle",
+    "Le passereau"
+   ],
+   "ref": "Genèse 8:11",
+   "explication": "La colombe revint vers lui sur le soir, une feuille d’olivier arrachée dans son bec."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Sur quelles montagnes l’arche s’arrêta-t-elle ?",
+   "choix": [
+    "Les montagnes d’Ararat",
+    "Le mont Sinaï",
+    "Le mont Carmel",
+    "Le mont des Oliviers"
+   ],
+   "ref": "Genèse 8:4",
+   "explication": "Le septième mois, le dix-septième jour, l’arche s’arrêta sur les montagnes d’Ararat."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pendant combien de jours la pluie tomba-t-elle sur la terre ?",
+   "choix": [
+    "Quarante jours et quarante nuits",
+    "Sept jours",
+    "Cent cinquante jours",
+    "Un an"
+   ],
+   "ref": "Genèse 7:12",
+   "explication": "La pluie tomba sur la terre quarante jours et quarante nuits."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Noé trouva grâce aux yeux de l’Éternel.",
+   "reponse": true,
+   "ref": "Genèse 6:8",
+   "explication": "Au milieu d’une humanité corrompue, Noé trouva grâce devant Dieu."
+  },
+  {
+   "type": "vf",
+   "niveau": 3,
+   "q": "Après le déluge, Noé planta une vigne.",
+   "reponse": true,
+   "ref": "Genèse 9:20",
+   "explication": "Noé commença à cultiver la terre et planta de la vigne."
+  }
+ ]
+}

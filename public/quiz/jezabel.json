@@ -1,0 +1,102 @@
+{
+ "id": "jezabel",
+ "nom": "Jézabel",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 201,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De qui Jézabel était-elle la femme ?",
+   "choix": [
+    "Achab",
+    "Jéroboam",
+    "David",
+    "Jéhu"
+   ],
+   "ref": "1 Rois 16:31",
+   "explication": "Achab prit pour femme Jézabel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel prophète Jézabel voulut-elle tuer ?",
+   "choix": [
+    "Élie",
+    "Élisée",
+    "Samuel",
+    "Jonas"
+   ],
+   "ref": "1 Rois 19:2",
+   "explication": "Que les dieux me traitent dans toute leur rigueur, si demain je ne fais de ta vie ce que tu as fait de la leur !"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Jézabel obtint-elle la vigne de Naboth ?",
+   "choix": [
+    "Par de faux témoins et une lapidation",
+    "En l’achetant",
+    "Par la guerre",
+    "En la volant la nuit"
+   ],
+   "ref": "1 Rois 21:10-13",
+   "explication": "Deux méchants hommes témoignèrent contre Naboth, et on le lapida."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "D’où venait Jézabel ?",
+   "choix": [
+    "De Sidon",
+    "De Moab",
+    "D’Égypte",
+    "De Babylone"
+   ],
+   "ref": "1 Rois 16:31",
+   "explication": "Fille d’Ethbaal, roi des Sidoniens."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui fit jeter Jézabel par la fenêtre ?",
+   "choix": [
+    "Jéhu",
+    "Élisée",
+    "Achab",
+    "Joram"
+   ],
+   "ref": "2 Rois 9:33",
+   "explication": "Jéhu dit : Jetez-la en bas ! Ils la jetèrent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de prophètes de Baal mangeaient à la table de Jézabel ?",
+   "choix": [
+    "Quatre cent cinquante",
+    "Cent",
+    "Sept mille",
+    "Soixante-dix"
+   ],
+   "ref": "1 Rois 18:19",
+   "explication": "Les quatre cent cinquante prophètes de Baal, qui mangent à la table de Jézabel."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jézabel faisait tuer les prophètes de l’Éternel.",
+   "reponse": true,
+   "ref": "1 Rois 18:4",
+   "explication": "Lorsque Jézabel extermina les prophètes de l’Éternel, Abdias en cacha cent."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jézabel se fardait les yeux avant l’arrivée de Jéhu.",
+   "reponse": true,
+   "ref": "2 Rois 9:30",
+   "explication": "Elle mit du fard à ses yeux, se para la tête et regarda par la fenêtre."
+  }
+ ]
+}

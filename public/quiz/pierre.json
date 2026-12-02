@@ -1,0 +1,102 @@
+{
+ "id": "pierre",
+ "nom": "Pierre",
+ "groupe": "Évangiles",
+ "ordre": 410,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel métier exerçait Pierre ?",
+   "choix": [
+    "Pêcheur",
+    "Charpentier",
+    "Collecteur d’impôts",
+    "Médecin"
+   ],
+   "ref": "Matthieu 4:18",
+   "explication": "Simon, appelé Pierre, et André, son frère, qui jetaient un filet dans la mer, car ils étaient pêcheurs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Combien de fois Pierre renia-t-il Jésus ?",
+   "choix": [
+    "Trois fois",
+    "Une fois",
+    "Deux fois",
+    "Sept fois"
+   ],
+   "ref": "Matthieu 26:75",
+   "explication": "Avant que le coq chante, tu me renieras trois fois."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Sur quoi Pierre marcha-t-il un instant ?",
+   "choix": [
+    "Sur les eaux",
+    "Sur le feu",
+    "Sur un nuage",
+    "Sur des serpents"
+   ],
+   "ref": "Matthieu 14:29",
+   "explication": "Pierre sortit de la barque et marcha sur les eaux, pour aller vers Jésus."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle confession Pierre fit-il ?",
+   "choix": [
+    "Tu es le Christ, le Fils du Dieu vivant",
+    "Tu es Élie",
+    "Tu es un prophète",
+    "Tu es le roi d’Israël"
+   ],
+   "ref": "Matthieu 16:16",
+   "explication": "Simon Pierre répondit : Tu es le Christ, le Fils du Dieu vivant."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de personnes se convertirent après le discours de Pierre à la Pentecôte ?",
+   "choix": [
+    "Environ trois mille",
+    "Cent vingt",
+    "Cinq mille",
+    "Soixante-dix"
+   ],
+   "ref": "Actes 2:41",
+   "explication": "En ce jour-là, furent ajoutées environ trois mille âmes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Chez quel centenier Pierre fut-il envoyé ?",
+   "choix": [
+    "Corneille",
+    "Jaïrus",
+    "Julius",
+    "Lysias"
+   ],
+   "ref": "Actes 10:24-25",
+   "explication": "Corneille les attendait et avait invité ses parents et ses amis intimes."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jésus demanda trois fois à Pierre : M’aimes-tu ?",
+   "reponse": true,
+   "ref": "Jean 21:17",
+   "explication": "Il lui dit pour la troisième fois : Simon, fils de Jonas, m’aimes-tu ?"
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Pierre coupa l’oreille du serviteur du souverain sacrificateur.",
+   "reponse": true,
+   "ref": "Jean 18:10",
+   "explication": "Le serviteur s’appelait Malchus."
+  }
+ ]
+}

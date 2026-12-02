@@ -1,0 +1,102 @@
+{
+ "id": "cyrus",
+ "nom": "Cyrus",
+ "groupe": "Exil et retour",
+ "ordre": 340,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel empire Cyrus était-il roi ?",
+   "choix": [
+    "La Perse",
+    "Babylone",
+    "La Grèce",
+    "L’Égypte"
+   ],
+   "ref": "Esdras 1:1",
+   "explication": "La première année de Cyrus, roi de Perse."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que permit Cyrus aux Juifs exilés ?",
+   "choix": [
+    "De rentrer et rebâtir le temple",
+    "De s’installer en Égypte",
+    "D’avoir leur propre roi",
+    "De ne plus payer d’impôts"
+   ],
+   "ref": "Esdras 1:3",
+   "explication": "Qu’il monte à Jérusalem en Juda et bâtisse la maison de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel prophète nomme Cyrus longtemps à l’avance ?",
+   "choix": [
+    "Ésaïe",
+    "Jérémie",
+    "Ézéchiel",
+    "Amos"
+   ],
+   "ref": "Ésaïe 45:1",
+   "explication": "Ainsi parle l’Éternel à son oint, à Cyrus."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que rendit Cyrus aux Juifs ?",
+   "choix": [
+    "Les ustensiles du temple",
+    "L’arche de l’alliance",
+    "La couronne de David",
+    "Les tables de la loi"
+   ],
+   "ref": "Esdras 1:7",
+   "explication": "Le roi Cyrus rendit les ustensiles de la maison de l’Éternel que Nebucadnetsar avait emportés."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment Ésaïe appelle-t-il Cyrus de la part de Dieu ?",
+   "choix": [
+    "Mon berger",
+    "Mon fils",
+    "Mon prophète",
+    "Mon serviteur Jacob"
+   ],
+   "ref": "Ésaïe 44:28",
+   "explication": "Je dis de Cyrus : Il est mon berger, et il accomplira toute ma volonté."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui conduisit le premier retour sous Cyrus ?",
+   "choix": [
+    "Scheschbatsar et Zorobabel",
+    "Esdras",
+    "Néhémie",
+    "Mardochée"
+   ],
+   "ref": "Esdras 1:11",
+   "explication": "Scheschbatsar emporta tous ces objets de Babylone à Jérusalem."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "L’édit de Cyrus accomplissait la parole de Jérémie.",
+   "reponse": true,
+   "ref": "Esdras 1:1",
+   "explication": "Afin que s’accomplît la parole de l’Éternel prononcée par la bouche de Jérémie."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Cyrus était un roi israélite.",
+   "reponse": false,
+   "ref": "Esdras 1:1",
+   "explication": "Cyrus était roi de Perse, un étranger choisi par Dieu."
+  }
+ ]
+}

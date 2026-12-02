@@ -1,0 +1,102 @@
+{
+ "id": "saul",
+ "nom": "Saül",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 170,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Saül fut le premier roi de quel peuple ?",
+   "choix": [
+    "Israël",
+    "Juda seul",
+    "Moab",
+    "Édom"
+   ],
+   "ref": "1 Samuel 10:24",
+   "explication": "Vive le roi ! s’écria tout le peuple."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quelle tribu était Saül ?",
+   "choix": [
+    "Benjamin",
+    "Juda",
+    "Lévi",
+    "Éphraïm"
+   ],
+   "ref": "1 Samuel 9:21",
+   "explication": "Ne suis-je pas Benjamite, de l’une des plus petites tribus d’Israël ?"
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que cherchait Saül quand il rencontra Samuel ?",
+   "choix": [
+    "Les ânesses de son père",
+    "Un trésor",
+    "Un prophète pour sa fille",
+    "Ses moutons égarés"
+   ],
+   "ref": "1 Samuel 9:3",
+   "explication": "Les ânesses de Kis, père de Saül, s’égarèrent."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle femme Saül consulta-t-il avant sa dernière bataille ?",
+   "choix": [
+    "La femme d’En-Dor",
+    "Abigaïl",
+    "Mical",
+    "Jézabel"
+   ],
+   "ref": "1 Samuel 28:7",
+   "explication": "Il y a à En-Dor une femme qui évoque les morts."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Sur quelle montagne Saül mourut-il ?",
+   "choix": [
+    "Guilboa",
+    "Carmel",
+    "Thabor",
+    "Nebo"
+   ],
+   "ref": "1 Samuel 31:1-4",
+   "explication": "Les hommes d’Israël tombèrent morts sur la montagne de Guilboa ; Saül se jeta sur son épée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qu’est-ce qui apaisait Saül tourmenté par un mauvais esprit ?",
+   "choix": [
+    "David jouant de la harpe",
+    "La prière de Samuel",
+    "Le vin",
+    "Le sommeil"
+   ],
+   "ref": "1 Samuel 16:23",
+   "explication": "David prenait la harpe et jouait ; Saül respirait plus à l’aise."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Saül était plus grand que tout le peuple d’une tête.",
+   "reponse": true,
+   "ref": "1 Samuel 9:2",
+   "explication": "Il les dépassait tous de la tête."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Saül épargna Agag, roi d’Amalek, contre l’ordre de Dieu.",
+   "reponse": true,
+   "ref": "1 Samuel 15:9",
+   "explication": "Saül et le peuple épargnèrent Agag et les meilleures brebis."
+  }
+ ]
+}

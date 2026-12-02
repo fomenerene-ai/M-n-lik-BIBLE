@@ -1,0 +1,102 @@
+{
+ "id": "abraham",
+ "nom": "Abraham",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 30,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quelle ville Abram partit-il avec son père Térach ?",
+   "choix": [
+    "Ur des Chaldéens",
+    "Babylone",
+    "Ninive",
+    "Jérusalem"
+   ],
+   "ref": "Genèse 11:31",
+   "explication": "Térach prit Abram et sortit d’Ur des Chaldéens pour aller au pays de Canaan."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel nom Dieu donna-t-il à Abram ?",
+   "choix": [
+    "Abraham",
+    "Israël",
+    "Isaac",
+    "Josué"
+   ],
+   "ref": "Genèse 17:5",
+   "explication": "On ne t’appellera plus Abram, mais ton nom sera Abraham, car je te rends père d’une multitude de nations."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel fils Dieu demanda-t-il à Abraham d’offrir en holocauste ?",
+   "choix": [
+    "Isaac",
+    "Ismaël",
+    "Jacob",
+    "Lot"
+   ],
+   "ref": "Genèse 22:2",
+   "explication": "Prends ton fils, ton unique, celui que tu aimes, Isaac."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel âge avait Abraham à la naissance d’Isaac ?",
+   "choix": [
+    "Cent ans",
+    "Soixante-quinze ans",
+    "Quatre-vingt-dix ans",
+    "Cent vingt ans"
+   ],
+   "ref": "Genèse 21:5",
+   "explication": "Abraham était âgé de cent ans à la naissance d’Isaac, son fils."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qu’est-ce qu’Abraham offrit à la place de son fils ?",
+   "choix": [
+    "Un bélier",
+    "Un agneau",
+    "Une colombe",
+    "Un veau"
+   ],
+   "ref": "Genèse 22:13",
+   "explication": "Abraham vit un bélier retenu dans un buisson par les cornes et l’offrit en holocauste."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Abraham enterra-t-il Sara ?",
+   "choix": [
+    "Dans la caverne de Macpéla",
+    "À Béthel",
+    "À Béer-Schéba",
+    "Près du chêne de Moré"
+   ],
+   "ref": "Genèse 23:19",
+   "explication": "Abraham enterra Sara dans la caverne du champ de Macpéla, vis-à-vis de Mamré."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Abraham crut à l’Éternel, qui le lui imputa à justice.",
+   "reponse": true,
+   "ref": "Genèse 15:6",
+   "explication": "Ce verset est repris par Paul pour parler de la justice par la foi."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Abraham intercéda pour Sodome auprès de l’Éternel.",
+   "reponse": true,
+   "ref": "Genèse 18:23-32",
+   "explication": "Il demanda si Dieu ferait périr le juste avec le méchant, jusqu’à dix justes."
+  }
+ ]
+}

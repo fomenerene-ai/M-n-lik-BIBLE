@@ -16,10 +16,6 @@ export const ICONS = {
   nt: svg(
     '<path d="M24 16c-5-3-11-4-18-3v26c7-1 13 0 18 3 5-3 11-4 18-3V13c-7-1-13 0-18 3z"/><path d="M24 16v26"/><path d="M24 2v10M20 6h8"/>',
   ),
-  // Personnage avec bâton de berger
-  stories: svg(
-    '<circle cx="20" cy="10" r="5"/><path d="M12 44l3-16-4-6 5-6h8l5 6-3 6 2 16"/><path d="M36 44V14a5 5 0 0 0-10 0"/>',
-  ),
   // Ruban marque-page et étoile
   favorites: svg(
     '<path d="M12 4h24v40l-12-9-12 9z"/><path d="M24 12l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.2-4.1 5.8-.8z"/>',
@@ -28,6 +24,22 @@ export const ICONS = {
   projection: svg(
     '<rect x="4" y="6" width="40" height="26" rx="2"/><path d="M16 42h16M24 32v10"/><path d="M12 14h24M12 20h18M12 26h12"/>',
   ),
+  // Bulle avec point d'interrogation (quiz)
+  quiz: svg(
+    '<path d="M8 8h32a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-10 8v-8H8a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z"/><path d="M19 17a5 5 0 1 1 7 4.6c-1.2.5-2 1.4-2 2.7V25"/><path d="M24 29.5v.5"/>',
+  ),
+  // Calendrier coché (plans de lecture)
+  plan: svg('<rect x="6" y="9" width="36" height="33" rx="3"/><path d="M6 18h36M15 5v8M33 5v8"/><path d="M16 30l5 5 11-11"/>'),
+  // Cerveau stylisé : deux lobes et sillons (mémorisation)
+  memo: svg(
+    '<path d="M24 8c-3-3-9-2-10 3-5 0-8 5-6 9-3 3-2 9 3 10 0 5 6 8 10 5 1 2 2 3 3 3V8z"/><path d="M24 8c3-3 9-2 10 3 5 0 8 5 6 9 3 3 2 9-3 10 0 5-6 8-10 5-1 2-2 3-3 3"/><path d="M16 18c2 0 4 1 4 4M32 18c-2 0-4 1-4 4M17 30c2-1 4 0 5 2M31 30c-2-1-4 0-5 2"/>',
+  ),
+  // Image encadrée (verset en image)
+  image: svg('<rect x="5" y="8" width="38" height="32" rx="3"/><circle cx="17" cy="19" r="4"/><path d="M5 34l11-10 9 8 6-5 12 10"/>'),
+  share: svg('<circle cx="36" cy="10" r="5"/><circle cx="12" cy="24" r="5"/><circle cx="36" cy="38" r="5"/><path d="M16.5 21.5l15-9M16.5 26.5l15 9"/>'),
+  home: svg('<path d="M6 22L24 7l18 15"/><path d="M11 18v23h10V30h6v11h10V18"/>'),
+  book: svg('<path d="M24 12c-5-3-11-4-18-3v29c7-1 13 0 18 3 5-3 11-4 18-3V9c-7-1-13 0-18 3z"/><path d="M24 12v29"/>'),
+  check: svg('<path d="M10 25l9 9 19-20"/>'),
   // Engrenage simple
   settings: svg(
     '<circle cx="24" cy="24" r="6"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.9 9.9l4.2 4.2M33.9 33.9l4.2 4.2M9.9 38.1l4.2-4.2M33.9 14.1l4.2-4.2"/><circle cx="24" cy="24" r="13"/>',

@@ -1,0 +1,102 @@
+{
+ "id": "salomon",
+ "nom": "Salomon",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 180,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que demanda Salomon à Dieu ?",
+   "choix": [
+    "La sagesse",
+    "La richesse",
+    "Une longue vie",
+    "La mort de ses ennemis"
+   ],
+   "ref": "1 Rois 3:9",
+   "explication": "Accorde à ton serviteur un cœur intelligent pour juger ton peuple."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel bâtiment Salomon construisit-il à Jérusalem ?",
+   "choix": [
+    "Le temple de l’Éternel",
+    "La tour de Babel",
+    "L’arche",
+    "Le tabernacle"
+   ],
+   "ref": "1 Rois 6:1",
+   "explication": "Salomon bâtit la maison de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Salomon trouva-t-il la vraie mère de l’enfant ?",
+   "choix": [
+    "Il proposa de couper l’enfant en deux",
+    "Il interrogea des témoins",
+    "Il tira au sort",
+    "Il consulta un prophète"
+   ],
+   "ref": "1 Rois 3:25-27",
+   "explication": "La vraie mère préféra laisser l’enfant à l’autre plutôt qu’il meure."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle reine vint éprouver la sagesse de Salomon ?",
+   "choix": [
+    "La reine de Séba",
+    "Jézabel",
+    "Esther",
+    "Vasthi"
+   ],
+   "ref": "1 Rois 10:1",
+   "explication": "La reine de Séba vint pour l’éprouver par des énigmes."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien de proverbes Salomon prononça-t-il ?",
+   "choix": [
+    "Trois mille",
+    "Trois cents",
+    "Cent cinquante",
+    "Mille cinq"
+   ],
+   "ref": "1 Rois 4:32",
+   "explication": "Il a prononcé trois mille sentences, et composé mille cinq cantiques."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Combien d’années la construction du temple dura-t-elle ?",
+   "choix": [
+    "Sept ans",
+    "Trois ans",
+    "Treize ans",
+    "Quarante ans"
+   ],
+   "ref": "1 Rois 6:38",
+   "explication": "Salomon mit sept ans à la bâtir."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Dans sa vieillesse, ses femmes détournèrent le cœur de Salomon vers d’autres dieux.",
+   "reponse": true,
+   "ref": "1 Rois 11:4",
+   "explication": "Son cœur ne fut point tout entier à l’Éternel."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Salomon régna quarante ans sur tout Israël.",
+   "reponse": true,
+   "ref": "1 Rois 11:42",
+   "explication": "Salomon régna quarante ans à Jérusalem sur tout Israël."
+  }
+ ]
+}

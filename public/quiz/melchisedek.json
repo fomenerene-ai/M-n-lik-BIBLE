@@ -1,0 +1,102 @@
+{
+ "id": "melchisedek",
+ "nom": "Melchisédek",
+ "groupe": "Patriarches et matriarches",
+ "ordre": 33,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quelle ville Melchisédek était-il roi ?",
+   "choix": [
+    "Salem",
+    "Sodome",
+    "Hébron",
+    "Jéricho"
+   ],
+   "ref": "Genèse 14:18",
+   "explication": "Melchisédek, roi de Salem, fit apporter du pain et du vin."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qu’apporta Melchisédek à Abram ?",
+   "choix": [
+    "Du pain et du vin",
+    "De l’or et de l’encens",
+    "Un agneau",
+    "De l’huile et du miel"
+   ],
+   "ref": "Genèse 14:18",
+   "explication": "Il fit apporter du pain et du vin : il était sacrificateur du Dieu Très-Haut."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle part Abram donna-t-il à Melchisédek ?",
+   "choix": [
+    "La dîme de tout",
+    "La moitié du butin",
+    "Rien",
+    "Ses troupeaux"
+   ],
+   "ref": "Genèse 14:20",
+   "explication": "Et Abram lui donna la dîme de tout."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De qui Melchisédek était-il sacrificateur ?",
+   "choix": [
+    "Du Dieu Très-Haut",
+    "De Baal",
+    "Du soleil",
+    "Des dieux de Canaan"
+   ],
+   "ref": "Genèse 14:18",
+   "explication": "Il était sacrificateur du Dieu Très-Haut."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel psaume annonce un sacrificateur « selon l’ordre de Melchisédek » ?",
+   "choix": [
+    "Psaume 110",
+    "Psaume 23",
+    "Psaume 51",
+    "Psaume 119"
+   ],
+   "ref": "Psaumes 110:4",
+   "explication": "Tu es sacrificateur pour toujours, à la manière de Melchisédek."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que signifie le nom de Melchisédek selon l’épître aux Hébreux ?",
+   "choix": [
+    "Roi de justice",
+    "Prince de la paix",
+    "Dieu avec nous",
+    "Serviteur du Très-Haut"
+   ],
+   "ref": "Hébreux 7:2",
+   "explication": "Il est d’abord roi de justice, d’après la signification de son nom, ensuite roi de Salem, c’est-à-dire roi de paix."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Melchisédek bénit Abram.",
+   "reponse": true,
+   "ref": "Genèse 14:19",
+   "explication": "Béni soit Abram par le Dieu Très-Haut, maître du ciel et de la terre."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Melchisédek rencontra Abram après sa victoire sur les rois.",
+   "reponse": true,
+   "ref": "Genèse 14:17-18",
+   "explication": "Abram revenait vainqueur de Kedorlaomer et des rois alliés."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "eli",
+ "nom": "Éli",
+ "groupe": "Juges",
+ "ordre": 140,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Où Éli exerçait-il son sacerdoce ?",
+   "choix": [
+    "À Silo",
+    "À Jérusalem",
+    "À Béthel",
+    "À Gabaon"
+   ],
+   "ref": "1 Samuel 1:3",
+   "explication": "Les deux fils d’Éli, Hophni et Phinées, étaient là comme sacrificateurs de l’Éternel, à Silo."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel enfant Éli éleva-t-il au temple ?",
+   "choix": [
+    "Samuel",
+    "David",
+    "Saül",
+    "Josias"
+   ],
+   "ref": "1 Samuel 2:11",
+   "explication": "L’enfant resta au service de l’Éternel devant le sacrificateur Éli."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que pensa Éli en voyant Anne prier ?",
+   "choix": [
+    "Qu’elle était ivre",
+    "Qu’elle était malade",
+    "Qu’elle était une prophétesse",
+    "Qu’elle était folle"
+   ],
+   "ref": "1 Samuel 1:13-14",
+   "explication": "Éli crut qu’elle était ivre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment s’appelaient les fils d’Éli ?",
+   "choix": [
+    "Hophni et Phinées",
+    "Nadab et Abihu",
+    "Joël et Abija",
+    "Mahlon et Kiljon"
+   ],
+   "ref": "1 Samuel 2:34",
+   "explication": "Tes deux fils, Hophni et Phinées, mourront le même jour."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment Éli mourut-il ?",
+   "choix": [
+    "Il tomba de son siège et se rompit la nuque",
+    "Tué par les Philistins",
+    "De la lèpre",
+    "Dans son sommeil"
+   ],
+   "ref": "1 Samuel 4:18",
+   "explication": "À la mention de l’arche de Dieu, Éli tomba de son siège à la renverse et se rompit la nuque."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle nouvelle provoqua la mort d’Éli ?",
+   "choix": [
+    "La prise de l’arche par les Philistins",
+    "La mort de Samuel",
+    "L’incendie du temple",
+    "La naissance de son petit-fils"
+   ],
+   "ref": "1 Samuel 4:17-18",
+   "explication": "L’arche de Dieu a été prise."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Éli conseilla à Samuel de répondre : Parle, Éternel, car ton serviteur écoute.",
+   "reponse": true,
+   "ref": "1 Samuel 3:9",
+   "explication": "Éli comprit que c’était l’Éternel qui appelait l’enfant."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Éli réprimanda fermement ses fils et les écarta du sacerdoce.",
+   "reponse": false,
+   "ref": "1 Samuel 3:13",
+   "explication": "Ses fils se sont rendus méprisables, et il ne les a point réprimés."
+  }
+ ]
+}

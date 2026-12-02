@@ -1,0 +1,102 @@
+{
+ "id": "gedeon",
+ "nom": "Gédéon",
+ "groupe": "Juges",
+ "ordre": 124,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que faisait Gédéon quand l’ange lui apparut ?",
+   "choix": [
+    "Il battait du froment dans le pressoir",
+    "Il gardait les brebis",
+    "Il priait au temple",
+    "Il dormait"
+   ],
+   "ref": "Juges 6:11",
+   "explication": "Gédéon battait du froment au pressoir, pour le mettre à l’abri de Madian."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Avec combien d’hommes Gédéon vainquit-il Madian ?",
+   "choix": [
+    "Trois cents",
+    "Dix mille",
+    "Trente-deux mille",
+    "Mille"
+   ],
+   "ref": "Juges 7:7",
+   "explication": "C’est par les trois cents hommes qui ont lapé que je vous sauverai."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quel signe Gédéon demanda-t-il avec une toison ?",
+   "choix": [
+    "La rosée sur la toison seule, puis l’inverse",
+    "Que la toison brûle",
+    "Que la toison devienne blanche",
+    "Que la toison disparaisse"
+   ],
+   "ref": "Juges 6:37-40",
+   "explication": "Gédéon mit Dieu à l’épreuve deux fois avec une toison de laine."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que tenaient les soldats de Gédéon pendant l’attaque ?",
+   "choix": [
+    "Des trompettes et des cruches avec des flambeaux",
+    "Des arcs et des flèches",
+    "Des boucliers d’or",
+    "L’arche de l’alliance"
+   ],
+   "ref": "Juges 7:16",
+   "explication": "Il leur remit à tous des trompettes et des cruches vides, avec des flambeaux dans les cruches."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel autre nom reçut Gédéon après avoir renversé l’autel de Baal ?",
+   "choix": [
+    "Jerubbaal",
+    "Abimélec",
+    "Barak",
+    "Joas"
+   ],
+   "ref": "Juges 6:32",
+   "explication": "On donna à Gédéon le nom de Jerubbaal, en disant : Que Baal plaide contre lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que fit Gédéon avec l’or du butin ?",
+   "choix": [
+    "Un éphod qui devint un piège",
+    "Un veau d’or",
+    "Une couronne",
+    "Des boucliers"
+   ],
+   "ref": "Juges 8:27",
+   "explication": "Gédéon en fit un éphod ; tout Israël se prostitua à cause de lui."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Gédéon refusa de devenir roi d’Israël.",
+   "reponse": true,
+   "ref": "Juges 8:23",
+   "explication": "Je ne dominerai point sur vous ; c’est l’Éternel qui dominera sur vous."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Les soldats choisis furent ceux qui burent à genoux.",
+   "reponse": false,
+   "ref": "Juges 7:6-7",
+   "explication": "Ce furent les trois cents qui lapèrent l’eau en la portant à leur bouche avec la main."
+  }
+ ]
+}

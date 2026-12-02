@@ -1,0 +1,102 @@
+{
+ "id": "nebucadnetsar",
+ "nom": "Nebucadnetsar",
+ "groupe": "Exil et retour",
+ "ordre": 330,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quel empire Nebucadnetsar était-il roi ?",
+   "choix": [
+    "Babylone",
+    "Perse",
+    "Assyrie",
+    "Égypte"
+   ],
+   "ref": "Daniel 1:1",
+   "explication": "Nebucadnetsar, roi de Babylone, marcha contre Jérusalem."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que vit Nebucadnetsar dans son premier songe ?",
+   "choix": [
+    "Une grande statue",
+    "Sept vaches",
+    "Une échelle",
+    "Un arbre en feu"
+   ],
+   "ref": "Daniel 2:31",
+   "explication": "Ô roi, tu regardais, et tu voyais une grande statue."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quoi était faite la tête de la statue ?",
+   "choix": [
+    "D’or fin",
+    "D’argent",
+    "D’airain",
+    "De fer"
+   ],
+   "ref": "Daniel 2:32",
+   "explication": "La tête de cette statue était d’or pur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Qui Nebucadnetsar fit-il jeter dans la fournaise ?",
+   "choix": [
+    "Schadrac, Méschac et Abed-Nego",
+    "Daniel",
+    "Jérémie",
+    "Ézéchiel"
+   ],
+   "ref": "Daniel 3:20",
+   "explication": "Il ordonna de lier Schadrac, Méschac et Abed-Nego et de les jeter dans la fournaise."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Que devint Nebucadnetsar pendant sept temps ?",
+   "choix": [
+    "Il vécut comme une bête des champs",
+    "Il devint aveugle",
+    "Il fut prisonnier",
+    "Il fut muet"
+   ],
+   "ref": "Daniel 4:33",
+   "explication": "Il fut chassé du milieu des hommes, il mangea de l’herbe comme les bœufs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel arbre représentait Nebucadnetsar dans son second songe ?",
+   "choix": [
+    "Un grand arbre qui atteignait le ciel",
+    "Un figuier stérile",
+    "Une vigne",
+    "Un cèdre abattu par la foudre"
+   ],
+   "ref": "Daniel 4:20-22",
+   "explication": "Cet arbre, c’est toi, ô roi, qui es devenu grand et fort."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Nebucadnetsar finit par louer le Roi des cieux.",
+   "reponse": true,
+   "ref": "Daniel 4:37",
+   "explication": "Maintenant, moi, Nebucadnetsar, je loue, j’exalte et je glorifie le roi des cieux."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Nebucadnetsar détruisit le temple de Jérusalem.",
+   "reponse": true,
+   "ref": "2 Rois 25:8-9",
+   "explication": "Nebuzaradan, serviteur du roi de Babylone, brûla la maison de l’Éternel."
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# Tests unitaires et contrôle des histoires sur chaque branche.
+# Tests unitaires et contrôle des quiz sur chaque branche.
 name: Tests
 
 on:
@@ -20,7 +20,7 @@ jobs:
       - run: node --test "parley/tests/*.test.js"
       - run: node parley/tools/check-secrets.mjs
       - run: node parley/tools/validate-manifest.mjs
-      - run: npm run check:stories
+      - run: npm run check:quiz
       - run: npm run build
 
   lectio:

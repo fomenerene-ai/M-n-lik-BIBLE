@@ -1,0 +1,102 @@
+{
+ "id": "eve",
+ "nom": "Ève",
+ "groupe": "Les origines",
+ "ordre": 11,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "À partir de quoi Dieu forma-t-il la femme ?",
+   "choix": [
+    "Une côte d’Adam",
+    "La poussière de la terre",
+    "Une branche de l’arbre de vie",
+    "L’eau du fleuve"
+   ],
+   "ref": "Genèse 2:21-22",
+   "explication": "Dieu fit tomber un profond sommeil sur l’homme et forma une femme de la côte qu’il avait prise."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel animal tenta Ève ?",
+   "choix": [
+    "Le serpent",
+    "Le lion",
+    "Le corbeau",
+    "L’âne"
+   ],
+   "ref": "Genèse 3:1",
+   "explication": "Le serpent était le plus rusé de tous les animaux des champs."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que signifie le nom d’Ève selon la Genèse ?",
+   "choix": [
+    "Elle est la mère de tous les vivants",
+    "Elle est sortie de l’homme",
+    "Dieu a entendu",
+    "Rire"
+   ],
+   "ref": "Genèse 3:20",
+   "explication": "Adam donna à sa femme le nom d’Ève, car elle a été la mère de tous les vivants."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment s’appelle le premier fils d’Ève ?",
+   "choix": [
+    "Caïn",
+    "Abel",
+    "Seth",
+    "Hénoc"
+   ],
+   "ref": "Genèse 4:1",
+   "explication": "Ève enfanta Caïn et dit : J’ai formé un homme avec l’aide de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quelle conséquence Dieu annonça-t-il à la femme ?",
+   "choix": [
+    "Elle enfanterait avec douleur",
+    "Elle mangerait la poussière",
+    "Elle travaillerait la terre",
+    "Elle errerait sur la terre"
+   ],
+   "ref": "Genèse 3:16",
+   "explication": "Dieu lui dit : tu enfanteras avec douleur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "À qui Ève donna-t-elle du fruit après en avoir mangé ?",
+   "choix": [
+    "À son mari",
+    "Au serpent",
+    "À Caïn",
+    "À un ange"
+   ],
+   "ref": "Genèse 3:6",
+   "explication": "Elle prit du fruit, en mangea, et en donna aussi à son mari qui était auprès d’elle."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Le serpent affirma à Ève qu’elle ne mourrait point.",
+   "reponse": true,
+   "ref": "Genèse 3:4",
+   "explication": "Le serpent contredit l’avertissement de Dieu."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Ève fut créée avant les animaux.",
+   "reponse": false,
+   "ref": "Genèse 2:19-22",
+   "explication": "Les animaux furent amenés à Adam avant que la femme soit formée."
+  }
+ ]
+}

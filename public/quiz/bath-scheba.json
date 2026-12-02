@@ -1,0 +1,102 @@
+{
+ "id": "bath-scheba",
+ "nom": "Bath-Schéba",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 174,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était le premier mari de Bath-Schéba ?",
+   "choix": [
+    "Urie le Hittite",
+    "Nabal",
+    "Joab",
+    "Absalom"
+   ],
+   "ref": "2 Samuel 11:3",
+   "explication": "C’est Bath-Schéba, fille d’Éliam, femme d’Urie, le Hittite."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel fils de Bath-Schéba devint roi ?",
+   "choix": [
+    "Salomon",
+    "Absalom",
+    "Adonija",
+    "Amnon"
+   ],
+   "ref": "2 Samuel 12:24",
+   "explication": "Elle enfanta un fils, qu’il appela Salomon."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "D’où David vit-il Bath-Schéba ?",
+   "choix": [
+    "Du toit de son palais",
+    "Du temple",
+    "D’une fenêtre de Jéricho",
+    "Du champ de bataille"
+   ],
+   "ref": "2 Samuel 11:2",
+   "explication": "Il aperçut de dessus le toit une femme qui se baignait."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Urie mourut-il ?",
+   "choix": [
+    "Placé au plus fort de la bataille",
+    "Empoisonné",
+    "Dans un accident",
+    "De maladie"
+   ],
+   "ref": "2 Samuel 11:15",
+   "explication": "Placez Urie au plus fort du combat, et retirez-vous de lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Avec quel prophète Bath-Schéba obtint-elle le trône pour Salomon ?",
+   "choix": [
+    "Nathan",
+    "Gad",
+    "Samuel",
+    "Achija"
+   ],
+   "ref": "1 Rois 1:11-13",
+   "explication": "Nathan dit à Bath-Schéba : Va, entre chez le roi David."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel fils de David voulait s’emparer du trône à la fin de son règne ?",
+   "choix": [
+    "Adonija",
+    "Absalom",
+    "Amnon",
+    "Nathan"
+   ],
+   "ref": "1 Rois 1:5",
+   "explication": "Adonija, fils de Haggith, se livra à des pensées d’orgueil et dit : C’est moi qui serai roi !"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Le premier enfant de David et Bath-Schéba mourut.",
+   "reponse": true,
+   "ref": "2 Samuel 12:18",
+   "explication": "Le septième jour, l’enfant mourut."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Bath-Schéba est mentionnée dans la généalogie de Jésus selon Matthieu.",
+   "reponse": true,
+   "ref": "Matthieu 1:6",
+   "explication": "David engendra Salomon de la femme d’Urie."
+  }
+ ]
+}

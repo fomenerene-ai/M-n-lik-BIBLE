@@ -1,0 +1,102 @@
+{
+ "id": "josias",
+ "nom": "Josias",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 240,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel âge avait Josias quand il devint roi ?",
+   "choix": [
+    "Huit ans",
+    "Douze ans",
+    "Vingt ans",
+    "Trente ans"
+   ],
+   "ref": "2 Rois 22:1",
+   "explication": "Josias avait huit ans lorsqu’il devint roi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que découvrit-on dans le temple sous Josias ?",
+   "choix": [
+    "Le livre de la loi",
+    "L’arche cachée",
+    "Un trésor d’or",
+    "Une épée"
+   ],
+   "ref": "2 Rois 22:8",
+   "explication": "J’ai trouvé le livre de la loi dans la maison de l’Éternel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle fête Josias célébra-t-il de manière exceptionnelle ?",
+   "choix": [
+    "La Pâque",
+    "La fête des tabernacles",
+    "Pourim",
+    "La Pentecôte"
+   ],
+   "ref": "2 Rois 23:21-22",
+   "explication": "Aucune Pâque pareille n’avait été célébrée depuis le temps des juges."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Quelle prophétesse Josias fit-il consulter ?",
+   "choix": [
+    "Hulda",
+    "Débora",
+    "Miriam",
+    "Anne"
+   ],
+   "ref": "2 Rois 22:14",
+   "explication": "Ils allèrent auprès de la prophétesse Hulda."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Où Josias fut-il tué ?",
+   "choix": [
+    "À Meguiddo",
+    "À Jérusalem",
+    "À Babylone",
+    "À Béthel"
+   ],
+   "ref": "2 Rois 23:29",
+   "explication": "Le roi Josias marcha à la rencontre de Néco, qui le tua à Meguiddo."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel roi d’Égypte tua Josias ?",
+   "choix": [
+    "Pharaon Néco",
+    "Schischak",
+    "Hophra",
+    "Ramsès"
+   ],
+   "ref": "2 Rois 23:29",
+   "explication": "Pharaon Néco, roi d’Égypte, monta vers le fleuve de l’Euphrate."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Josias déchira ses vêtements en entendant les paroles de la loi.",
+   "reponse": true,
+   "ref": "2 Rois 22:11",
+   "explication": "Il comprit combien le peuple s’était éloigné de Dieu."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Josias détruisit l’autel de Béthel bâti par Jéroboam.",
+   "reponse": true,
+   "ref": "2 Rois 23:15",
+   "explication": "Il renversa l’autel qui était à Béthel."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "jonathan",
+ "nom": "Jonathan",
+ "groupe": "Rois d’Israël et de Juda",
+ "ordre": 172,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui était le père de Jonathan ?",
+   "choix": [
+    "Saül",
+    "David",
+    "Samuel",
+    "Jessé"
+   ],
+   "ref": "1 Samuel 14:1",
+   "explication": "Jonathan, fils de Saül."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel lien unissait Jonathan et David ?",
+   "choix": [
+    "Une profonde amitié",
+    "Une rivalité",
+    "Ils étaient frères",
+    "Jonathan était son serviteur"
+   ],
+   "ref": "1 Samuel 18:1",
+   "explication": "L’âme de Jonathan fut attachée à l’âme de David."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que donna Jonathan à David en signe d’alliance ?",
+   "choix": [
+    "Son manteau et ses armes",
+    "Une bourse d’or",
+    "Un cheval",
+    "Sa couronne"
+   ],
+   "ref": "1 Samuel 18:4",
+   "explication": "Il ôta le manteau qu’il portait, et le donna à David ; il lui donna ses vêtements, son épée, son arc et sa ceinture."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Jonathan prévint-il David du danger ?",
+   "choix": [
+    "En tirant des flèches",
+    "Par une lettre",
+    "Par un messager",
+    "En allumant un feu"
+   ],
+   "ref": "1 Samuel 20:20-22",
+   "explication": "Je tirerai trois flèches ; si je dis au garçon : Les flèches sont au-delà, va-t’en."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Comment s’appelait le fils infirme de Jonathan ?",
+   "choix": [
+    "Mephiboscheth",
+    "Abner",
+    "Ischboscheth",
+    "Amnon"
+   ],
+   "ref": "2 Samuel 4:4",
+   "explication": "Jonathan avait un fils perclus des pieds : Mephiboscheth."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Avec qui Jonathan attaqua-t-il seul un poste philistin ?",
+   "choix": [
+    "Son porteur d’armes",
+    "David",
+    "Abner",
+    "Samuel"
+   ],
+   "ref": "1 Samuel 14:6",
+   "explication": "Rien n’empêche l’Éternel de sauver au moyen d’un petit nombre comme d’un grand."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jonathan mourut au combat le même jour que Saül.",
+   "reponse": true,
+   "ref": "1 Samuel 31:2",
+   "explication": "Les Philistins tuèrent Jonathan, Abinadab et Malki-Schua."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "David composa une complainte sur Saül et Jonathan.",
+   "reponse": true,
+   "ref": "2 Samuel 1:17-27",
+   "explication": "Comment des héros sont-ils tombés ?"
+  }
+ ]
+}

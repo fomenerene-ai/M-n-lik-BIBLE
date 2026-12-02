@@ -1,0 +1,102 @@
+{
+ "id": "bethanie",
+ "nom": "Marthe, Marie et Lazare",
+ "groupe": "Évangiles",
+ "ordre": 425,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Dans quel village vivaient Marthe, Marie et Lazare ?",
+   "choix": [
+    "Béthanie",
+    "Nazareth",
+    "Cana",
+    "Emmaüs"
+   ],
+   "ref": "Jean 11:1",
+   "explication": "Lazare, de Béthanie, village de Marie et de Marthe, sa sœur."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel miracle Jésus accomplit-il pour Lazare ?",
+   "choix": [
+    "Il le ressuscita",
+    "Il le guérit de la lèpre",
+    "Il lui rendit la vue",
+    "Il le délivra d’un démon"
+   ],
+   "ref": "Jean 11:43-44",
+   "explication": "Lazare, sors ! Et le mort sortit."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Depuis combien de jours Lazare était-il au tombeau ?",
+   "choix": [
+    "Quatre jours",
+    "Trois jours",
+    "Un jour",
+    "Sept jours"
+   ],
+   "ref": "Jean 11:17",
+   "explication": "Jésus trouva que Lazare était déjà depuis quatre jours dans le sépulcre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que faisait Marie pendant que Marthe s’affairait ?",
+   "choix": [
+    "Elle écoutait Jésus, assise à ses pieds",
+    "Elle dormait",
+    "Elle allait au puits",
+    "Elle priait au temple"
+   ],
+   "ref": "Luc 10:39",
+   "explication": "Marie, s’étant assise aux pieds du Seigneur, écoutait sa parole."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Avec quoi Marie oignit-elle les pieds de Jésus ?",
+   "choix": [
+    "Un parfum de nard pur",
+    "De l’huile d’olive",
+    "De la myrrhe",
+    "Du vin"
+   ],
+   "ref": "Jean 12:3",
+   "explication": "Marie prit une livre d’un parfum de nard pur de grand prix."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel disciple critiqua le parfum répandu par Marie ?",
+   "choix": [
+    "Judas Iscariot",
+    "Pierre",
+    "Thomas",
+    "Jean"
+   ],
+   "ref": "Jean 12:4-5",
+   "explication": "Pourquoi n’a-t-on pas vendu ce parfum trois cents deniers ?"
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jésus pleura devant le tombeau de Lazare.",
+   "reponse": true,
+   "ref": "Jean 11:35",
+   "explication": "Jésus pleura."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jésus dit à Marthe : Je suis la résurrection et la vie.",
+   "reponse": true,
+   "ref": "Jean 11:25",
+   "explication": "Celui qui croit en moi vivra, quand même il serait mort."
+  }
+ ]
+}

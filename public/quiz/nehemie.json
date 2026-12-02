@@ -1,0 +1,102 @@
+{
+ "id": "nehemie",
+ "nom": "Néhémie",
+ "groupe": "Exil et retour",
+ "ordre": 375,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quelle fonction Néhémie occupait-il auprès du roi ?",
+   "choix": [
+    "Échanson",
+    "Boulanger",
+    "Général",
+    "Scribe"
+   ],
+   "ref": "Néhémie 1:11",
+   "explication": "J’étais alors échanson du roi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que rebâtit Néhémie ?",
+   "choix": [
+    "La muraille de Jérusalem",
+    "Le temple",
+    "Le palais de David",
+    "La tour de Babel"
+   ],
+   "ref": "Néhémie 2:17",
+   "explication": "Venez, rebâtissons la muraille de Jérusalem."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "En combien de jours la muraille fut-elle achevée ?",
+   "choix": [
+    "Cinquante-deux jours",
+    "Sept jours",
+    "Quarante jours",
+    "Trois ans"
+   ],
+   "ref": "Néhémie 6:15",
+   "explication": "La muraille fut achevée le vingt-cinquième jour du mois d’Élul, en cinquante-deux jours."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment les bâtisseurs se protégeaient-ils ?",
+   "choix": [
+    "Ils travaillaient d’une main et tenaient une arme de l’autre",
+    "Ils bâtissaient la nuit",
+    "Ils avaient l’armée perse",
+    "Ils se cachaient"
+   ],
+   "ref": "Néhémie 4:17",
+   "explication": "Ils travaillaient d’une main, et tenaient une arme de l’autre."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quels adversaires s’opposèrent à Néhémie ?",
+   "choix": [
+    "Sanballat et Tobija",
+    "Haman et Agag",
+    "Goliath et Saph",
+    "Balak et Balaam"
+   ],
+   "ref": "Néhémie 2:19",
+   "explication": "Sanballat, le Horonite, Tobija, le serviteur ammonite, et Guéschem, l’Arabe."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Sous quel roi perse Néhémie servait-il ?",
+   "choix": [
+    "Artaxerxès",
+    "Cyrus",
+    "Darius",
+    "Assuérus"
+   ],
+   "ref": "Néhémie 2:1",
+   "explication": "Au mois de Nisan, la vingtième année du roi Artaxerxès."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Néhémie pria avant de répondre au roi.",
+   "reponse": true,
+   "ref": "Néhémie 2:4",
+   "explication": "Je priai le Dieu des cieux, et je répondis au roi."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Néhémie inspecta la muraille de nuit.",
+   "reponse": true,
+   "ref": "Néhémie 2:12-13",
+   "explication": "Je sortis de nuit et j’examinai les murailles de Jérusalem."
+  }
+ ]
+}

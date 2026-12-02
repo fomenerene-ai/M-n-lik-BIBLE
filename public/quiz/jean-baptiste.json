@@ -1,0 +1,102 @@
+{
+ "id": "jean-baptiste",
+ "nom": "Jean-Baptiste",
+ "groupe": "Évangiles",
+ "ordre": 405,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Qui Jean-Baptiste baptisa-t-il dans le Jourdain ?",
+   "choix": [
+    "Jésus",
+    "Pierre",
+    "Paul",
+    "Hérode"
+   ],
+   "ref": "Matthieu 3:13",
+   "explication": "Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "De quoi se nourrissait Jean-Baptiste ?",
+   "choix": [
+    "De sauterelles et de miel sauvage",
+    "De pain et de poisson",
+    "De manne",
+    "De figues"
+   ],
+   "ref": "Matthieu 3:4",
+   "explication": "Il se nourrissait de sauterelles et de miel sauvage."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Comment Jean désigna-t-il Jésus ?",
+   "choix": [
+    "Voici l’Agneau de Dieu",
+    "Voici le roi des Juifs",
+    "Voici le prophète Élie",
+    "Voici mon fils"
+   ],
+   "ref": "Jean 1:29",
+   "explication": "Voici l’Agneau de Dieu, qui ôte le péché du monde."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "De quoi était fait le vêtement de Jean ?",
+   "choix": [
+    "De poils de chameau",
+    "De lin fin",
+    "De pourpre",
+    "De peaux de brebis"
+   ],
+   "ref": "Matthieu 3:4",
+   "explication": "Jean avait un vêtement de poils de chameau, et une ceinture de cuir."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Qui fit décapiter Jean-Baptiste ?",
+   "choix": [
+    "Hérode Antipas",
+    "Pilate",
+    "Caïphe",
+    "Hérode le Grand"
+   ],
+   "ref": "Marc 6:27",
+   "explication": "Le roi envoya un garde, avec ordre d’apporter la tête de Jean."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Pourquoi Jean avait-il été emprisonné ?",
+   "choix": [
+    "Il reprochait à Hérode d’avoir pris la femme de son frère",
+    "Il avait refusé l’impôt",
+    "Il avait insulté le temple",
+    "Il avait frappé un soldat"
+   ],
+   "ref": "Marc 6:17-18",
+   "explication": "Il ne t’est pas permis d’avoir la femme de ton frère."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Jean disait : Il faut qu’il croisse, et que je diminue.",
+   "reponse": true,
+   "ref": "Jean 3:30",
+   "explication": "Jean désignait ainsi Jésus."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Jean-Baptiste se disait digne de délier les souliers du Messie.",
+   "reponse": false,
+   "ref": "Jean 1:27",
+   "explication": "Je ne suis pas digne de délier la courroie de ses souliers."
+  }
+ ]
+}

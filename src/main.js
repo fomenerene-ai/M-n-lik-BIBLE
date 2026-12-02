@@ -6,7 +6,7 @@ import './styles/base.css';
 import { h, icon, toast } from './ui.js';
 import { ICONS } from './icons.js';
 import { startRouter, parse, back } from './router.js';
-import { loadSettings } from './core/userdata.js';
+import { loadSettings, settings } from './core/userdata.js';
 import { allReady, renumberOutdated } from './core/importer.js';
 import { clearCache } from './core/bible.js';
 import { VERSIONS } from './core/versions.js';
@@ -21,7 +21,9 @@ import { renderChapters } from './screens/chapters.js';
 import { renderReader } from './screens/reader.js';
 import { renderSearch } from './screens/search.js';
 import { renderFavorites } from './screens/favorites.js';
-import { renderStories, renderStory } from './screens/stories.js';
+import { renderQuizList, renderQuizPlay } from './screens/quiz.js';
+import { renderPlans, renderPlan } from './screens/plans.js';
+import { renderMemo, renderMemoReview } from './screens/memo.js';
 import { renderProjection } from './screens/projection.js';
 import { renderSettings } from './screens/settings.js';
 import { renderUpdates } from './screens/updates.js';
@@ -34,8 +36,12 @@ const SCREENS = {
   reader: renderReader,
   search: renderSearch,
   favorites: renderFavorites,
-  stories: renderStories,
-  story: renderStory,
+  quiz: renderQuizList,
+  quizPlay: renderQuizPlay,
+  plans: renderPlans,
+  plan: renderPlan,
+  memo: renderMemo,
+  memoReview: renderMemoReview,
   projection: renderProjection,
   settings: renderSettings,
   updates: renderUpdates,
@@ -59,6 +65,39 @@ const topbar = h(
   actionsEl,
 );
 const view = h('main', { id: 'view', tabindex: '-1' });
+
+/* ---------- Barre de navigation du bas ---------- */
+
+// Onglets : rubrique principale de chaque écran (pour l'onglet actif)
+const TABS = [
+  { id: 'home', label: 'Accueil', icon: ICONS.home, href: () => '#/', screens: ['home', 'updates', 'settings', 'plans', 'plan', 'memo', 'memoReview', 'projection'] },
+  { id: 'bible', label: 'Bible', icon: ICONS.book, href: bibleHref, screens: ['version', 'books', 'chapters', 'reader'] },
+  { id: 'search', label: 'Recherche', icon: ICONS.search, href: () => '#/recherche', screens: ['search'] },
+  { id: 'quiz', label: 'Quiz', icon: ICONS.quiz, href: () => '#/quiz', screens: ['quiz', 'quizPlay'] },
+  { id: 'favorites', label: 'Favoris', icon: ICONS.favorites, href: () => '#/favoris', screens: ['favorites'] },
+];
+
+// L'onglet Bible rouvre le dernier chapitre lu
+function bibleHref() {
+  const l = settings().lastRead;
+  return l ? `#/l/${l.v}/${l.b}/${l.c}` : '#/t/AT';
+}
+
+const tabLinks = TABS.map((t) =>
+  h('a', { class: 'tab', href: t.href(), 'data-tab': t.id }, icon(t.icon), h('span', { class: 'tab-label' }, t.label)),
+);
+const tabbar = h('nav', { class: 'tabbar', 'aria-label': 'Navigation principale' }, tabLinks);
+
+function paintTabs(screen) {
+  TABS.forEach((t, i) => {
+    const a = tabLinks[i];
+    a.href = t.href();
+    const on = t.screens.includes(screen);
+    a.classList.toggle('on', on);
+    if (on) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+}
 const skipLink = h('a', { class: 'skip-link', href: '#view', onclick: (e) => (e.preventDefault(), view.focus()) }, 'Aller au contenu');
 let firstRender = true;
 
@@ -91,6 +130,7 @@ async function render(path) {
   actionsEl.replaceChildren(...(res.actions || []));
   view.replaceChildren(res.el);
   view.dataset.screen = route.name;
+  paintTabs(route.name);
   window.scrollTo(0, 0);
   if (res.afterMount) res.afterMount();
   // Lecteurs d'écran : annoncer le nouvel écran en plaçant le focus sur son titre
@@ -114,10 +154,16 @@ async function boot() {
   if (!(await allReady())) {
     backBtn.hidden = true;
     titleEl.textContent = 'Préparation';
-    const res = await renderSetup(() => startRouter(render));
+    const res = await renderSetup(() => {
+      document.body.append(tabbar);
+      document.body.classList.add('has-tabbar');
+      startRouter(render);
+    });
     view.replaceChildren(res.el);
     return;
   }
+  document.body.append(tabbar);
+  document.body.classList.add('has-tabbar');
   startRouter(render);
   realignTexts();
 }

@@ -1,0 +1,102 @@
+{
+ "id": "esaie",
+ "nom": "Ésaïe",
+ "groupe": "Prophètes",
+ "ordre": 270,
+ "questions": [
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Quel signe Ésaïe annonça-t-il au roi Achaz ?",
+   "choix": [
+    "Une jeune fille enfantera un fils, Emmanuel",
+    "Le soleil reculera",
+    "Une étoile se lèvera",
+    "La mer s’ouvrira"
+   ],
+   "ref": "Ésaïe 7:14",
+   "explication": "Elle enfantera un fils, et elle lui donnera le nom d’Emmanuel."
+  },
+  {
+   "type": "qcm",
+   "niveau": 1,
+   "q": "Que vit Ésaïe lors de sa vocation ?",
+   "choix": [
+    "Le Seigneur assis sur un trône très élevé",
+    "Un buisson ardent",
+    "Une échelle",
+    "Quatre bêtes"
+   ],
+   "ref": "Ésaïe 6:1",
+   "explication": "Je vis le Seigneur assis sur un trône très élevé."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Avec quoi un séraphin toucha-t-il les lèvres d’Ésaïe ?",
+   "choix": [
+    "Une pierre ardente",
+    "De l’huile",
+    "Un rouleau",
+    "De l’eau"
+   ],
+   "ref": "Ésaïe 6:6-7",
+   "explication": "Ceci a touché tes lèvres ; ton iniquité est enlevée."
+  },
+  {
+   "type": "qcm",
+   "niveau": 2,
+   "q": "Que répondit Ésaïe à l’appel de Dieu ?",
+   "choix": [
+    "Me voici, envoie-moi",
+    "Je ne sais pas parler",
+    "Envoie un autre",
+    "Je suis trop jeune"
+   ],
+   "ref": "Ésaïe 6:8",
+   "explication": "Qui enverrai-je ? Je répondis : Me voici, envoie-moi."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Quel chapitre d’Ésaïe décrit le serviteur souffrant ?",
+   "choix": [
+    "Ésaïe 53",
+    "Ésaïe 1",
+    "Ésaïe 40",
+    "Ésaïe 66"
+   ],
+   "ref": "Ésaïe 53:5",
+   "explication": "Il était blessé pour nos péchés ; c’est par ses meurtrissures que nous sommes guéris."
+  },
+  {
+   "type": "qcm",
+   "niveau": 3,
+   "q": "Sous quel roi Ésaïe reçut-il sa vision du trône ?",
+   "choix": [
+    "L’année de la mort du roi Ozias",
+    "Sous Josias",
+    "Sous Salomon",
+    "Sous Sédécias"
+   ],
+   "ref": "Ésaïe 6:1",
+   "explication": "L’année de la mort du roi Ozias, je vis le Seigneur."
+  },
+  {
+   "type": "vf",
+   "niveau": 1,
+   "q": "Ésaïe annonce un enfant appelé Admirable, Conseiller, Dieu puissant, Prince de la paix.",
+   "reponse": true,
+   "ref": "Ésaïe 9:5",
+   "explication": "Car un enfant nous est né, un fils nous est donné."
+  },
+  {
+   "type": "vf",
+   "niveau": 2,
+   "q": "Ésaïe conseilla le roi Ézéchias face à l’Assyrie.",
+   "reponse": true,
+   "ref": "2 Rois 19:5-7",
+   "explication": "Ne t’effraie point des paroles que tu as entendues."
+  }
+ ]
+}
