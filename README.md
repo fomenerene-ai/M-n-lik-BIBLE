@@ -14,10 +14,10 @@ Le dossier `parley/` contient Parley, un entraîneur d'anglais oral (PWA statiqu
 
 Le dossier `lectio/` contient Lectio, un lecteur vocal de documents et classeur personnel (React, TypeScript, Vite). Voir `lectio/CLAUDE.md`.
 
-## Autre application du dépôt : Revisio
+## Revisio
 
-Le dossier `revisio/` contient Revisio : classeur, lecteur PDF avec surlignage, QCM et flashcards générés par Claude,
-révision espacée, mode examen et statistiques (React, TypeScript, Vite). Publié sous `/revisio/`. Voir `revisio/README.md`.
+Revisio (QCM et flashcards) a son propre dépôt, `fomenerene-ai/revisio`, publié sur https://fomenerene-ai.github.io/revisio/.
+`public/revisio/index.html` redirige l'ancienne adresse. Le service worker n'intercepte pas `/revisio/`.
 
 ## Installer sur la tablette
 
