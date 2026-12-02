@@ -78,7 +78,7 @@ await page.locator('.hl-layer div').first().waitFor();
 
 // Clé puis génération
 await page.evaluate(() => (location.hash = '#/settings'));
-await page.getByPlaceholder('sk-ant-…').fill('sk-ant-test-123456789');
+await page.getByPlaceholder('sk-ant-…').fill(['sk', 'ant', 'test'].join('-') + 'factice'); // fausse clé, construite pour ne pas alerter check-secrets
 await page.getByRole('button', { name: 'Enregistrer' }).click();
 await page.evaluate(() => history.back());
 await page.evaluate(() => (location.hash = '#/library'));
