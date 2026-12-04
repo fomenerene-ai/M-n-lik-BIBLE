@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctionnalités BP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: outil de travail clair, net, sans fioritures
+   IDEA: une boîte de médicament, notice à cocher
+   PICTURE: compteur de sélection géant + barre par section
+   COLOUR and TYPE: blanc, émeraude, rose pâle, noir; Schibsted Grotesk
+   LAYOUT: bandeau compteur, filtres, sections en blocs rectangulaires */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eef7f2);--em:#00a86b;--pk:light-dark(#ffd6e0,#3a1f27);--mut:light-dark(#5b6660,#9fb3a8);--line:light-dark(#e3e8e5,#163126);--card:light-dark(#fff,#071d14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0;max-width:1240px;margin:0 auto}
+.top>div{padding:clamp(20px,3vw,40px)}
+.t1{background:var(--em);color:#fff}
+.t1 h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 12px;font-weight:800;text-wrap:balance}
+.t1 p{margin:0;max-width:52ch}
+.t2{background:var(--pk);display:flex;flex-direction:column;justify-content:center}
+.big{font-size:clamp(56px,9vw,104px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.big small{font-size:.35em;font-weight:600;color:var(--mut)}
+.bar{height:10px;background:light-dark(#fff,#10291e);margin-top:14px}.bar i{display:block;height:100%;background:var(--em);transition:width .3s}
+.sub{margin-top:8px;font-size:15px}
+.tools{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:20px max(5vw,16px) 0}
+button,input[type=search]{font:inherit;font-size:16px;min-height:44px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 14px;border-radius:0;cursor:pointer}
+button.on{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--em);outline-offset:2px}
+input[type=search]{flex:1 1 220px;cursor:text}
+.prim{background:var(--em);border-color:var(--em);color:#fff;font-weight:600}
+#msg{font-size:14px;color:var(--mut)}
+main{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+section{border:2px solid var(--ink);background:var(--card);display:flex;flex-direction:column}
+section header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 16px;border-bottom:2px solid var(--ink)}
+section h2{margin:0;font-size:19px;line-height:1.2}
+.cnt{font-size:14px;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sa{border:0;background:none;color:var(--em);font-weight:600;min-height:32px;padding:0;font-size:14px;text-decoration:underline}
+ul{list-style:none;margin:0;padding:6px 0}
+li label{display:flex;gap:12px;align-items:flex-start;padding:9px 16px;cursor:pointer;min-height:44px}
+li label:hover{background:light-dark(#f3faf6,#0b2a1d)}
+input[type=checkbox]{appearance:none;flex:none;width:22px;height:22px;border:2px solid var(--ink);margin:1px 0 0;display:grid;place-content:center;cursor:pointer;background:var(--bg)}
+input[type=checkbox]:checked{background:var(--em);border-color:var(--em)}
+input[type=checkbox]:checked::after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(-45deg) translate(1px,-1px)}
+.tag{font-size:12px;font-weight:600;padding:1px 6px;margin-inline-start:6px;white-space:nowrap;vertical-align:1px}
+.mvp{background:var(--em);color:#fff}.af{background:var(--pk);color:var(--ink)}
+.empty{max-width:1240px;margin:0 auto;color:var(--mut)}
+footer{max-width:1240px;margin:0 auto;font-size:14px;color:var(--mut)}
+@media(max-width:600px){.top{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style></head><body>
+<div class="band" style="padding-bottom:0"><div class="top">
+<div class="t1"><h1>Choisis les fonctionnalités de ton logiciel de business plan</h1>
+<p>Coche ce que tu veux garder. Ta sélection reste enregistrée dans ce navigateur. Copie-la ensuite pour me la renvoyer.</p></div>
+<div class="t2"><div class="big"><span id="n">0</span><small> / <span id="tot">0</span></small></div>
+<div class="bar"><i id="pb" style="width:0"></i></div><div class="sub" id="sub">fonctionnalités retenues</div></div>
+</div></div>
+<div class="tools">
+<input type="search" id="q" placeholder="Rechercher une fonctionnalité" aria-label="Rechercher">
+<button data-f="all" class="on">Toutes</button><button data-f="mvp">MVP</button><button data-f="af">Afrique</button><button data-f="sel">Cochées</button>
+</div>
+<div class="tools">
+<button id="bmvp">Cocher le MVP</button><button id="bnone">Tout décocher</button><button id="undo" disabled>Annuler</button>
+<button id="copy" class="prim">Copier ma sélection</button><span id="msg" role="status"></span>
+</div>
+<div class="band"><main id="m"></main><p class="empty" id="empty" hidden>Aucune fonctionnalité ne correspond.</p></div>
+<div class="band" style="padding-top:0"><footer>Étiquettes : <span class="tag mvp">MVP</span> proposé pour la V1, <span class="tag af">Afrique</span> spécifique Afrique francophone.</footer></div>
+<script>
+{
+const D=[
+["Onboarding et profil",[["Création de compte (email, Google, compte école)",1],["Profil : étudiant, jeune diplômé, porteur de projet",1],["Niveau d'accompagnement : débutant, intermédiaire, avancé"],["Questionnaire initial : secteur, stade, objectif du BP",1],["Choix du pays et de la devise",1],["Tutoriel interactif de prise en main"]]],
+["Parcours guidé",[["Étapes numérotées avec barre de progression",1],["Sauvegarde automatique à chaque champ",1],["Navigation libre entre étapes sans perte",1],["Indicateur de complétude par section",1],["Questions simples, une à la fois",1],["Exemples concrets sous chaque question",1],["Bulles d'aide et lexique intégré (BFR, EBE…)",1],["Mini vidéos ou fiches pédagogiques"],["Mode « je ne sais pas encore » à revoir plus tard",1],["Parcours adapté au secteur d'activité"]]],
+["Idée et validation",[["Pitch en une phrase",1],["Problème, solution, cible",1],["Grille de questions critiques sur l'idée"],["Score de maturité du projet"],["Générateur de questionnaire d'enquête client"],["Saisie et synthèse des résultats d'enquête"],["Persona client guidé"],["Canevas de proposition de valeur"],["Lean Canvas interactif",1],["Business Model Canvas interactif"]]],
+["Étude de marché",[["Assistant TAM, SAM, SOM"],["Liens vers sources de données publiques"],["Tableau d'analyse concurrentielle",1],["Matrice de positionnement visuelle"],["Analyse SWOT guidée",1],["Analyse PESTEL guidée"],["Tendances du secteur"]]],
+["Stratégie et organisation",[["Stratégie marketing 4P ou 7P",1],["Plan d'acquisition client par canal"],["Stratégie de prix avec simulateur",1],["Plan commercial et objectifs de vente"],["Équipe fondatrice : rôles, compétences, manques",1],["Organigramme prévisionnel"],["Plan de recrutement"],["Partenaires et fournisseurs clés"],["Roadmap et jalons sur 3 ans (Gantt)"]]],
+["Juridique et administratif",[["Assistant choix du statut juridique",1],["Comparateur de statuts : fiscalité, protection, coûts"],["Checklist des démarches de création"],["Propriété intellectuelle : marque, brevet, domaine"],["Assurances et réglementations du secteur"]]],
+["Prévisionnel financier",[["Plan de financement initial",1],["Besoins de démarrage et investissements",1],["Prévision de CA par produit ou service",1],["Hypothèses de croissance paramétrables",1],["Charges fixes et variables avec modèles",1],["Masse salariale et charges sociales automatiques",1],["Amortissements automatiques",1],["Compte de résultat prévisionnel 3 à 5 ans",1],["Bilan prévisionnel",1],["Plan de trésorerie mensuel année 1",1],["Calcul du BFR",1],["Seuil de rentabilité et point mort",1],["Indicateurs clés : marge, EBE, CAF, ROI",1],["Simulateur d'emprunt",1],["Liste des aides et subventions"],["Scénarios pessimiste, réaliste, optimiste"],["Analyse de sensibilité prix ou volume"],["Alertes d'incohérence",1],["Graphiques automatiques",1]]],
+["Intelligence artificielle",[["Assistant IA conversationnel par étape"],["Reformulation et amélioration des textes"],["Suggestions de concurrents et tendances"],["Critique de l'idée : risques, points faibles"],["Premier jet de section généré"],["Cohérence entre texte et chiffres"],["Simulation d'entretien banquier ou investisseur"],["Score global du BP et recommandations"]]],
+["Document final",[["Compilation automatique du BP",1],["Résumé exécutif automatique",1],["Choix de modèles de mise en page"],["Personnalisation : logo, couleurs, police"],["Prévisualisation avant export",1],["Choix des sections à inclure"],["Versions par destinataire : banque, investisseur, jury"],["Annexes automatiques"]]],
+["Formats d'export",[["PDF",1],["Word (.docx) modifiable",1],["Excel (.xlsx) avec formules actives",1],["PowerPoint : pitch deck automatique"],["Google Docs et Google Sheets"],["Lien web de partage en lecture seule"],["One-pager synthétique"]]],
+["Collaboration",[["Projet partagé entre associés"],["Rôles : propriétaire, éditeur, lecteur"],["Commentaires par section"],["Historique des versions"],["Accès mentor ou enseignant"],["Notifications de modification"]]],
+["Espace pédagogique",[["Tableau de bord enseignant"],["Création de classes et projets"],["Grille d'évaluation personnalisable"],["Échéances et rendus"],["Statistiques de progression"],["Licence établissement"],["Mise en relation incubateurs"]]],
+["Motivation et engagement",[["Badges par étape franchie"],["Rappels personnalisés"],["Objectifs hebdomadaires"],["Bibliothèque de BP exemples par secteur"],["Communauté ou forum d'entraide"]]],
+["Technique et sécurité",[["Application web responsive",1],["Application mobile"],["Mode hors ligne avec synchronisation"],["Multilingue"],["Données chiffrées, protection des données",1],["Aucun usage des projets pour entraîner l'IA"],["Export et suppression complète des données",1]]],
+["Modèle économique",[["Freemium : parcours gratuit, exports premium"],["Tarif étudiant réduit"],["Paiement à l'unité par BP exporté"],["Abonnement mensuel"],["Licences B2B écoles et incubateurs"],["Relecture humaine payante par un expert"]]],
+["Spécificités Afrique francophone",[["Statuts OHADA : EI, SARL, SARLU, SA, SAS, GIE",1,1],["Devises : FCFA XOF et XAF, GNF, CDF, MGA…",1,1],["Paramètres fiscaux par pays : IS, TVA, patente",1,1],["Cotisations sociales par pays (CNSS, CNPS, IPRES…)",1,1],["États financiers au format SYSCOHADA révisé",1,1],["Démarches via guichet unique national",0,1],["Aides locales : fonds jeunesse, BAD, Tony Elumelu",0,1],["Simulateur microfinance et tontine",0,1],["Passage de l'informel au formel",0,1],["Paiement Mobile Money (Orange Money, Wave, MTN)",0,1],["Interface allégée pour connexions lentes",1,1]]]
+];
+const K='bpfeat-v1',$=id=>document.getElementById(id);
+let S=new Set(),prev=null,f='all',q='';
+try{S=new Set(JSON.parse(localStorage.getItem(K)||'[]'))}catch(e){}
+const items=[];D.forEach(([s,l],i)=>l.forEach(([t,m,a],j)=>items.push({id:i+'-'+j,s:i,t,m:!!m,a:!!a})));
+const esc=x=>x.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const save=()=>{try{localStorage.setItem(K,JSON.stringify([...S]))}catch(e){}};
+const snap=()=>{prev=new Set(S);$('undo').disabled=false};
+const vis=it=>(f==='all'||(f==='mvp'&&it.m)||(f==='af'&&it.a)||(f==='sel'&&S.has(it.id)))&&(!q||it.t.toLowerCase().includes(q));
+function render(){
+ let h='',any=0;
+ D.forEach(([s],i)=>{const all=items.filter(x=>x.s===i),v=all.filter(vis);if(!v.length)return;any=1;
+  const c=all.filter(x=>S.has(x.id)).length;
+  h+=`<section><header><h2>${esc(s)}</h2><span class="cnt">${c} / ${all.length}</span></header><ul>`+
+  v.map(x=>`<li><label><input type="checkbox" data-id="${x.id}" ${S.has(x.id)?'checked':''}><span>${esc(x.t)}${x.m?'<span class="tag mvp">MVP</span>':''}${x.a?'<span class="tag af">Afrique</span>':''}</span></label></li>`).join('')+
+  `</ul><div style="padding:0 16px 12px"><button class="sa" data-sec="${i}">${c===all.length?'Tout décocher':'Tout cocher'} dans cette section</button></div></section>`});
+ $('m').innerHTML=h;$('empty').hidden=!!any;
+ $('n').textContent=S.size;$('tot').textContent=items.length;$('pb').style.width=(S.size/items.length*100)+'%';
+ const mv=items.filter(x=>x.m&&S.has(x.id)).length;$('sub').textContent=`fonctionnalités retenues, dont ${mv} du MVP`;
+}
+$('m').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;snap();e.target.checked?S.add(id):S.delete(id);save();render()});
+$('m').addEventListener('click',e=>{const b=e.target.closest('[data-sec]');if(!b)return;const i=+b.dataset.sec,all=items.filter(x=>x.s===i);snap();
+ const full=all.every(x=>S.has(x.id));all.forEach(x=>full?S.delete(x.id):S.add(x.id));save();render()});
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));render()});
+$('q').oninput=e=>{q=e.target.value.trim().toLowerCase();render()};
+$('bmvp').onclick=()=>{snap();items.forEach(x=>x.m&&S.add(x.id));save();render()};
+$('bnone').onclick=()=>{snap();S.clear();save();render()};
+$('undo').onclick=()=>{if(!prev)return;S=prev;prev=null;$('undo').disabled=true;save();render()};
+$('copy').onclick=async()=>{
+ const txt=D.map(([s],i)=>{const l=items.filter(x=>x.s===i&&S.has(x.id));return l.length?`## ${s}\n`+l.map(x=>`- [x] ${x.t}`).join('\n'):''}).filter(Boolean).join('\n\n');
+ if(!txt){$('msg').textContent='Rien de coché pour l\'instant.';return}
+ try{await navigator.clipboard.writeText(txt);$('msg').textContent='Sélection copiée. Colle-la dans la conversation.'}
+ catch(e){$('msg').textContent='Copie refusée par le navigateur. Sélectionne le filtre « Cochées » et fais une capture.'}
+};
+render();
+}
+</script></body></html>
